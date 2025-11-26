@@ -11,6 +11,146 @@
       padding-top: {{ section.settings.padding_top }}px;
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
+
+    .image-with-text__content {
+      padding-right: 0;
+    }
+  }
+
+  {%- if section.settings.background_image != blank -%}
+    .section-{{ section.id }}-padding {
+      background-image: url({{ section.settings.background_image | image_url: width: 1920 }});
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: unset;
+    }
+  {%- endif -%}
+
+  .image-with-text .grid {
+    align-items: center;
+  }
+
+  .image-with-text__media {
+    border: none !important;
+  }
+
+  .image-with-text__media img {
+    max-height: 580px;
+    object-fit: contain;
+  }
+
+  .image-with-text__point {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 0;
+  }
+
+  .image-with-text__point-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+  }
+
+  .image-with-text__point-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .image-with-text__point-text {
+    margin: 0;
+    flex: 1;
+  }
+
+  .image-with-text__review {
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .image-with-text__review-stars {
+    display: flex;
+    gap: 0.2rem;
+    justify-content: center;
+  }
+
+  .image-with-text__review-star {
+    color: #FEBC2F;
+    font-size: 1.6rem;
+  }
+
+  .image-with-text__review-star--empty {
+    color: rgba(var(--color-foreground), 0.3);
+  }
+
+  .image-with-text__review-text {
+    font-style: italic;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .image-with-text__review-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .image-with-text__review-info {
+    text-align: left;
+  }
+
+  .image-with-text__review-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    padding: 3px;
+    background: linear-gradient(135deg, #FEBC2F, #6900F2);
+    position: relative;
+  }
+
+  .image-with-text__review-image::before {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    border-radius: 50%;
+    background: rgb(var(--color-background));
+    z-index: 1;
+  }
+
+  .image-with-text__review-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+  }
+
+  .image-with-text__review-name {
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .image-with-text__review-description {
+    margin: 0.2rem 0 0 0;
+    font-size: 0.9em;
+    opacity: 0.8;
+  }
+
+  .image-with-text__content .button {
+    width: 100%;
+    font-weight: bold;
+    border-radius: 6px;
+  }
+
+  .image-with-text__text.rte {
+    text-transform: capitalize;
+    margin-bottom: 10px;
   }
 {%- endstyle -%}
 
@@ -69,6 +209,7 @@
                 {%- when 'heading' -%}
                   <h2
                     class="image-with-text__heading inline-richtext {{ block.settings.heading_size }}"
+                    {% if block.settings.color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
                     {{ block.shopify_attributes }}
                   >
                     {{ block.settings.heading }}
@@ -76,12 +217,13 @@
                 {%- when 'caption' -%}
                   <p
                     class="image-with-text__text image-with-text__text--caption {{ block.settings.text_style }} {{ block.settings.text_style }}--{{ block.settings.text_size }} {{ block.settings.text_style }}"
+                    {% if block.settings.color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
                     {{ block.shopify_attributes }}
                   >
                     {{ block.settings.caption | escape }}
                   </p>
                 {%- when 'text' -%}
-                  <div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+                  <div class="image-with-text__text rte {{ block.settings.text_style }}" {% if block.settings.color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %} {{ block.shopify_attributes }}>
                     {{ block.settings.text }}
                   </div>
                 {%- when 'button' -%}
@@ -93,11 +235,63 @@
                         href="{{ block.settings.button_link }}"
                       {% endif %}
                       class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+                      {% if block.settings.color != blank or block.settings.bg_color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.bg_color != blank %}background-color: {{ block.settings.bg_color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
                       {{ block.shopify_attributes }}
                     >
                       {{ block.settings.button_label | escape }}
                     </a>
                   {%- endif -%}
+                {%- when 'point' -%}
+                  <div class="image-with-text__point" {{ block.shopify_attributes }}>
+                    {%- if block.settings.tick_icon != blank -%}
+                      <div class="image-with-text__point-icon">
+                        {{
+                          block.settings.tick_icon
+                          | image_url: width: 24
+                          | image_tag: loading: 'lazy', alt: ''
+                        }}
+                      </div>
+                    {%- endif -%}
+                    {%- if block.settings.point_text != blank -%}
+                      <p class="image-with-text__point-text"{% if block.settings.color != blank or block.settings.font_family != blank %} style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}>{{ block.settings.point_text | escape }}</p>
+                    {%- endif -%}
+                  </div>
+                {%- when 'review' -%}
+                  <div class="image-with-text__review" {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %} {{ block.shopify_attributes }}>
+                    {%- if block.settings.stars_number > 0 -%}
+                      <div class="image-with-text__review-stars">
+                        {%- for i in (1..5) -%}
+                          {%- if i <= block.settings.stars_number -%}
+                            <span class="image-with-text__review-star">★</span>
+                          {%- else -%}
+                            <span class="image-with-text__review-star image-with-text__review-star--empty">★</span>
+                          {%- endif -%}
+                        {%- endfor -%}
+                      </div>
+                    {%- endif -%}
+                    {%- if block.settings.review_text != blank -%}
+                      <p class="image-with-text__review-text"{% if block.settings.color != blank %} style="color: {{ block.settings.color }};"{% endif %}>{{ block.settings.review_text | escape }}</p>
+                    {%- endif -%}
+                    <div class="image-with-text__review-author">
+                      {%- if block.settings.review_image != blank -%}
+                        <div class="image-with-text__review-image">
+                          {{
+                            block.settings.review_image
+                            | image_url: width: 200
+                            | image_tag: loading: 'lazy', alt: block.settings.review_name
+                          }}
+                        </div>
+                      {%- endif -%}
+                      <div class="image-with-text__review-info">
+                        {%- if block.settings.review_name != blank -%}
+                          <p class="image-with-text__review-name"{% if block.settings.color != blank %} style="color: {{ block.settings.color }};"{% endif %}>{{ block.settings.review_name | escape }}</p>
+                        {%- endif -%}
+                        {%- if block.settings.review_description != blank -%}
+                          <p class="image-with-text__review-description"{% if block.settings.color != blank %} style="color: {{ block.settings.color }};"{% endif %}>{{ block.settings.review_description | escape }}</p>
+                        {%- endif -%}
+                      </div>
+                    </div>
+                  </div>
               {%- endcase -%}
             {%- endfor -%}
           </div>
@@ -119,6 +313,11 @@
       "type": "image_picker",
       "id": "image",
       "label": "t:sections.image-with-text.settings.image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
     },
     {
       "type": "select",
@@ -360,6 +559,35 @@
           ],
           "default": "h1",
           "label": "t:sections.all.heading_size.label"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     },
@@ -409,6 +637,35 @@
           ],
           "default": "medium",
           "label": "t:sections.image-with-text.blocks.caption.settings.caption_size.label"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     },
@@ -438,6 +695,35 @@
           ],
           "default": "body",
           "label": "t:sections.image-with-text.blocks.text.settings.text_style.label"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     },
@@ -463,6 +749,153 @@
           "id": "button_style_secondary",
           "default": false,
           "label": "t:sections.image-with-text.blocks.button.settings.outline_button.label"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "name": "Point with tick",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "tick_icon",
+          "label": "Tick icon"
+        },
+        {
+          "type": "text",
+          "id": "point_text",
+          "label": "Point text",
+          "default": "Point description"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
+        }
+      ]
+    },
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "range",
+          "id": "stars_number",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "label": "Stars number",
+          "default": 5
+        },
+        {
+          "type": "textarea",
+          "id": "review_text",
+          "label": "Review text",
+          "default": "Review text"
+        },
+        {
+          "type": "image_picker",
+          "id": "review_image",
+          "label": "Reviewer image"
+        },
+        {
+          "type": "text",
+          "id": "review_name",
+          "label": "Reviewer name",
+          "default": "Name"
+        },
+        {
+          "type": "text",
+          "id": "review_description",
+          "label": "Reviewer description",
+          "default": "Description"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     }

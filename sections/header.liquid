@@ -74,6 +74,53 @@
       padding-top: 0.5rem;
     }
   }
+
+  .header__inline-menu {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+  }
+
+  .header__menu-item,
+  .mega-menu__link {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+  }
+
+  .header__menu-item:hover span,
+  details[open] > .header__menu-item {
+    text-decoration: none;
+  }
+
+  .header__active-menu-item {
+    color: #FEBC2F;
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+  }
+
+  .mega-menu__link:hover {
+    text-decoration: none;
+  }
+
+  .mega-menu__link--active {
+    color: #FEBC2F;
+    text-decoration: underline;
+  }
+
+  .list-menu__item--active {
+    color: #FEBC2F;
+    text-decoration: underline;
+    text-underline-offset: 0.3rem;
+  }
+
+  .header__icons .header__icon {
+    color: #FEBC2F;
+  }
+
+  .header__icons .header__icon svg,
+  .header__icons .header__icon .svg-wrapper svg {
+    fill: currentColor;
+    stroke: currentColor;
+  }
 </style>
 
 {%- style -%}

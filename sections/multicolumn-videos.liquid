@@ -1,0 +1,455 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  {%- if section.settings.background_image != blank -%}
+    .section-{{ section.id }}-padding {
+      background-image: url({{ section.settings.background_image | image_url: width: 1920 }});
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  {%- endif -%}
+
+  .multicolumn-videos-{{ section.id }}__heading {
+    font-family: 'Bebas Neue', sans-serif;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    text-transform: uppercase;
+    font-size: 56px;
+    font-weight: 400;
+    color: #fff;
+  }
+
+  .multicolumn-videos-{{ section.id }}__description {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  .multicolumn-videos-{{ section.id }}__grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media screen and (min-width: 750px) {
+    .multicolumn-videos-{{ section.id }}__grid {
+      grid-template-columns: repeat({{ section.settings.columns | default: 3 }}, 1fr);
+    }
+  }
+
+  .multicolumn-videos-{{ section.id }}__item {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 100%;
+    height: 0;
+    overflow: hidden;
+    background: #000;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-wrapper iframe,
+  .multicolumn-videos-{{ section.id }}__video-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-poster {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 2;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 3;
+    transition: transform 0.2s ease;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-play-button svg {
+    width: 30px;
+    height: 30px;
+    margin-left: 4px;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-wrapper.playing .multicolumn-videos-{{ section.id }}__video-poster {
+    display: none;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-wrapper video {
+    display: none;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-wrapper.playing video {
+    display: block;
+  }
+
+  .multicolumn-videos-{{ section.id }}__video-handle {
+    font-family: 'Roboto', sans-serif;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: #003088;
+    color: #fff;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 30px;
+    z-index: 4;
+  }
+
+  .multicolumn-videos-{{ section.id }}__heading-card {
+    background: white;
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: -1px;
+  }
+
+  .multicolumn-videos-{{ section.id }}__heading-card h3 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0;
+  }
+
+  .multicolumn-videos-{{ section.id }}__swiper {
+    padding-bottom: 0;
+    margin-bottom: 3rem;
+  }
+
+  .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination {
+    position: relative;
+    bottom: auto;
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination-bullet {
+    background: #FEBC2F;
+    opacity: 0.3;
+  }
+
+  .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination-bullet-active {
+    background: #FEBC2F;
+    opacity: 1;
+  }
+
+  @media screen and (max-width: 749px) {
+    .multicolumn-videos-{{ section.id }}__heading {
+      font-size: 36px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="multicolumn-videos-{{ section.id }}__heading">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.settings.description != blank -%}
+      <div class="multicolumn-videos-{{ section.id }}__description rte">{{ section.settings.description }}</div>
+    {%- endif -%}
+
+    {%- assign blocks_count = section.blocks.size -%}
+    {%- assign columns_setting = section.settings.columns | default: 3 -%}
+    {%- if blocks_count > columns_setting -%}
+      <div class="multicolumn-videos-{{ section.id }}__swiper swiper" data-columns="{{ columns_setting }}">
+        <div class="swiper-wrapper">
+          {%- for block in section.blocks -%}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+              <div class="multicolumn-videos-{{ section.id }}__item">
+                <div class="multicolumn-videos-{{ section.id }}__video-wrapper" data-video-id="video-{{ section.id }}-{{ forloop.index }}">
+                  {%- if block.settings.video != blank -%}
+                    {%- assign poster_image = block.settings.thumbnail | default: block.settings.video.preview_image -%}
+                    {%- if poster_image != blank -%}
+                      <div class="multicolumn-videos-{{ section.id }}__video-poster">
+                        {{
+                          poster_image
+                          | image_url: width: 1200
+                          | image_tag: loading: 'lazy', alt: block.settings.heading
+                        }}
+                        <div class="multicolumn-videos-{{ section.id }}__video-play-button">
+                          <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                          </svg>
+                        </div>
+                      </div>
+                    {%- endif -%}
+                    <video controls>
+                      {%- for source in block.settings.video.sources -%}
+                        <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                      {%- endfor -%}
+                    </video>
+                  {%- endif -%}
+                  {%- if block.settings.handle != blank -%}
+                    <div class="multicolumn-videos-{{ section.id }}__video-handle">
+                      {{ block.settings.handle | escape }}
+                    </div>
+                  {%- endif -%}
+                </div>
+                {%- if block.settings.heading != blank -%}
+                  <div class="multicolumn-videos-{{ section.id }}__heading-card">
+                    <h3>{{ block.settings.heading | escape }}</h3>
+                  </div>
+                {%- endif -%}
+              </div>
+            </div>
+          {%- endfor -%}
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    {%- else -%}
+      <div class="multicolumn-videos-{{ section.id }}__grid">
+        {%- for block in section.blocks -%}
+          <div class="multicolumn-videos-{{ section.id }}__item" {{ block.shopify_attributes }}>
+            <div class="multicolumn-videos-{{ section.id }}__video-wrapper" data-video-id="video-{{ section.id }}-{{ forloop.index }}">
+              {%- if block.settings.video != blank -%}
+                {%- assign poster_image = block.settings.thumbnail | default: block.settings.video.preview_image -%}
+                {%- if poster_image != blank -%}
+                  <div class="multicolumn-videos-{{ section.id }}__video-poster">
+                    {{
+                      poster_image
+                      | image_url: width: 1200
+                      | image_tag: loading: 'lazy', alt: block.settings.heading
+                    }}
+                    <div class="multicolumn-videos-{{ section.id }}__video-play-button">
+                      <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                      </svg>
+                    </div>
+                  </div>
+                {%- endif -%}
+                <video controls>
+                  {%- for source in block.settings.video.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                    </video>
+                  {%- endif -%}
+                  {%- if block.settings.handle != blank -%}
+                    <div class="multicolumn-videos-{{ section.id }}__video-handle">
+                      {{ block.settings.handle | escape }}
+                    </div>
+                  {%- endif -%}
+            </div>
+            {%- if block.settings.heading != blank -%}
+              <div class="multicolumn-videos-{{ section.id }}__heading-card">
+                <h3>{{ block.settings.heading | escape }}</h3>
+              </div>
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+</div>
+
+<script>
+  (function() {
+    const swiperEl = document.querySelector('.multicolumn-videos-{{ section.id }}__swiper');
+    if (swiperEl) {
+      const columns = parseInt(swiperEl.dataset.columns) || 3;
+      const totalSlides = swiperEl.querySelectorAll('.swiper-slide').length;
+      const initialSlide = Math.floor(totalSlides / 2);
+      new Swiper(swiperEl, {
+        slidesPerView: 1.2,
+        spaceBetween: 20,
+        centeredSlides: true,
+        initialSlide: initialSlide,
+        pagination: {
+          el: swiperEl.querySelector('.swiper-pagination'),
+          clickable: true
+        },
+        breakpoints: {
+          750: {
+            slidesPerView: columns >= 2 ? 2.2 : 1.2,
+            spaceBetween: 20,
+            centeredSlides: true,
+            initialSlide: initialSlide
+          },
+          990: {
+            slidesPerView: columns + 0.5,
+            spaceBetween: 32,
+            centeredSlides: true,
+            initialSlide: initialSlide
+          }
+        }
+      });
+    }
+
+    document.querySelectorAll('.multicolumn-videos-{{ section.id }}__video-wrapper').forEach(function(wrapper) {
+      const poster = wrapper.querySelector('.multicolumn-videos-{{ section.id }}__video-poster');
+      const playButton = wrapper.querySelector('.multicolumn-videos-{{ section.id }}__video-play-button');
+      const video = wrapper.querySelector('video');
+
+      if (poster && playButton && video) {
+        function playVideo(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          wrapper.classList.add('playing');
+          video.play();
+        }
+
+        poster.addEventListener('click', playVideo);
+        playButton.addEventListener('click', playVideo);
+
+        wrapper.addEventListener('click', function(e) {
+          e.stopPropagation();
+        });
+
+        video.addEventListener('click', function(e) {
+          e.stopPropagation();
+        });
+      }
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Multicolumn Videos",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Video Gallery"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image"
+    },
+    {
+      "type": "range",
+      "id": "columns",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "label": "Number of columns",
+      "default": 3,
+      "info": "If blocks exceed columns, Swiper will be used"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Video",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Video"
+        },
+        {
+          "type": "image_picker",
+          "id": "thumbnail",
+          "label": "Video thumbnail"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Video title"
+        },
+        {
+          "type": "text",
+          "id": "handle",
+          "label": "Handle"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Multicolumn Videos",
+      "blocks": [
+        {
+          "type": "video"
+        },
+        {
+          "type": "video"
+        },
+        {
+          "type": "video"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

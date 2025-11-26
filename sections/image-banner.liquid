@@ -1,4 +1,44 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 {{ 'section-image-banner.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .banner__image-heading-blocks {
+    padding: 2rem 0;
+  }
+
+  .banner__image-heading-grid {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .banner__image-heading-item {
+    text-align: center;
+  }
+
+  .banner__image-heading-image img {
+    width: 50px;
+    height: auto;
+    border-radius: 0.4rem;
+  }
+
+  .banner__image-heading-title {
+    margin: 0;
+    font-size: 12px;
+    max-width: 130px;
+  }
+
+  .banner__text {
+    letter-spacing: 0.05px;
+    line-height: 24px;
+    font-size: 16px;
+  }
+
+  .banner__buttons .button::after {
+    display: none;
+  }
+{%- endstyle -%}
 
 {%- if section.settings.image_height == 'adapt' and section.settings.image != blank -%}
   {%- style -%}
@@ -116,23 +156,25 @@
     </div>
   {%- endif -%}
   <div class="banner__content banner__content--{{ section.settings.desktop_content_position }} page-width{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-    <div class="banner__box content-container content-container--full-width-mobile color-{{ section.settings.color_scheme }} gradient">
+    <div class="banner__box content-container content-container--full-width-mobile color-{{ section.settings.color_scheme }} gradient"{% if section.settings.text_max_width > 0 %} style="max-width: {{ section.settings.text_max_width }}px;"{% endif %}>
       {%- for block in section.blocks -%}
         {%- case block.type -%}
           {%- when 'heading' -%}
             <h2
               class="banner__heading inline-richtext {{ block.settings.heading_size }}"
+              {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %}
               {{ block.shopify_attributes }}
             >
               {{ block.settings.heading }}
             </h2>
           {%- when 'text' -%}
-            <div class="banner__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
+            <div class="banner__text rte {{ block.settings.text_style }}" {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %} {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
             </div>
           {%- when 'buttons' -%}
             <div
               class="banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
+              {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %}
               {{ block.shopify_attributes }}
             >
               {%- if block.settings.button_label_1 != blank -%}
@@ -143,6 +185,7 @@
                     href="{{ block.settings.button_link_1 }}"
                   {% endif %}
                   class="button{% if block.settings.button_style_secondary_1 %} button--secondary{% else %} button--primary{% endif %}"
+                  {% if block.settings.button_color != blank or block.settings.button_bg_color != blank or block.settings.button_border_radius != blank %}style="{% if block.settings.button_color != blank %}color: {{ block.settings.button_color }};{% endif %}{% if block.settings.button_bg_color != blank %}background-color: {{ block.settings.button_bg_color }};{% endif %}{% if block.settings.button_border_radius != blank %}border-radius: {{ block.settings.button_border_radius }}px;{% endif %}"{% endif %}
                 >
                   {{- block.settings.button_label_1 | escape -}}
                 </a>
@@ -155,6 +198,7 @@
                     href="{{ block.settings.button_link_2 }}"
                   {% endif %}
                   class="button{% if block.settings.button_style_secondary_2 %} button--secondary{% else %} button--primary{% endif %}"
+                  {% if block.settings.button_color != blank or block.settings.button_bg_color != blank or block.settings.button_border_radius != blank %}style="{% if block.settings.button_color != blank %}color: {{ block.settings.button_color }};{% endif %}{% if block.settings.button_bg_color != blank %}background-color: {{ block.settings.button_bg_color }};{% endif %}{% if block.settings.button_border_radius != blank %}border-radius: {{ block.settings.button_border_radius }}px;{% endif %}"{% endif %}
                 >
                   {{- block.settings.button_label_2 | escape -}}
                 </a>
@@ -162,7 +206,31 @@
             </div>
         {%- endcase -%}
       {%- endfor -%}
+      {%- assign image_heading_blocks = section.blocks | where: 'type', 'image_heading' -%}
+  {%- if image_heading_blocks.size > 0 -%}
+    <div class="banner__image-heading-blocks page-width">
+      <div class="banner__image-heading-grid">
+        {%- for block in image_heading_blocks -%}
+          <div class="banner__image-heading-item" {{ block.shopify_attributes }}>
+            {%- if block.settings.image != blank -%}
+              <div class="banner__image-heading-image">
+                {{
+                  block.settings.image
+                  | image_url: width: 600
+                  | image_tag: loading: 'lazy', widths: '165, 360, 535, 750'
+                }}
+              </div>
+            {%- endif -%}
+            {%- if block.settings.heading != blank -%}
+              <h3 class="banner__image-heading-title"{% if block.settings.font_family != blank %} style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %}>{{ block.settings.heading }}</h3>
+            {%- endif -%}
+          </div>
+        {%- endfor -%}
+      </div>
     </div>
+  {%- endif -%}
+    </div>
+    
   </div>
 </div>
 
@@ -318,6 +386,17 @@
       "label": "t:sections.image-banner.settings.show_text_box.label"
     },
     {
+      "type": "range",
+      "id": "text_max_width",
+      "min": 0,
+      "max": 1200,
+      "step": 50,
+      "unit": "px",
+      "label": "Text max width",
+      "default": 0,
+      "info": "Set to 0 to use default width"
+    },
+    {
       "type": "color_scheme",
       "id": "color_scheme",
       "label": "t:sections.all.colors.label",
@@ -399,6 +478,30 @@
           ],
           "default": "h1",
           "label": "t:sections.all.heading_size.label"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas Neue"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     },
@@ -432,6 +535,30 @@
           ],
           "default": "body",
           "label": "t:sections.image-banner.blocks.text.settings.text_style.label"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas Neue"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     },
@@ -483,6 +610,91 @@
           "id": "button_style_secondary_2",
           "default": false,
           "label": "t:sections.image-banner.blocks.buttons.settings.button_style_secondary_2.label"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas Neue"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
+        },
+        {
+          "type": "color",
+          "id": "button_color",
+          "label": "Button color"
+        },
+        {
+          "type": "color",
+          "id": "button_bg_color",
+          "label": "Button background color"
+        },
+        {
+          "type": "range",
+          "id": "button_border_radius",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "px",
+          "label": "Button border radius",
+          "default": 0
+        }
+      ]
+    },
+    {
+      "type": "image_heading",
+      "name": "Image with heading",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Heading"
+        },
+        {
+          "type": "select",
+          "id": "font_family",
+          "options": [
+            {
+              "value": "",
+              "label": "Default"
+            },
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas Neue"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            }
+          ],
+          "default": "",
+          "label": "Font family"
         }
       ]
     }

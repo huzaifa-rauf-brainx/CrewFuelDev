@@ -15,70 +15,478 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
+            "heading": "The Caffeine + Electrolyte Blend Built for Real Workers",
+            "heading_size": "h0",
+            "font_family": "Bebas Neue"
+          }
+        },
+        "text_iKRQQ8": {
+          "type": "text",
+          "settings": {
+            "text": "CrewFuel is a caffeine + electrolyte blend designed for physically demanding work. Replace what long shifts drain: hydration, energy, and focus. No sugar. No crash.",
+            "text_style": "body",
+            "font_family": "Inter"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "SHOP CREWFUEL",
             "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
-            "button_style_secondary_2": false
+            "button_style_secondary_2": false,
+            "font_family": "Roboto",
+            "button_color": "#343a40",
+            "button_bg_color": "",
+            "button_border_radius": 11
+          }
+        },
+        "image_heading_cydiF6": {
+          "type": "image_heading",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_53_28_PM_1_1.png",
+            "heading": "Rapid Hydration + Sustained Energy",
+            "font_family": "Roboto"
+          }
+        },
+        "image_heading_YYWHj3": {
+          "type": "image_heading",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_03_59_11_PM_1.png",
+            "heading": "Proudly made in USA",
+            "font_family": "Roboto"
+          }
+        },
+        "image_heading_tEkQ7T": {
+          "type": "image_heading",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_05_05_15_PM_1.png",
+            "heading": "60-Day Money-BackGuarantee",
+            "font_family": "Roboto"
+          }
+        },
+        "image_heading_JjJJmm": {
+          "type": "image_heading",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_36_55_PM_1.png",
+            "heading": "Zero Sugar",
+            "font_family": "Roboto"
           }
         }
       },
       "block_order": [
         "heading",
-        "button"
+        "text_iKRQQ8",
+        "button",
+        "image_heading_cydiF6",
+        "image_heading_YYWHj3",
+        "image_heading_tEkQ7T",
+        "image_heading_JjJJmm"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
+        "image": "shopify://shop_images/0cf714d4-cc0e-4c33-ba3c-e1e03ec72298_2.png",
+        "image_overlay_opacity": 30,
+        "image_height": "adapt",
         "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "text_max_width": 550,
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "stack_images_on_mobile": false,
+        "mobile_content_alignment": "left",
         "show_text_below": false
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "running_banner_jamRgA": {
+      "type": "running-banner",
+      "blocks": {
+        "item_ednDzM": {
+          "type": "item",
+          "settings": {
+            "icon": "shopify://shop_images/Target_3_Streamline_Sharp_Gradient-_Free.svg",
+            "name": "Sharp Focus"
+          }
+        },
+        "item_eczdfj": {
+          "type": "item",
+          "settings": {
+            "icon": "shopify://shop_images/Bolt_Streamline_Outlined_Line_-_Material_Symbols.svg",
+            "name": "Balanced Energy"
+          }
+        },
+        "item_fBzXac": {
+          "type": "item",
+          "settings": {
+            "icon": "shopify://shop_images/Drop_Streamline_Phosphor_Regular.svg",
+            "name": "Heavy Duty Hydration"
+          }
+        }
+      },
+      "block_order": [
+        "item_ednDzM",
+        "item_eczdfj",
+        "item_fBzXac"
+      ],
+      "name": "Running banner",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
+        "color_scheme": "scheme-a1558f58-eed0-4d0f-84de-2a3cb377c7e9",
+        "scroll_speed": 10,
+        "padding_top": 16,
+        "padding_bottom": 8
+      }
+    },
+    "image_with_text_KYEBiP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_GVNMrA": {
+          "type": "heading",
+          "settings": {
+            "heading": "BUILT FOR PEOPLE WHO DON’T WORK BEHIND DESKS",
+            "heading_size": "h1",
+            "color": "#ffffff",
+            "font_family": "Bebas Neue"
+          }
+        },
+        "text_g86BKr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Clean caffeine + high-output electrolytes built for long, physical work.</p>",
+            "text_style": "body",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "point_xgHHRJ": {
+          "type": "point",
+          "settings": {
+            "tick_icon": "shopify://shop_images/fi_5291032.svg",
+            "point_text": "Rehydrates fast with a high-sodium formula built for real jobsite sweat loss",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "point_YHLzJx": {
+          "type": "point",
+          "settings": {
+            "tick_icon": "shopify://shop_images/fi_5291032.svg",
+            "point_text": "150mg clean caffeine keeps your focus locked-in without jitters or an energy crash",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "point_k7KQLB": {
+          "type": "point",
+          "settings": {
+            "tick_icon": "shopify://shop_images/fi_5291032.svg",
+            "point_text": "Built for long shifts and physically demanding work",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "point_YrpqP6": {
+          "type": "point",
+          "settings": {
+            "tick_icon": "shopify://shop_images/fi_5291032.svg",
+            "point_text": "Zero Sugar. Zero Dyes. Zero Bullshit.",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "point_HCR3Hj": {
+          "type": "point",
+          "settings": {
+            "tick_icon": "shopify://shop_images/fi_5291032.svg",
+            "point_text": "Mixes clean in seconds — no clumps, grit, or downtime on the job",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        },
+        "button_bCTUqB": {
+          "type": "button",
+          "settings": {
+            "button_label": "RESERVE YOUR FIRST PACK",
+            "button_link": "shopify://pages/contact",
+            "button_style_secondary": false,
+            "color": "#343a40",
+            "bg_color": "#febc2f",
+            "font_family": "Roboto"
+          }
+        },
+        "review_LjhNKT": {
+          "type": "review",
+          "settings": {
+            "stars_number": 5,
+            "review_text": "“Finally something made for real jobsite conditions.”",
+            "review_image": "shopify://shop_images/59e92718162908045ecfc04f510c545e0cb12517.png",
+            "review_name": "Mike R.",
+            "review_description": "Union Carpenter",
+            "color": "#ffffff",
+            "font_family": "Roboto"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GVNMrA",
+        "text_g86BKr",
+        "point_xgHHRJ",
+        "point_YHLzJx",
+        "point_k7KQLB",
+        "point_YrpqP6",
+        "point_HCR3Hj",
+        "button_bCTUqB",
+        "review_LjhNKT"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Group_5.webp",
+        "background_image": "shopify://shop_images/bg_image.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "padding_top": 44,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_videos_xme4rb": {
+      "type": "multicolumn-videos",
+      "blocks": {
+        "video_4AHDh7": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": ""
+          }
+        },
+        "video_YRExEG": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": ""
+          }
+        },
+        "video_UXK6hE": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": "@wanderlust"
+          }
+        },
+        "video_icLadY": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": ""
+          }
+        },
+        "video_BbNWb9": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": ""
+          }
+        },
+        "video_Dac37Y": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_4AHDh7",
+        "video_YRExEG",
+        "video_UXK6hE",
+        "video_icLadY",
+        "video_BbNWb9",
+        "video_Dac37Y"
+      ],
+      "name": "Multicolumn Videos",
+      "settings": {
+        "heading": "Real proof from real workers",
+        "description": "",
+        "color_scheme": "scheme-1",
+        "background_image": "shopify://shop_images/Rectangle_2.png",
+        "columns": 4,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_ingredients_hkGDRg": {
+      "type": "product-ingredients",
+      "blocks": {
+        "ingredient_MpYnE7": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_TEBxYd": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_KVRbFy": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_HWPGiM": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_qqwEJ7": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_YgaKQe": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_dC4tm3": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_q63eNr": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "button_8Am9WF": {
+          "type": "button",
+          "settings": {
+            "button_text": "Get CrewFuel Today",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "stamp_TEiQCr": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_UMpYPT": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_dGHXQR": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_c4jt4y": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_jfUbAB": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_9WpY3D": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_MpYnE7",
+        "ingredient_TEBxYd",
+        "ingredient_KVRbFy",
+        "ingredient_HWPGiM",
+        "ingredient_qqwEJ7",
+        "ingredient_YgaKQe",
+        "ingredient_dC4tm3",
+        "ingredient_q63eNr",
+        "button_8Am9WF",
+        "stamp_TEiQCr",
+        "stamp_UMpYPT",
+        "stamp_dGHXQR",
+        "stamp_c4jt4y",
+        "stamp_jfUbAB",
+        "stamp_9WpY3D"
+      ],
+      "name": "Product Ingredients",
+      "settings": {
+        "heading": "A Hard-Working Blend of Electrolytes, Clean Caffeine, and Essential Vitamins",
+        "heading_alignment": "center",
+        "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
+        "background_image": "shopify://shop_images/BG_image_2.png",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
         "padding_bottom": 36
       }
     }
   },
   "order": [
     "image_banner",
-    "featured_collection"
+    "running_banner_jamRgA",
+    "image_with_text_KYEBiP",
+    "multicolumn_videos_xme4rb",
+    "product_ingredients_hkGDRg"
   ]
 }
