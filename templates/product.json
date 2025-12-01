@@ -23,6 +23,10 @@
           "type": "title",
           "settings": {}
         },
+        "description": {
+          "type": "description",
+          "settings": {}
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -45,45 +49,252 @@
             "show_gift_card_recipient": true
           }
         },
-        "description": {
-          "type": "description",
-          "settings": {}
-        },
         "share": {
           "type": "share",
+          "disabled": true,
           "settings": {
             "share_label": "Share"
+          }
+        },
+        "icon_with_text_r88DbJ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "heart",
+            "image_1": "shopify://shop_images/fi_102649.svg",
+            "heading_1": "60 Day Money Back Guarantee",
+            "icon_2": "return",
+            "image_2": "shopify://shop_images/fi_3178933.svg",
+            "heading_2": "Ships Within 1 Business Day",
+            "icon_3": "truck",
+            "image_3": "shopify://shop_images/fi_2889676.svg",
+            "heading_3": "Fast, Secure Checkout"
+          }
+        },
+        "image_row_mtmGJG": {
+          "type": "image_row",
+          "settings": {
+            "heading": "Hard-working formula. Zero sugar. No dyes. No BS.",
+            "color": "#0e254a",
+            "bg_color": "#f0f0f0",
+            "border_radius": 13,
+            "image_1": "shopify://shop_images/Object_8c8e8dc6-6bca-44cd-b309-8ad4e251d268.svg",
+            "image_2": "shopify://shop_images/Group_1000005087.svg",
+            "image_3": "shopify://shop_images/Group_1000005086_cb39af40-0604-4d79-a682-e965ae62ca00.svg",
+            "image_4": "shopify://shop_images/Group_31b9d490-9e23-404c-8c0f-0c4a05f8c328.svg",
+            "image_5": "shopify://shop_images/Group_1_5c350453-35b0-458a-9ebb-393d32dcb8ee.svg"
+          }
+        },
+        "collapsible_tab_yX3GiB": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_wJxF8f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Key Benefits",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_EhJm7V": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Ingredients & What They Do",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_bPhe76": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "How To Use",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_Fk7RPX": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Subscription Benefits",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_y9yeq7": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Money Back Guarantee",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_FUdrN3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Quality & Safety",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "collapsible_tab_iBdYnF": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Shipping",
+            "icon": "none",
+            "content": "",
+            "page": ""
           }
         }
       },
       "block_order": [
         "vendor",
         "title",
+        "description",
         "price",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "description",
-        "share"
+        "share",
+        "icon_with_text_r88DbJ",
+        "image_row_mtmGJG",
+        "collapsible_tab_yX3GiB",
+        "collapsible_tab_wJxF8f",
+        "collapsible_tab_EhJm7V",
+        "collapsible_tab_bPhe76",
+        "collapsible_tab_Fk7RPX",
+        "collapsible_tab_y9yeq7",
+        "collapsible_tab_FUdrN3",
+        "collapsible_tab_iBdYnF"
       ],
       "settings": {
-        "enable_sticky_info": true,
+        "enable_sticky_info": false,
         "color_scheme": "scheme-1",
-        "media_size": "large",
+        "media_size": "small",
         "constrain_to_viewport": true,
-        "media_fit": "contain",
+        "media_fit": "cover",
         "gallery_layout": "stacked",
         "mobile_thumbnails": "hide",
         "media_position": "left",
-        "image_zoom": "lightbox",
+        "image_zoom": "none",
         "hide_variants": true,
         "enable_video_looping": false,
         "padding_top": 36,
         "padding_bottom": 12
       }
     },
+    "product_qualities_WRYJBj": {
+      "type": "product-qualities",
+      "blocks": {
+        "quality_6WCPzM": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Frame_5c59ac27-eb3e-4d0b-bcbb-b8d870ec952c.svg",
+            "heading": "Zero Sugar"
+          }
+        },
+        "quality_CDTFPY": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_1_951680ee-3c85-469b-bec4-2404668f3d2f.svg",
+            "heading": "No Artificial Dyes"
+          }
+        },
+        "quality_nAxCAN": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_2.svg",
+            "heading": "Naturally Flavored"
+          }
+        },
+        "quality_bNrcbJ": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_3.svg",
+            "heading": "Clean Caffeine (150mg)"
+          }
+        },
+        "quality_jmzC4c": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/svg2097.svg",
+            "heading": "Fast Hydration Formula"
+          }
+        },
+        "quality_bgF76g": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_4.svg",
+            "heading": "Mixes Instantly — No Clumps"
+          }
+        },
+        "quality_LnDGQt": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Layer_1.svg",
+            "heading": "Made in the USA"
+          }
+        },
+        "quality_R4mPcR": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Group_318963a5-8eb6-451a-b212-dc169f3026dc.svg",
+            "heading": "GMP Certified Facility"
+          }
+        },
+        "quality_fybUhf": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/svg663.svg",
+            "heading": "Third-Party Lab Tested"
+          }
+        },
+        "quality_hyFtmK": {
+          "type": "quality",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_5.svg",
+            "heading": "No Proprietary Blends"
+          }
+        }
+      },
+      "block_order": [
+        "quality_6WCPzM",
+        "quality_CDTFPY",
+        "quality_nAxCAN",
+        "quality_bNrcbJ",
+        "quality_jmzC4c",
+        "quality_bgF76g",
+        "quality_LnDGQt",
+        "quality_R4mPcR",
+        "quality_fybUhf",
+        "quality_hyFtmK"
+      ],
+      "name": "Product Qualities",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "columns_desktop": 5,
+        "columns_mobile": 2,
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 52
+      }
+    },
     "related-products": {
       "type": "related-products",
+      "disabled": true,
       "settings": {
         "heading": "You may also like",
         "heading_size": "h2",
@@ -99,10 +310,772 @@
         "padding_top": 36,
         "padding_bottom": 28
       }
+    },
+    "multicolumn_videos_B7fXVh": {
+      "type": "multicolumn-videos",
+      "blocks": {
+        "video_nPHJMt": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/c57f25f4cb32e4f98d008991cdddaa6d6291853e_1.png",
+            "heading": "“And just like that, she was back at it\"",
+            "handle": "@tooturnttony"
+          }
+        },
+        "video_7JEFzE": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2_d548cac1-1806-4801-b411-eb49a6282478.png",
+            "heading": "“Adventure awaits, go find it\"",
+            "handle": "@wanderlust"
+          }
+        },
+        "video_YbL3Wm": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/Rectangle_23.jpg",
+            "heading": "“The moment you realize you can do anything\"",
+            "handle": "@inspirationdaily"
+          }
+        },
+        "video_7Rf8fU": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/6672377aa8937f98531d3cdf9815e3389dee3f6f_1.png",
+            "heading": "“Believe in yourself, and the magic will happen\"",
+            "handle": "@motivationalquotes"
+          }
+        },
+        "video_XFLVhH": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
+            "thumbnail": "shopify://shop_images/7ab4dcd4b581dcff571abeaaf0dca64072ec104b_1.png",
+            "heading": "“Embrace the chaos, it’s where the fun begins\"",
+            "handle": "@lifeadventures"
+          }
+        }
+      },
+      "block_order": [
+        "video_nPHJMt",
+        "video_7JEFzE",
+        "video_YbL3Wm",
+        "video_7Rf8fU",
+        "video_XFLVhH"
+      ],
+      "name": "Multicolumn Videos",
+      "settings": {
+        "heading": "Real proof from real workers",
+        "description": "",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "background_image": "shopify://shop_images/Rectangle_2.jpg",
+        "columns": 4,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_KitYMP": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/c9de7d0e45cff4efaafa678c0838f22f4c8fa248_1.png",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "text_max_width": 0,
+        "color_scheme": "",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "product_multicolumn_description_6G8tiH": {
+      "type": "product-multicolumn-description",
+      "blocks": {
+        "card_wdiAfn": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/fi_7189717_bc587cc6-0374-4fbd-82fd-82dba23fb491.svg",
+            "heading": "CLEAN CAFFEINE",
+            "description": "<p>Gives you steady, reliable energy without the crash you get from canned energy drinks. Keeps you alert through long shifts, early mornings, and late-day pushes.</p>"
+          }
+        },
+        "card_Tdfmww": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Frame_1.svg",
+            "heading": "L-THEANINE",
+            "description": "<p>Works with caffeine to keep you focused but calm. No jitters, no shaky hands — just clear, steady concentration when the job requires attention to detail.</p>"
+          }
+        },
+        "card_f96gkL": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/fi_9920379.svg",
+            "heading": "POTASSIUM",
+            "description": "<p>Keeps your muscles firing properly and helps fight off fatigue. Especially important if you’re sweating more than you realize, even in cooler weather.</p>"
+          }
+        },
+        "card_qkACgh": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "heading": "HIGH SODIUM (250+ MG)",
+            "description": "<p>Replaces the heavy sweat loss that comes with hot days, long hours, and physical labor. Helps prevent dizziness, headaches, and mid-shift burnout.</p>"
+          }
+        },
+        "card_BC46GW": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Group_1.svg",
+            "heading": "MAGNESIUM",
+            "description": "<p>Supports muscles, reduces cramping, and helps with recovery after tough days. Useful for anyone climbing, lifting, carrying, or standing all day.</p>"
+          }
+        },
+        "card_eaDRpb": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Capa_1_1.svg",
+            "heading": "VITAMIN C",
+            "description": "<p>Supports immune function and physical recovery so you can show up strong day after day — not worn down by long weeks or rough conditions.</p>"
+          }
+        },
+        "card_43rJhc": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/fi_1951377.svg",
+            "heading": "VITAMIN B6",
+            "description": "<p>Helps convert food into usable energy. Keeps you from feeling drained halfway through your shift, especially during physically demanding work.</p>"
+          }
+        },
+        "card_JJ3a66": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Frame.svg",
+            "heading": "VITAMIN B12",
+            "description": "<p>Supports mental clarity, stamina, and overall energy levels. Ideal for workers who need to stay sharp during long hours, early starts, or night shifts.</p>"
+          }
+        },
+        "card_kUQYRz": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Layer_1_1.svg",
+            "heading": "NATURAL MIXED BERRY FLAVOR",
+            "description": "<p>Supports mental clarity, stamina, and overall energy levels. Ideal for workers who need to stay sharp during long hours, early starts, or night shifts.</p>"
+          }
+        },
+        "card_qUH4EQ": {
+          "type": "card",
+          "settings": {
+            "image": "shopify://shop_images/Frame_1_ab4606ac-9330-433d-a760-0430edbfcd47.svg",
+            "heading": "ZERO SUGAR / ZERO DYES",
+            "description": "<p>Supports muscles, reduces cramping, and helps with recovery after tough days. Useful for anyone climbing, lifting, carrying, or standing all day.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_wdiAfn",
+        "card_Tdfmww",
+        "card_f96gkL",
+        "card_qkACgh",
+        "card_BC46GW",
+        "card_eaDRpb",
+        "card_43rJhc",
+        "card_JJ3a66",
+        "card_kUQYRz",
+        "card_qUH4EQ"
+      ],
+      "name": "Multicolumn",
+      "settings": {
+        "heading": "Built With Ingredients That Work as Hard as You Do",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "columns_desktop": 5,
+        "columns_mobile": 1,
+        "card_alignment": "center",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_table_bwBGEQ": {
+      "type": "product-table",
+      "blocks": {
+        "row_nGMh8F": {
+          "type": "row",
+          "settings": {
+            "name": "Jobsite-Level Electrolytes (High Sodium)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_EM9qck": {
+          "type": "row",
+          "settings": {
+            "name": "Clean, Balanced Caffeine (No Crash)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_QmfnHm": {
+          "type": "row",
+          "settings": {
+            "name": "Zero Sugar, Zero Dyes, Zero Bullshit",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_wMYtem": {
+          "type": "row",
+          "settings": {
+            "name": "L-Theanine for Smooth, Steady Energy",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_EfYj8t": {
+          "type": "row",
+          "settings": {
+            "name": "Essential Vitamins (B6, B12, C)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_8cfpPN": {
+          "type": "row",
+          "settings": {
+            "name": "Designed for Demanding Work",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_yVBLMF": {
+          "type": "row",
+          "settings": {
+            "name": "Made in the USA",
+            "column_1": true,
+            "column_2": true,
+            "column_3": true
+          }
+        },
+        "row_XwgKbw": {
+          "type": "row",
+          "settings": {
+            "name": "60-Day Guarantee",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "built_for_BqFfM4": {
+          "type": "built_for",
+          "settings": {
+            "heading": "",
+            "image_1": "shopify://shop_images/contrast-drop-fill.svg",
+            "name_1": "Hydration",
+            "image_2": "shopify://shop_images/flashlight-fill.svg",
+            "name_2": "Energy",
+            "image_3": "shopify://shop_images/Frame_2147224594.svg",
+            "name_3": "Focus"
+          }
+        },
+        "button_EG6Uh8": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop Crewfuel",
+            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40",
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "row_nGMh8F",
+        "row_EM9qck",
+        "row_QmfnHm",
+        "row_wMYtem",
+        "row_EfYj8t",
+        "row_8cfpPN",
+        "row_yVBLMF",
+        "row_XwgKbw",
+        "built_for_BqFfM4",
+        "button_EG6Uh8"
+      ],
+      "name": "Product Table",
+      "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
+        "heading": "<p>Not Another Energy Drink.</p><p>Not Just Electrolytes.</p>",
+        "heading_alignment": "center",
+        "column_1_image": "shopify://shop_images/b2c39491d9337786e70b17a316ffa2374a4b7e05_889906f2-153f-4a47-bf0b-ad0754296dba.png",
+        "column_1_heading": "",
+        "column_2_image": "shopify://shop_images/81956f1e0fdb42f8a8ea3ae2cd59e59fc8a5dd2f_a34e38e7-055a-403a-8662-bd8de8b61f89.png",
+        "column_2_heading": "Typical Energy Drinks",
+        "column_3_image": "shopify://shop_images/f7a20906ecfb6cc0aeb3028e31586fdde2a49668_dde5d112-86f4-4326-a0d4-039e85bf916d.png",
+        "column_3_heading": "Typical Electrolyte Powder",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_ingredients_EabDTU": {
+      "type": "product-ingredients",
+      "blocks": {
+        "ingredient_RMgnFc": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_7189717_bc587cc6-0374-4fbd-82fd-82dba23fb491.svg",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady energy for long shifts</p>"
+          }
+        },
+        "ingredient_3znPYn": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
+            "ingredient_name": "Vitamin C",
+            "ingredient_description": "<p>Supports recovery after long days</p>"
+          }
+        },
+        "ingredient_WYRtKz": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Frame_1.svg",
+            "ingredient_name": "L-THEANINE",
+            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>"
+          }
+        },
+        "ingredient_Kq6CVF": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_1.svg",
+            "ingredient_name": "Magnesium",
+            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>"
+          }
+        },
+        "ingredient_EeiD9H": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "High Sodium",
+            "ingredient_description": "<p>Replaces heavy sweat loss</p>"
+          }
+        },
+        "ingredient_zVWTzw": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Frame.svg",
+            "ingredient_name": "VITAMIN B12",
+            "ingredient_description": "<p>Supports focus + daily stamina</p>"
+          }
+        },
+        "ingredient_khUNUL": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_9920379.svg",
+            "ingredient_name": "POTASSIUM",
+            "ingredient_description": "<p>Supports muscle function + hydration</p>"
+          }
+        },
+        "ingredient_zJD7Vn": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_1951377.svg",
+            "ingredient_name": "VITAMIN B6",
+            "ingredient_description": "<p>Boosts natural energy production</p>"
+          }
+        },
+        "stamp_eBBEwr": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_GgEPrw": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_2.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_gzwJpX": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
+            "stamp_alt": ""
+          }
+        },
+        "button_TFxpeH": {
+          "type": "button",
+          "settings": {
+            "button_text": "Get CrewFuel Today",
+            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "stamp_QYPRWp": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_3.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_JY8enA": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_4.svg",
+            "stamp_alt": ""
+          }
+        },
+        "stamp_zaRF8w": {
+          "type": "stamp",
+          "settings": {
+            "stamp_image": "shopify://shop_images/Group_5.svg",
+            "stamp_alt": ""
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_RMgnFc",
+        "ingredient_3znPYn",
+        "ingredient_WYRtKz",
+        "ingredient_Kq6CVF",
+        "ingredient_EeiD9H",
+        "ingredient_zVWTzw",
+        "ingredient_khUNUL",
+        "ingredient_zJD7Vn",
+        "stamp_eBBEwr",
+        "stamp_GgEPrw",
+        "stamp_gzwJpX",
+        "button_TFxpeH",
+        "stamp_QYPRWp",
+        "stamp_JY8enA",
+        "stamp_zaRF8w"
+      ],
+      "name": "Product Ingredients",
+      "settings": {
+        "heading": "A Hard-Working Blend of Electrolytes, Clean Caffeine, and Essential Vitamins",
+        "heading_alignment": "center",
+        "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
+        "background_image": "shopify://shop_images/BG_image_2.png",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "testimonials_slider_XbmHnE": {
+      "type": "testimonials-slider",
+      "blocks": {
+        "testimonial_t8Gwkf": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I’ve been trying to cut back on energy drinks. This has been a good replacement — still gives me a boost but without the crash or the heavy feeling.</em></p>",
+            "name": "Dan M. - Electrician",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_PGC7Tc": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Badass brand doing things right. Glad to support ’em — plus it tastes better than anything else I’ve tried.</em></p>",
+            "name": "Derek W. - Tradesman",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_9nLrNa": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Easy swap from the energy drinks I used to down. Doesn’t make me crash and doesn’t taste like chemicals.</em></p>",
+            "name": "Caleb M. — Commercial Carpenter",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_bHtDMN": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Not sugary and not too sweet. Just something easy to sip while I’m working that actually helps.</em></p>",
+            "name": "Rob D. - Welder",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_biaFdW": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I keep a couple packs in my truck. Easy to mix, tastes good, and just convenient to have on hand. Happy to support these guys</em></p>",
+            "name": "Steve P. — Warehouse Worker",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_t8Gwkf",
+        "testimonial_PGC7Tc",
+        "testimonial_9nLrNa",
+        "testimonial_bHtDMN",
+        "testimonial_biaFdW"
+      ],
+      "name": "Testimonials Slider",
+      "settings": {
+        "background_color": "#485460",
+        "background_gradient": false,
+        "background_gradient_color_1": "#343a40",
+        "background_gradient_color_2": "#343a40",
+        "heading": "Hear From Our Valued Clients: Their Experiences and Insights",
+        "heading_alignment": "center",
+        "columns": 1,
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_guarantee_8Pc7ji": {
+      "type": "product-guarantee",
+      "blocks": {
+        "guarantee_hAakwF": {
+          "type": "guarantee",
+          "settings": {
+            "image": "shopify://shop_images/f25c4b976d8ec2e150c0b42dba0c1dff2de12c01.webp",
+            "heading": "“crew-tough” Guarantee",
+            "subheading": "Try CrewFuel for 60 days.",
+            "description": "<p>If it doesn’t keep you hydrated, energized, and sharp on the job, you get every dollar back. No hassle. No bullshit.</p>"
+          }
+        },
+        "button_f89xPj": {
+          "type": "button",
+          "settings": {
+            "button_text": "TRY CREWFUEL RISK-FREE",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "plus_point_idAFXH": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Manufactured in USA"
+          }
+        },
+        "plus_point_c3eyPY": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Third Party Tested"
+          }
+        },
+        "plus_point_yMQ4Ee": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "cGMP Manufacturing Facilty"
+          }
+        }
+      },
+      "block_order": [
+        "guarantee_hAakwF",
+        "button_f89xPj",
+        "plus_point_idAFXH",
+        "plus_point_c3eyPY",
+        "plus_point_yMQ4Ee"
+      ],
+      "name": "Product Guarantee",
+      "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#343a40",
+        "background_gradient_color_2": "#495561",
+        "heading": "<p>Fuel That Holds Up — or You Get Your Money Back.</p>",
+        "heading_alignment": "center",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_r7pUcB": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_DrR9QR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What exactly is CrewFuel and how does it work?",
+            "icon": "none",
+            "row_content": "<p>CrewFuel is a caffeine + electrolyte hydration mix built for tough, physically demanding jobs. It replaces what long shifts drain — hydration, energy, and focus — using high-sodium electrolytes, clean caffeine, L-Theanine, and essential vitamins. No sugar.</p><p>No dyes. No BS.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_m66D8j": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Who is CrewFuel for?",
+            "icon": "none",
+            "row_content": "<p>CrewFuel is built for real workers — construction crews, trades, linemen, dock workers, mechanics, first responders, fishermen, and anyone who spends long hours on their feet. If your job leaves you sweaty, drained, or mentally foggy, CrewFuel was made for you.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_q34TVy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will I feel the effects?",
+            "icon": "none",
+            "row_content": "<p>Most people feel CrewFuel kick in within 10–20 minutes.</p><p>Hydration hits first, then a smooth energy lift, followed by clearer focus. No jitters, no spike-and-crash — just steady output.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3H47Xw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is CrewFuel better than regular energy drinks or simple electrolytes?",
+            "icon": "none",
+            "row_content": "<p>Energy drinks give you caffeine and sugar, but no hydration. Electrolyte powders give you hydration, but no energy or focus. CrewFuel gives you all three — hydration + energy + focus — in one clean formula designed for long shifts, not gym sessions.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_WXFFbB": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How much caffeine is in CrewFuel, and will it make me jittery or crash?",
+            "icon": "none",
+            "row_content": "<p>Each stick has 150mg of clean caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_i9iJaG": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does CrewFuel have sugar, dyes, or artificial ingredients?",
+            "icon": "none",
+            "row_content": "<p>Nope.</p><p>CrewFuel is zero sugar, zero artificial colors, zero dyes, and zero garbage. Just ingredients that help you perform — nothing that slows you down.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_eMFgdX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I take CrewFuel, and how often should I use it?",
+            "icon": "none",
+            "row_content": "<p>Mix one stick with 20-32oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_RinACV": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is CrewFuel safe for daily use, and does it fit my work schedule?",
+            "icon": "none",
+            "row_content": "<p>Yes — CrewFuel is made for daily, consistent use.  It’s third-party tested, made in the USA, and manufactured in a cGMP facility.  Whether you work early mornings, night shifts, or 12-hour days, CrewFuel gives you steady fuel, not a crash.</p>",
+            "page": ""
+          }
+        },
+        "button_Q9WHbw": {
+          "type": "button",
+          "settings": {
+            "button_text": "Try CrewFuel Risk-Free",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "plus_point_qjcwwr": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Crew-tested"
+          }
+        },
+        "plus_point_hghCBT": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Third-party verified"
+          }
+        },
+        "plus_point_TNtFBB": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Made in the USA"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_DrR9QR",
+        "collapsible_row_m66D8j",
+        "collapsible_row_q34TVy",
+        "collapsible_row_3H47Xw",
+        "collapsible_row_WXFFbB",
+        "collapsible_row_i9iJaG",
+        "collapsible_row_eMFgdX",
+        "collapsible_row_RinACV",
+        "button_Q9WHbw",
+        "plus_point_qjcwwr",
+        "plus_point_hghCBT",
+        "plus_point_TNtFBB"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
     "main",
-    "related-products"
+    "product_qualities_WRYJBj",
+    "related-products",
+    "multicolumn_videos_B7fXVh",
+    "image_banner_KitYMP",
+    "product_multicolumn_description_6G8tiH",
+    "product_table_bwBGEQ",
+    "product_ingredients_EabDTU",
+    "testimonials_slider_XbmHnE",
+    "product_guarantee_8Pc7ji",
+    "collapsible_content_r7pUcB"
   ]
 }

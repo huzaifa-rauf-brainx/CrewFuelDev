@@ -68,41 +68,66 @@
     display: none;
   }
 
-  .product-ingredients-{{ section.id }}__mobile-swiper {
-    display: block;
-    padding-bottom: 3rem;
-    max-width: 100%;
-    position: relative;
-    border: 1px solid #FEBC2F;
-    border-radius: 12px;
-  }
-
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-prev,
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-next {
-    color: #000;
-    width: 40px;
-    height: 40px;
-    background: #FEBC2F;
-    border-radius: 50%;
+  .product-ingredients-{{ section.id }}__mobile-layout {
     display: flex;
+    gap: 1.5rem;
+    align-items: stretch;
+    position: relative;
+    min-height: 100%;
   }
 
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-prev::after,
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-next::after {
-    font-size: 20px;
-    font-weight: bold;
+  .product-ingredients-{{ section.id }}__mobile-image-wrapper {
+    flex: 0 0 auto;
+    width: 50%;
+    min-width: 0;
+    margin-left: -20%;
+    margin-top: -8%;
+    overflow: hidden;
+    display: flex;
+    align-items: stretch;
+    align-self: stretch;
+    height: 500px;
   }
 
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-prev {
-    left: 0;
+  .product-ingredients-{{ section.id }}__mobile-image-wrapper img {
+    width: auto;
+    height: 500px;
+    min-width: 100%;
+    object-fit: cover;
+    transform: rotate(-13deg);
+    object-position: center;
   }
 
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-button-next {
-    right: 0;
+  .product-ingredients-{{ section.id }}__mobile-ingredients {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
   }
 
-  .product-ingredients-{{ section.id }}__mobile-swiper .swiper-slide {
-    height: auto;
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-image {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-name {
+    margin: 5px 0;
+    font-size: 12px;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-description * {
+    margin: 0;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-swiper {
+    display: none;
   }
 
   .product-ingredients-{{ section.id }}__left-column,
@@ -121,7 +146,7 @@
   }
 
   .product-ingredients-{{ section.id }}__product-image-mobile {
-    display: block;
+    display: none;
   }
 
   .product-ingredients-{{ section.id }}__product-image-wrapper img {
@@ -184,12 +209,13 @@
   }
 
   .product-ingredients-{{ section.id }}__ingredient-description {
+    font-family: 'Roboto', sans-serif;
     font-size: 14px;
     line-height: 1.6;
     color: rgba(var(--color-foreground), 0.7);
   }
 
-  @media screen and (min-width: 992px) {
+  @media screen and (min-width: 800px) {
     .product-ingredients-{{ section.id }}__desktop-layout {
       display: grid;
       grid-template-columns: 1fr auto 1fr;
@@ -197,11 +223,7 @@
       align-items: start;
     }
 
-    .product-ingredients-{{ section.id }}__mobile-swiper {
-      display: none;
-    }
-
-    .product-ingredients-{{ section.id }}__product-image-mobile {
+    .product-ingredients-{{ section.id }}__mobile-layout {
       display: none;
     }
 
@@ -242,11 +264,10 @@
 
   .product-ingredients-{{ section.id }}__button-stamp-container {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    gap: 2rem;
     margin-top: 3rem;
-    margin-bottom: 3rem;
+    margin-bottom: 5rem;
     flex-wrap: wrap;
   }
 
@@ -281,27 +302,51 @@
 
   .product-ingredients-stamp-container {
     display: flex;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 4rem;
   }
 
-  @media screen and (max-width: 991px) {
+  @media screen and (max-width: 799px) {
     .product-ingredients-{{ section.id }}__button-stamp-container {
       flex-direction: column;
       align-items: center;
       justify-content: center;
     }
+
+    .product-ingredients-stamp-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .product-ingredients-{{ section.id }}__button {
+      order: 1;
+      width: 100%;
+      max-width: 100%;
+      margin-bottom: 2rem;
+      flex-basis: 100%;
+    }
+
+    .product-ingredients-{{ section.id }}__stamp {
+      order: 2;
+    }
+
     .product-ingredients-{{ section.id }}__ingredient.reverse {
       flex-direction: row;
-    }
-    .product-ingredients-{{ section.id }}__mobile-swiper .swiper-slide {
-      transform: translate(50px);
     }
     .product-ingredients-{{ section.id }}__stamp img {
         width: 45px;
     }
     .product-ingredients-{{ section.id }}__heading {
       font-size: 36px;
+    }
+  }
+  @media screen and (max-width: 749px) {
+    .product-ingredients-stamp-container {
+      gap: 1.5rem;
+      margin-bottom: 2rem;
     }
   }
 {%- endstyle -%}
@@ -317,51 +362,46 @@
     </div>
 
     <div class="product-ingredients-{{ section.id }}__content">
-      <div class="product-ingredients-{{ section.id }}__mobile-swiper swiper">
-        <div class="swiper-wrapper">
+      <div class="product-ingredients-{{ section.id }}__mobile-layout">
+        {%- if section.settings.product_image != blank -%}
+          <div class="product-ingredients-{{ section.id }}__mobile-image-wrapper">
+            {{
+              section.settings.product_image
+              | image_url: width: 1000
+              | image_tag: loading: 'lazy', alt: section.settings.heading
+            }}
+          </div>
+        {%- endif -%}
+        <div class="product-ingredients-{{ section.id }}__mobile-ingredients">
           {%- for block in section.blocks -%}
             {%- if block.type == 'ingredient' -%}
-              <div class="swiper-slide">
-                <div class="product-ingredients-{{ section.id }}__ingredient" data-block-type="ingredient" {{ block.shopify_attributes }}>
-                  {%- if block.settings.ingredient_image != blank -%}
-                    <div class="product-ingredients-{{ section.id }}__ingredient-image">
-                      {{
-                        block.settings.ingredient_image
-                        | image_url: width: 240
-                        | image_tag: loading: 'lazy', alt: block.settings.ingredient_name
-                      }}
+              <div class="product-ingredients-{{ section.id }}__ingredient" data-block-type="ingredient" {{ block.shopify_attributes }}>
+                {%- if block.settings.ingredient_image != blank -%}
+                  <div class="product-ingredients-{{ section.id }}__ingredient-image">
+                    {{
+                      block.settings.ingredient_image
+                      | image_url: width: 240
+                      | image_tag: loading: 'lazy', alt: block.settings.ingredient_name
+                    }}
+                  </div>
+                {%- endif -%}
+                <div class="product-ingredients-{{ section.id }}__ingredient-content">
+                  {%- if block.settings.ingredient_name != blank -%}
+                    <h3 class="product-ingredients-{{ section.id }}__ingredient-name">
+                      {{ block.settings.ingredient_name | escape }}
+                    </h3>
+                  {%- endif -%}
+                  {%- if block.settings.ingredient_description != blank -%}
+                    <div class="product-ingredients-{{ section.id }}__ingredient-description">
+                      {{ block.settings.ingredient_description }}
                     </div>
                   {%- endif -%}
-                  <div class="product-ingredients-{{ section.id }}__ingredient-content">
-                    {%- if block.settings.ingredient_name != blank -%}
-                      <h3 class="product-ingredients-{{ section.id }}__ingredient-name">
-                        {{ block.settings.ingredient_name | escape }}
-                      </h3>
-                    {%- endif -%}
-                    {%- if block.settings.ingredient_description != blank -%}
-                      <div class="product-ingredients-{{ section.id }}__ingredient-description">
-                        {{ block.settings.ingredient_description }}
-                      </div>
-                    {%- endif -%}
-                  </div>
                 </div>
               </div>
             {%- endif -%}
           {%- endfor -%}
         </div>
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-button-next"></div>
       </div>
-
-      {%- if section.settings.product_image != blank -%}
-        <div class="product-ingredients-{{ section.id }}__product-image-wrapper product-ingredients-{{ section.id }}__product-image-mobile">
-          {{
-            section.settings.product_image
-            | image_url: width: 1000
-            | image_tag: loading: 'lazy', alt: section.settings.heading
-          }}
-        </div>
-      {%- endif -%}
 
       <div class="product-ingredients-{{ section.id }}__desktop-layout">
         <div class="product-ingredients-{{ section.id }}__left-column">
@@ -444,19 +484,13 @@
       </div>
 
       <div class="product-ingredients-{{ section.id }}__button-stamp-container">
-        <div>
-
-        {%- for block in section.blocks -%}
-          {%- if block.type == 'button' -%}
-            <a href="{{ block.settings.button_link | default: '#' }}" class="product-ingredients-{{ section.id }}__button" style="background-color: {{ block.settings.bg_color | default: '#000' }}; color: {{ block.settings.text_color | default: '#fff' }};" {{ block.shopify_attributes }}>
-              {{ block.settings.button_text | escape }}
-            </a>
-          {%- endif -%}
-        {%- endfor -%}
-        </div>
-
         <div class="product-ingredients-stamp-container">
             {%- for block in section.blocks -%}
+              {%- if block.type == 'button' -%}
+                <a href="{{ block.settings.button_link | default: '#' }}" class="product-ingredients-{{ section.id }}__button" style="background-color: {{ block.settings.bg_color | default: '#000' }}; color: {{ block.settings.text_color | default: '#fff' }};" {{ block.shopify_attributes }}>
+                  {{ block.settings.button_text | escape }}
+                </a>
+              {%- endif -%}
                 {%-if block.type == 'stamp' -%}
                 {%- if block.settings.stamp_image != blank -%}
                     <div class="product-ingredients-{{ section.id }}__stamp" {{ block.shopify_attributes }}>
@@ -475,21 +509,6 @@
   </div>
 </div>
 
-<script>
-  (function() {
-    const swiperEl = document.querySelector('.product-ingredients-{{ section.id }}__mobile-swiper');
-    if (swiperEl) {
-      new Swiper(swiperEl, {
-        slidesPerView: 1,
-        spaceBetween: 20,
-        navigation: {
-          nextEl: swiperEl.querySelector('.swiper-button-next'),
-          prevEl: swiperEl.querySelector('.swiper-button-prev')
-        }
-      });
-    }
-  })();
-</script>
 
 {% schema %}
 {

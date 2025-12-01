@@ -29,6 +29,27 @@
     border: 1px solid #fff;
     border-radius: 10px;
   }
+  .footer__content-bottom {
+    border-top: none;
+  }
+  .footer__copyright {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 19px;
+    letter-spacing: 0.7px;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .footer-menu.list-unstyled {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
 
   @media screen and (min-width: 750px) {
     .footer {
@@ -38,6 +59,12 @@
     .section-{{ section.id }}-padding {
       padding-top: {{ section.settings.padding_top }}px;
       padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .footer__logo {
+      order: -1;
     }
   }
 {%- endstyle -%}
@@ -257,7 +284,7 @@
             </div>
           {%- endif -%}
 
-          <div>
+          <div class="footer__logo">
             <img src="{{ settings.logo | image_url: width: 500 }}" alt="{{ shop.name }}" width="225" height="85">
           </div>
 
@@ -319,9 +346,23 @@
     <div class="footer__content-bottom-wrapper page-width{% if section.settings.enable_country_selector == false and section.settings.enable_language_selector == false %} footer__content-bottom-wrapper--center{% endif %}">
       <div class="footer__copyright caption">
         <small class="copyright__content"
-          >&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url -}}
+          >&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | link_to: routes.root_url -}}. All Rights Reserved.
         </small>
-        <small class="copyright__content">{{ powered_by_link }}</small>
+        {% comment %} <small class="copyright__content">{{ powered_by_link }}</small> {% endcomment %}
+        {%- if section.settings.footer_menu != blank -%}
+          <ul class="footer-menu list-unstyled">
+            {%- for link in section.settings.footer_menu.links -%}
+              <li>
+                <small class="copyright__content"
+                  ><a href="{{ link.url }}">{{ link.title | escape }}</a></small
+                >
+              </li>
+              {%- if forloop.last == false -%}
+                <small class="copyright__content">-</small>
+              {%- endif -%}
+            {%- endfor -%}
+          </ul>
+        {%- endif -%}
         {%- if section.settings.show_policy -%}
           <ul class="policies list-unstyled">
             {%- for policy in shop.policies -%}
@@ -510,6 +551,12 @@
       "default": true,
       "label": "t:sections.footer.settings.show_policy.label",
       "info": "t:sections.footer.settings.show_policy.info"
+    },
+    {
+      "type": "link_list",
+      "id": "footer_menu",
+      "label": "Footer Menu",
+      "info": "Menu to display between copyright and policies"
     },
     {
       "type": "header",

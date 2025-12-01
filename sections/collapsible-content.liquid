@@ -4,6 +4,11 @@
 {%- style -%}
   .section-{{ section.id }}-padding {
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    {% if section.settings.background_gradient %}
+      background: linear-gradient(180deg, {{ section.settings.background_gradient_color_1 }} 0%, {{ section.settings.background_gradient_color_2 }} 100%);
+    {% else %}
+      background: {{ section.settings.background_color }};
+    {% endif %}
   }
 
   .collapsible-content-{{ section.id }}__plus-points {
@@ -258,6 +263,30 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background color",
+        "default": "#485460"
+    },
+    {
+        "type": "checkbox",
+        "id": "background_gradient",
+        "label": "Background gradient",
+        "default": false
+    },
+    {
+        "type": "color",
+        "id": "background_gradient_color_1",
+        "label": "Background gradient color 1",
+        "default": "#495561"
+    },
+    {
+        "type": "color",
+        "id": "background_gradient_color_2",
+        "label": "Background gradient color 2",
+        "default": "#343A40"
+    },
     {
       "type": "text",
       "id": "caption",

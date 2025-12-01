@@ -35,8 +35,87 @@
     font-size: 16px;
   }
 
+  .banner__buttons .button {
+    font-weight: 700;
+    padding: 20px 50px;
+  }
+
   .banner__buttons .button::after {
     display: none;
+  }
+
+  .banner__heading.inline-richtext * {
+    margin: 0;
+  }
+
+  .banner__stars {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+  }
+  .banner__star {
+    color: #F7AC0A;
+    font-size: 1.6rem;
+    line-height: 1;
+  }
+  .banner__stars-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    letter-spacing: 0.05px;
+    margin-left: 5px;
+  }
+
+  @media screen and (max-width: 749px) {
+    #Banner-{{ section.id }} {
+      flex-direction: column;
+    }
+
+    #Banner-{{ section.id }} .banner__media {
+      position: relative;
+      width: 100%;
+      height: auto;
+      order: 1;
+      min-height: 600px;
+    }
+
+    #Banner-{{ section.id }} .banner__content {
+      position: relative;
+      order: 2;
+      width: 100%;
+      padding: 2rem 1.5rem;
+      background-color: #343A40;
+    }
+
+    #Banner-{{ section.id }} .banner__box {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #Banner-{{ section.id }} .banner__media-desktop {
+      display: none;
+    }
+
+    #Banner-{{ section.id }} .banner__media-mobile {
+      display: block;
+    }
+  }
+
+  @media screen and (max-width: 576px) {
+    #Banner-{{ section.id }} .banner__media {
+      min-height: 400px;
+    }
+  }
+
+  @media screen and (min-width: 750px) {
+    #Banner-{{ section.id }} .banner__media-desktop {
+      display: block;
+    }
+
+    #Banner-{{ section.id }} .banner__media-mobile {
+      display: none;
+    }
   }
 {%- endstyle -%}
 
@@ -95,10 +174,14 @@
   id="Banner-{{ section.id }}"
   class="banner banner--content-align-{{ section.settings.desktop_content_alignment }} banner--content-align-mobile-{{ section.settings.mobile_content_alignment }} banner--{{ section.settings.image_height }}{% if section.settings.stack_images_on_mobile and section.settings.image != blank and section.settings.image_2 != blank %} banner--stacked{% endif %}{% if section.settings.image_height == 'adapt' and section.settings.image != blank %} banner--adapt{% endif %}{% if section.settings.show_text_below %} banner--mobile-bottom{%- endif -%}{% if section.settings.show_text_box == false %} banner--desktop-transparent{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}"
 >
-  {%- if section.settings.image != blank -%}
-    <div class="banner__media media{% if section.settings.image == blank and section.settings.image_2 == blank %} placeholder{% endif %}{% if section.settings.image_2 != blank %} banner__media-half{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+  {%- liquid
+    assign desktop_image = section.settings.image
+    assign mobile_image = section.settings.mobile_image
+  -%}
+  {%- if desktop_image != blank -%}
+    <div class="banner__media banner__media-desktop media{% if desktop_image == blank and section.settings.image_2 == blank %} placeholder{% endif %}{% if section.settings.image_2 != blank %} banner__media-half{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
       {%- liquid
-        assign image_height = section.settings.image.width | divided_by: section.settings.image.aspect_ratio
+        assign image_height = desktop_image.width | divided_by: desktop_image.aspect_ratio
         if section.settings.image_2 != blank
           assign image_class = 'banner__media-image-half'
         endif
@@ -111,20 +194,53 @@
         endif
       -%}
       {{
-        section.settings.image
+        desktop_image
         | image_url: width: 3840
         | image_tag:
-          width: section.settings.image.width,
+          width: desktop_image.width,
           height: image_height,
           class: image_class,
           sizes: sizes,
-          widths: widths,
+          widths: '375, 550, 750, 1100, 1500, 1780, 2000, 3000, 3840',
           fetchpriority: fetch_priority
       }}
     </div>
   {%- elsif section.settings.image_2 == blank -%}
-    <div class="banner__media media{% if section.settings.image == blank and section.settings.image_2 == blank %} placeholder{% endif %}{% if section.settings.image_2 != blank %} banner__media-half{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+    <div class="banner__media banner__media-desktop media{% if desktop_image == blank and section.settings.image_2 == blank %} placeholder{% endif %}{% if section.settings.image_2 != blank %} banner__media-half{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
       {{ 'hero-apparel-1' | placeholder_svg_tag: 'placeholder-svg' }}
+    </div>
+  {%- endif -%}
+  {%- if mobile_image != blank -%}
+    <div class="banner__media banner__media-mobile media{% if mobile_image == blank %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {%- liquid
+        assign mobile_image_height = mobile_image.width | divided_by: mobile_image.aspect_ratio
+      -%}
+      {{
+        mobile_image
+        | image_url: width: 2000
+        | image_tag:
+          width: mobile_image.width,
+          height: mobile_image_height,
+          sizes: '100vw',
+          widths: '375, 550, 750, 1100, 1500, 2000',
+          fetchpriority: fetch_priority
+      }}
+    </div>
+  {%- elsif desktop_image != blank -%}
+    <div class="banner__media banner__media-mobile media{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+      {%- liquid
+        assign mobile_image_height = desktop_image.width | divided_by: desktop_image.aspect_ratio
+      -%}
+      {{
+        desktop_image
+        | image_url: width: 2000
+        | image_tag:
+          width: desktop_image.width,
+          height: mobile_image_height,
+          sizes: '100vw',
+          widths: '375, 550, 750, 1100, 1500, 2000',
+          fetchpriority: fetch_priority
+      }}
     </div>
   {%- endif -%}
   {%- if section.settings.image_2 != blank -%}
@@ -171,6 +287,15 @@
             <div class="banner__text rte {{ block.settings.text_style }}" {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %} {{ block.shopify_attributes }}>
               <p>{{ block.settings.text }}</p>
             </div>
+          {%- when 'stars' -%}
+            {%- if block.settings.stars_number > 0 -%}
+              <div class="banner__stars">
+                {%- for i in (1..block.settings.stars_number) -%}
+                  <span class="banner__star">★</span>
+                {%- endfor -%}
+                <span class="banner__stars-text">{{ block.settings.stars_text }}</span>
+              </div>
+            {%- endif -%}
           {%- when 'buttons' -%}
             <div
               class="banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
@@ -188,6 +313,9 @@
                   {% if block.settings.button_color != blank or block.settings.button_bg_color != blank or block.settings.button_border_radius != blank %}style="{% if block.settings.button_color != blank %}color: {{ block.settings.button_color }};{% endif %}{% if block.settings.button_bg_color != blank %}background-color: {{ block.settings.button_bg_color }};{% endif %}{% if block.settings.button_border_radius != blank %}border-radius: {{ block.settings.button_border_radius }}px;{% endif %}"{% endif %}
                 >
                   {{- block.settings.button_label_1 | escape -}}
+                  <span class="svg-wrapper">
+                    {{- 'arrow-svg.svg' | inline_asset_content -}}
+                  </span>
                 </a>
               {%- endif -%}
               {%- if block.settings.button_label_2 != blank -%}
@@ -247,6 +375,12 @@
       "type": "image_picker",
       "id": "image",
       "label": "t:sections.image-banner.settings.image.label"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "Mobile image",
+      "info": "If not set, desktop image will be used on mobile"
     },
     {
       "type": "image_picker",
@@ -446,7 +580,7 @@
       "limit": 1,
       "settings": [
         {
-          "type": "inline_richtext",
+          "type": "richtext",
           "id": "heading",
           "default": "t:sections.image-banner.blocks.heading.settings.heading.default",
           "label": "t:sections.image-banner.blocks.heading.settings.heading.label"
@@ -502,6 +636,27 @@
           ],
           "default": "",
           "label": "Font family"
+        }
+      ]
+    },
+    {
+      "type": "stars",
+      "name": "Stars",
+      "settings": [
+        {
+          "type": "range",
+          "id": "stars_number",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Number of stars",
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "stars_text",
+          "label": "Stars text",
+          "default": "Rated 5 stars"
         }
       ]
     },

@@ -12,10 +12,17 @@
     "image_banner": {
       "type": "image-banner",
       "blocks": {
+        "stars_az9wfA": {
+          "type": "stars",
+          "settings": {
+            "stars_number": 5,
+            "stars_text": "4.7 Stars"
+          }
+        },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "The Caffeine + Electrolyte Blend Built for Real Workers",
+            "heading": "<p>Built for Real Workers.</p><p>Not Desk Jockeys.</p>",
             "heading_size": "h0",
             "font_family": "Bebas Neue"
           }
@@ -23,7 +30,7 @@
         "text_iKRQQ8": {
           "type": "text",
           "settings": {
-            "text": "CrewFuel is a caffeine + electrolyte blend designed for physically demanding work. Replace what long shifts drain: hydration, energy, and focus. No sugar. No crash.",
+            "text": "Clean caffeine + high-output electrolytes built for long shifts, tough conditions, and real physical work. Zero sugar. Zero crash.",
             "text_style": "body",
             "font_family": "Inter"
           }
@@ -32,7 +39,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "SHOP CREWFUEL",
-            "button_link_1": "shopify://collections/all",
+            "button_link_1": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -77,6 +84,7 @@
         }
       },
       "block_order": [
+        "stars_az9wfA",
         "heading",
         "text_iKRQQ8",
         "button",
@@ -87,6 +95,7 @@
       ],
       "settings": {
         "image": "shopify://shop_images/0cf714d4-cc0e-4c33-ba3c-e1e03ec72298_2.png",
+        "mobile_image": "shopify://shop_images/0cf714d4-cc0e-4c33-ba3c-e1e03ec72298_2_0d5a9407-3f0f-459d-9c08-6876b130c816.png",
         "image_overlay_opacity": 30,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -144,7 +153,7 @@
         "heading_GVNMrA": {
           "type": "heading",
           "settings": {
-            "heading": "BUILT FOR PEOPLE WHO DON’T WORK BEHIND DESKS",
+            "heading": "Fuel for the Badasses Who Keep the World Running",
             "heading_size": "h1",
             "color": "#ffffff",
             "font_family": "Bebas Neue"
@@ -164,7 +173,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Rehydrates fast with a high-sodium formula built for real jobsite sweat loss",
+            "point_text": "Rehydrates fast with high-sodium electrolytes",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -173,7 +182,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "150mg clean caffeine keeps your focus locked-in without jitters or an energy crash",
+            "point_text": "150mg clean caffeine — steady, no crash",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -182,7 +191,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Built for long shifts and physically demanding work",
+            "point_text": "Built for long, physically demanding shifts",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -200,7 +209,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Mixes clean in seconds — no clumps, grit, or downtime on the job",
+            "point_text": "Mixes clean in seconds — no clumps, grit, or downtime",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -208,7 +217,7 @@
         "button_bCTUqB": {
           "type": "button",
           "settings": {
-            "button_label": "RESERVE YOUR FIRST PACK",
+            "button_label": "GET CREWFUEL",
             "button_link": "shopify://pages/contact",
             "button_style_secondary": false,
             "color": "#343a40",
@@ -242,6 +251,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "background_color": "#485460",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "image": "shopify://shop_images/Group_5.webp",
         "background_image": "shopify://shop_images/bg_image.png",
         "height": "adapt",
@@ -261,22 +274,13 @@
     "multicolumn_videos_xme4rb": {
       "type": "multicolumn-videos",
       "blocks": {
-        "video_4AHDh7": {
-          "type": "video",
-          "settings": {
-            "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
-            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
-            "heading": "“Adventure awaits, go find it\"",
-            "handle": ""
-          }
-        },
         "video_YRExEG": {
           "type": "video",
           "settings": {
             "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
-            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
-            "heading": "“Adventure awaits, go find it\"",
-            "handle": ""
+            "thumbnail": "shopify://shop_images/c57f25f4cb32e4f98d008991cdddaa6d6291853e_1.png",
+            "heading": "“And just like that, she was back at it\"",
+            "handle": "@tooturnttony"
           }
         },
         "video_UXK6hE": {
@@ -292,32 +296,31 @@
           "type": "video",
           "settings": {
             "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
-            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
-            "heading": "“Adventure awaits, go find it\"",
-            "handle": ""
+            "thumbnail": "shopify://shop_images/2dd70e7fd12351fb0a352fb1102277c6d3d0ac10.webp",
+            "heading": "“The moment you realize you can do anything\"",
+            "handle": "@inspirationdaily"
           }
         },
         "video_BbNWb9": {
           "type": "video",
           "settings": {
             "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
-            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
-            "heading": "“Adventure awaits, go find it\"",
-            "handle": ""
+            "thumbnail": "shopify://shop_images/6672377aa8937f98531d3cdf9815e3389dee3f6f_1.png",
+            "heading": "“Believe in yourself, and the magic will happen\"",
+            "handle": "@motivationalquotes"
           }
         },
         "video_Dac37Y": {
           "type": "video",
           "settings": {
             "video": "shopify://files/videos/2mb-example-video-file_0e306899-4866-4de7-a92b-80ee5d2abd74.mp4",
-            "thumbnail": "shopify://shop_images/d7ddd94ea61583fb94dfd675305bc4f1f7b7a2a2.png",
-            "heading": "“Adventure awaits, go find it\"",
-            "handle": ""
+            "thumbnail": "shopify://shop_images/7ab4dcd4b581dcff571abeaaf0dca64072ec104b_1.png",
+            "heading": "“Embrace the chaos, it’s where the fun begins\"",
+            "handle": "@lifeadventures"
           }
         }
       },
       "block_order": [
-        "video_4AHDh7",
         "video_YRExEG",
         "video_UXK6hE",
         "video_icLadY",
@@ -349,66 +352,57 @@
         "ingredient_TEBxYd": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
+            "ingredient_name": "Vitamin C",
+            "ingredient_description": "<p>Supports recovery after long days</p>"
           }
         },
         "ingredient_KVRbFy": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/Frame_1.svg",
+            "ingredient_name": "L-THEANINE",
+            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>"
           }
         },
         "ingredient_HWPGiM": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/Group_1.svg",
+            "ingredient_name": "Magnesium",
+            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>"
           }
         },
         "ingredient_qqwEJ7": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "High Sodium",
+            "ingredient_description": "<p>Replaces heavy sweat loss</p>"
           }
         },
         "ingredient_YgaKQe": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/Frame.svg",
+            "ingredient_name": "VITAMIN B12",
+            "ingredient_description": "<p>Supports focus + daily stamina</p>"
           }
         },
         "ingredient_dC4tm3": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_image": "shopify://shop_images/fi_9920379.svg",
+            "ingredient_name": "POTASSIUM",
+            "ingredient_description": "<p>Supports muscle function + hydration</p>"
           }
         },
         "ingredient_q63eNr": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
-          }
-        },
-        "button_8Am9WF": {
-          "type": "button",
-          "settings": {
-            "button_text": "Get CrewFuel Today",
-            "button_link": "",
-            "bg_color": "#febc2f",
-            "text_color": "#343a40"
+            "ingredient_image": "shopify://shop_images/fi_1951377.svg",
+            "ingredient_name": "VITAMIN B6",
+            "ingredient_description": "<p>Boosts natural energy production</p>"
           }
         },
         "stamp_TEiQCr": {
@@ -421,35 +415,44 @@
         "stamp_UMpYPT": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_image": "shopify://shop_images/Group_2.svg",
             "stamp_alt": ""
           }
         },
         "stamp_dGHXQR": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
             "stamp_alt": ""
+          }
+        },
+        "button_8Am9WF": {
+          "type": "button",
+          "settings": {
+            "button_text": "Get CrewFuel Today",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
           }
         },
         "stamp_c4jt4y": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_image": "shopify://shop_images/Group_3.svg",
             "stamp_alt": ""
           }
         },
         "stamp_jfUbAB": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_image": "shopify://shop_images/Group_4.svg",
             "stamp_alt": ""
           }
         },
         "stamp_9WpY3D": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Object.svg",
+            "stamp_image": "shopify://shop_images/Group_5.svg",
             "stamp_alt": ""
           }
         }
@@ -463,10 +466,10 @@
         "ingredient_YgaKQe",
         "ingredient_dC4tm3",
         "ingredient_q63eNr",
-        "button_8Am9WF",
         "stamp_TEiQCr",
         "stamp_UMpYPT",
         "stamp_dGHXQR",
+        "button_8Am9WF",
         "stamp_c4jt4y",
         "stamp_jfUbAB",
         "stamp_9WpY3D"
@@ -550,6 +553,10 @@
       ],
       "name": "Testimonials Slider",
       "settings": {
+        "background_color": "#485460",
+        "background_gradient": false,
+        "background_gradient_color_1": "#343a40",
+        "background_gradient_color_2": "#343a40",
         "heading": "Hear From Our Valued Clients: Their Experiences and Insights",
         "heading_alignment": "center",
         "columns": 1,
@@ -670,6 +677,10 @@
       ],
       "name": "Product Table",
       "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "heading": "<p>Not Another Energy Drink.</p><p>Not Just Electrolytes.</p>",
         "heading_alignment": "center",
         "column_1_image": "shopify://shop_images/b2c39491d9337786e70b17a316ffa2374a4b7e05.png",
@@ -700,20 +711,20 @@
           "type": "card",
           "settings": {
             "alignment": "center",
-            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
-            "heading": "Replenish Hydration",
-            "subheading": "Fuel Your Performance.",
-            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+            "image": "shopify://shop_images/0496e65857a46dd761387ea4b2434365982b39f2.webp",
+            "heading": "Replenish Energy",
+            "subheading": "You Sweat. You Deplete.",
+            "description": "<p>Sweat drains sodium, potassium, and magnesium — CrewFuel replaces them to keep you hydrated through long hours.</p>"
           }
         },
         "card_WwFQm6": {
           "type": "card",
           "settings": {
             "alignment": "center",
-            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
-            "heading": "Replenish Hydration",
-            "subheading": "Fuel Your Performance.",
-            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+            "image": "shopify://shop_images/e5e2475e53ef2420b95aae0c4ee1ec5947197a2a.webp",
+            "heading": "Replenish Focus",
+            "subheading": "Go the Extra Mile.",
+            "description": "<p>Formulated for sustained release, CrewFuel helps you maintain peak performance during extended activities.</p>"
           }
         },
         "card_kXaYXE": {
@@ -735,6 +746,10 @@
       ],
       "name": "Testimonials Slider Cards",
       "settings": {
+        "background_color": "#343a40",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "heading": "<p>Depletion Is the Real Enemy, CrewFuel was built to fight it</p>",
         "heading_alignment": "center",
         "description": "<p>What Depletion Looks Like:</p>",
@@ -797,6 +812,10 @@
       ],
       "name": "Product Guarantee",
       "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#343a40",
+        "background_gradient_color_2": "#495561",
         "heading": "<p>Fuel That Holds Up — or You Get Your Money Back.</p>",
         "heading_alignment": "center",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
@@ -877,6 +896,10 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "background_color": "#495561",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "image": "shopify://shop_images/IMG_8349_1.webp",
         "height": "adapt",
         "desktop_image_width": "medium",
@@ -1014,6 +1037,10 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
+        "background_color": "#485460",
+        "background_gradient": true,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "caption": "",
         "heading": "Frequently Asked Questions",
         "heading_size": "h1",
@@ -1032,6 +1059,10 @@
       "type": "get-in-touch",
       "name": "Get in Touch",
       "settings": {
+        "background_color": "#353b42",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
         "image": "shopify://shop_images/Group_4.png",
         "heading": "Get In touch",
         "description": "<p>Have any queries or need assistance? Our team is always ready to provide the help you need. Feel free to drop us a message and we'll get back to you as soon as possible.</p>",

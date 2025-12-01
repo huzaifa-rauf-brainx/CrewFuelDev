@@ -13,6 +13,12 @@
       padding-bottom: {{ section.settings.padding_bottom }}px;
     }
   }
+
+  .multicolumn-card__image {
+    width: {{ section.settings.image_size }}px !important;
+    height: {{ section.settings.image_size }}px !important;
+    object-fit: cover;
+  }
 {%- endstyle -%}
 
 {%- liquid
@@ -199,6 +205,16 @@
     "groups": ["header", "footer"]
   },
   "settings": [
+    {
+      "type": "range",
+      "id": "image_size",
+      "min": 50,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "Image width",
+      "default": 50
+    },
     {
       "type": "inline_richtext",
       "id": "title",
