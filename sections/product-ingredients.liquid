@@ -1,6 +1,3 @@
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-
 {%- style -%}
   .section-{{ section.id }}-padding {
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
@@ -37,8 +34,16 @@
     padding: 0 2rem;
   }
 
+  .product-ingredients-{{ section.id }}__heading-container {
+    justify-self: center;
+  }
+
   .product-ingredients-{{ section.id }}__heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    font-weight: 400;
     margin-bottom: 4rem;
+    max-width: 850px;
   }
 
   .product-ingredients-{{ section.id }}__heading.text-left {
@@ -105,6 +110,7 @@
     display: flex;
     flex-direction: column;
     gap: 2rem;
+    margin-top: 40px;
   }
 
   .product-ingredients-{{ section.id }}__product-image-wrapper {
@@ -240,6 +246,7 @@
     align-items: center;
     gap: 2rem;
     margin-top: 3rem;
+    margin-bottom: 3rem;
     flex-wrap: wrap;
   }
 
@@ -293,16 +300,21 @@
     .product-ingredients-{{ section.id }}__stamp img {
         width: 45px;
     }
+    .product-ingredients-{{ section.id }}__heading {
+      font-size: 36px;
+    }
   }
 {%- endstyle -%}
 
 <div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
   <div class="product-ingredients-{{ section.id }}__container">
-    {%- if section.settings.heading != blank -%}
-      <h2 class="product-ingredients-{{ section.id }}__heading text-{{ section.settings.heading_alignment | default: 'center' }}">
-        {{ section.settings.heading | escape }}
-      </h2>
-    {%- endif -%}
+    <div class="product-ingredients-{{ section.id }}__heading-container">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="product-ingredients-{{ section.id }}__heading text-{{ section.settings.heading_alignment | default: 'center' }}">
+          {{ section.settings.heading | escape }}
+        </h2>
+      {%- endif -%}
+    </div>
 
     <div class="product-ingredients-{{ section.id }}__content">
       <div class="product-ingredients-{{ section.id }}__mobile-swiper swiper">

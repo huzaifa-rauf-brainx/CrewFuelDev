@@ -1,0 +1,474 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    font-weight: 400;
+    margin-bottom: 2rem;
+    /* max-width: 850px; */
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__heading.text-left {
+    text-align: left;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__heading.text-center {
+    text-align: center;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__heading.text-right {
+    text-align: right;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__heading span * {
+    margin: 0;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 3rem;
+    /* max-width: 850px; */
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__description.text-left {
+    text-align: left;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__description.text-center {
+    text-align: center;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__description.text-right {
+    text-align: right;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper {
+    padding-bottom: 3rem;
+    overflow: hidden;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-prev,
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-next {
+    color: #000000;
+    width: 40px;
+    height: 40px;
+    background: #FEBC2F;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-prev::after,
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-next::after {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-buttons {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-prev,
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-button-next {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+    margin: 0;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-pagination {
+    position: relative;
+    bottom: 0;
+    margin: 0;
+    width: auto;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background: rgba(var(--color-foreground), 0.3);
+    opacity: 1;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__swiper-controls .swiper-pagination-bullet-active {
+    background: #FEBC2F;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__slide {
+    height: auto;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-content {
+    background: #FEBC2F;
+    padding: 2rem;
+    flex: 1;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-content.text-left {
+    text-align: left;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-content.text-center {
+    text-align: center;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-content.text-right {
+    text-align: right;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: #343A40;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-subheading {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: #343A40;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    color: #343A40;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    flex: 1;
+  }
+
+  .testimonials-slider-cards-{{ section.id }}__card-description * {
+    margin: 0;
+  }
+
+  @media screen and (max-width: 749px) {
+    .testimonials-slider-cards-{{ section.id }}__container {
+      padding: 0 1rem;
+    }
+
+    .testimonials-slider-cards-{{ section.id }}__heading {
+      font-size: 36px;
+    }
+
+    .testimonials-slider-cards-{{ section.id }}__card-content {
+      padding: 1.5rem;
+    }
+
+    .testimonials-slider-cards-{{ section.id }}__card-heading {
+      font-size: 24px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
+  <div class="testimonials-slider-cards-{{ section.id }}__container">
+    <div class="testimonials-slider-cards-{{ section.id }}__heading-container">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="testimonials-slider-cards-{{ section.id }}__heading text-{{ section.settings.heading_alignment | default: 'center' }}">
+          <span class="rte">{{ section.settings.heading }}</span>
+        </h2>
+      {%- endif -%}
+    </div>
+
+    {%- if section.settings.description != blank -%}
+      <div class="testimonials-slider-cards-{{ section.id }}__description text-{{ section.settings.description_alignment | default: 'center' }}">
+        {{ section.settings.description }}
+      </div>
+    {%- endif -%}
+
+    <div class="testimonials-slider-cards-{{ section.id }}__swiper swiper">
+      <div class="swiper-wrapper">
+        {%- for block in section.blocks -%}
+          <div class="swiper-slide testimonials-slider-cards-{{ section.id }}__slide" {{ block.shopify_attributes }}>
+            <div class="testimonials-slider-cards-{{ section.id }}__card">
+              {%- if block.settings.image != blank -%}
+                <img
+                  src="{{ block.settings.image | image_url: width: 400 }}"
+                  alt="{{ block.settings.heading | escape }}"
+                  class="testimonials-slider-cards-{{ section.id }}__card-image"
+                  loading="lazy"
+                >
+              {%- endif -%}
+
+              <div class="testimonials-slider-cards-{{ section.id }}__card-content text-{{ block.settings.alignment | default: 'left' }}">
+                {%- if block.settings.heading != blank -%}
+                  <h3 class="testimonials-slider-cards-{{ section.id }}__card-heading">
+                    {{ block.settings.heading | escape }}
+                  </h3>
+                {%- endif -%}
+
+                {%- if block.settings.subheading != blank -%}
+                  <div class="testimonials-slider-cards-{{ section.id }}__card-subheading">
+                    {{ block.settings.subheading | escape }}
+                  </div>
+                {%- endif -%}
+
+                {%- if block.settings.description != blank -%}
+                  <div class="testimonials-slider-cards-{{ section.id }}__card-description">
+                    {{ block.settings.description }}
+                  </div>
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+    <div class="testimonials-slider-cards-{{ section.id }}__swiper-controls">
+      <div class="swiper-pagination"></div>
+      <div class="testimonials-slider-cards-{{ section.id }}__swiper-buttons">
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const swiperEl = document.querySelector('.testimonials-slider-cards-{{ section.id }}__swiper');
+    if (swiperEl) {
+      const columns = {{ section.settings.columns | default: 3 }};
+      const slidesPerView = Math.min(columns, 4);
+      const container = swiperEl.closest('.testimonials-slider-cards-{{ section.id }}__container');
+      
+      new Swiper(swiperEl, {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        breakpoints: {
+          640: {
+            slidesPerView: Math.min(2, slidesPerView),
+            spaceBetween: 20
+          },
+          990: {
+            slidesPerView: slidesPerView,
+            spaceBetween: 30
+          }
+        },
+        navigation: {
+          nextEl: container.querySelector('.swiper-button-next'),
+          prevEl: container.querySelector('.swiper-button-prev')
+        },
+        pagination: {
+          el: container.querySelector('.swiper-pagination'),
+          clickable: true
+        }
+      });
+    }
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Testimonials Slider Cards",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_alignment",
+      "label": "Heading alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description"
+    },
+    {
+      "type": "select",
+      "id": "description_alignment",
+      "label": "Description alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "range",
+      "id": "columns",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3,
+      "label": "Columns of slider"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Card",
+      "settings": [
+        {
+          "type": "select",
+          "id": "alignment",
+          "label": "Card Content Alignment",
+          "options": [
+            {
+              "value": "left",
+              "label": "Left"
+            },
+            {
+              "value": "center",
+              "label": "Center"
+            },
+            {
+              "value": "right",
+              "label": "Right"
+            }
+          ],
+          "default": "left"
+        },
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "text",
+          "id": "subheading",
+          "label": "Subheading"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials Slider Cards",
+      "blocks": [
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        },
+        {
+          "type": "card"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

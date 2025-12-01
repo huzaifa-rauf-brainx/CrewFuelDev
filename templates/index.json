@@ -156,6 +156,7 @@
             "text": "<p>Clean caffeine + high-output electrolytes built for long, physical work.</p>",
             "text_style": "body",
             "color": "#ffffff",
+            "text_transform": "capitalize",
             "font_family": "Roboto"
           }
         },
@@ -480,6 +481,566 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "testimonials_slider_jBBHGX": {
+      "type": "testimonials-slider",
+      "blocks": {
+        "testimonial_3MAAQ8": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I’ve been trying to cut back on energy drinks. This has been a good replacement — still gives me a boost but without the crash or the heavy feeling.</em></p>",
+            "name": "Dan M. - Electrician",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_Bk7pEz": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Badass brand doing things right. Glad to support ’em — plus it tastes better than anything else I’ve tried.</em></p>",
+            "name": "Derek W. - Tradesman",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_w4GmWK": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Easy swap from the energy drinks I used to down. Doesn’t make me crash and doesn’t taste like chemicals.</em></p>",
+            "name": "Caleb M. — Commercial Carpenter",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_Rnwxmy": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Not sugary and not too sweet. Just something easy to sip while I’m working that actually helps.</em></p>",
+            "name": "Rob D. - Welder",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_8wgRFC": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I keep a couple packs in my truck. Easy to mix, tastes good, and just convenient to have on hand. Happy to support these guys</em></p>",
+            "name": "Steve P. — Warehouse Worker",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_3MAAQ8",
+        "testimonial_Bk7pEz",
+        "testimonial_w4GmWK",
+        "testimonial_Rnwxmy",
+        "testimonial_8wgRFC"
+      ],
+      "name": "Testimonials Slider",
+      "settings": {
+        "heading": "Hear From Our Valued Clients: Their Experiences and Insights",
+        "heading_alignment": "center",
+        "columns": 1,
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_table_9jwcTR": {
+      "type": "product-table",
+      "blocks": {
+        "row_ABXeaG": {
+          "type": "row",
+          "settings": {
+            "name": "Jobsite-Level Electrolytes (High Sodium)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_tDqqAt": {
+          "type": "row",
+          "settings": {
+            "name": "Clean, Balanced Caffeine (No Crash)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_yGBczb": {
+          "type": "row",
+          "settings": {
+            "name": "Zero Sugar, Zero Dyes, Zero Bullshit",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_LFgdaM": {
+          "type": "row",
+          "settings": {
+            "name": "L-Theanine for Smooth, Steady Energy",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_8YKkW4": {
+          "type": "row",
+          "settings": {
+            "name": "Essential Vitamins (B6, B12, C)",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_aGmB74": {
+          "type": "row",
+          "settings": {
+            "name": "Designed for Demanding Work",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "row_cN64E7": {
+          "type": "row",
+          "settings": {
+            "name": "Made in the USA",
+            "column_1": true,
+            "column_2": true,
+            "column_3": true
+          }
+        },
+        "row_wni9q8": {
+          "type": "row",
+          "settings": {
+            "name": "60-Day Guarantee",
+            "column_1": true,
+            "column_2": false,
+            "column_3": false
+          }
+        },
+        "built_for_baQirN": {
+          "type": "built_for",
+          "settings": {
+            "heading": "Built For:",
+            "image_1": "shopify://shop_images/contrast-drop-fill.svg",
+            "name_1": "Hydration",
+            "image_2": "shopify://shop_images/flashlight-fill.svg",
+            "name_2": "Energy",
+            "image_3": "shopify://shop_images/Frame_2147224594.svg",
+            "name_3": "Focus"
+          }
+        },
+        "button_niqPxk": {
+          "type": "button",
+          "settings": {
+            "button_text": "Shop CrewFuel",
+            "button_link": "shopify://pages/contact",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40",
+            "position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "row_ABXeaG",
+        "row_tDqqAt",
+        "row_yGBczb",
+        "row_LFgdaM",
+        "row_8YKkW4",
+        "row_aGmB74",
+        "row_cN64E7",
+        "row_wni9q8",
+        "built_for_baQirN",
+        "button_niqPxk"
+      ],
+      "name": "Product Table",
+      "settings": {
+        "heading": "<p>Not Another Energy Drink.</p><p>Not Just Electrolytes.</p>",
+        "heading_alignment": "center",
+        "column_1_image": "shopify://shop_images/b2c39491d9337786e70b17a316ffa2374a4b7e05.png",
+        "column_1_heading": "",
+        "column_2_image": "shopify://shop_images/81956f1e0fdb42f8a8ea3ae2cd59e59fc8a5dd2f.png",
+        "column_2_heading": "Typical Energy Drinks",
+        "column_3_image": "shopify://shop_images/f7a20906ecfb6cc0aeb3028e31586fdde2a49668.png",
+        "column_3_heading": "Typical Electrolyte Powder",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "testimonials_slider_cards_ihnUAJ": {
+      "type": "testimonials-slider-cards",
+      "blocks": {
+        "card_Vbdeqq": {
+          "type": "card",
+          "settings": {
+            "alignment": "center",
+            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
+            "heading": "Replenish Hydration",
+            "subheading": "Fuel Your Performance.",
+            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+          }
+        },
+        "card_DTkj3F": {
+          "type": "card",
+          "settings": {
+            "alignment": "center",
+            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
+            "heading": "Replenish Hydration",
+            "subheading": "Fuel Your Performance.",
+            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+          }
+        },
+        "card_WwFQm6": {
+          "type": "card",
+          "settings": {
+            "alignment": "center",
+            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
+            "heading": "Replenish Hydration",
+            "subheading": "Fuel Your Performance.",
+            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+          }
+        },
+        "card_kXaYXE": {
+          "type": "card",
+          "settings": {
+            "alignment": "center",
+            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
+            "heading": "Replenish Hydration",
+            "subheading": "Fuel Your Performance.",
+            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "card_Vbdeqq",
+        "card_DTkj3F",
+        "card_WwFQm6",
+        "card_kXaYXE"
+      ],
+      "name": "Testimonials Slider Cards",
+      "settings": {
+        "heading": "<p>Depletion Is the Real Enemy, CrewFuel was built to fight it</p>",
+        "heading_alignment": "center",
+        "description": "<p>What Depletion Looks Like:</p>",
+        "description_alignment": "center",
+        "columns": 3,
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "product_guarantee_YLkXFa": {
+      "type": "product-guarantee",
+      "blocks": {
+        "guarantee_reNV9V": {
+          "type": "guarantee",
+          "settings": {
+            "image": "shopify://shop_images/f25c4b976d8ec2e150c0b42dba0c1dff2de12c01.webp",
+            "heading": "“crew-tough” Guarantee",
+            "subheading": "Try CrewFuel for 60 days.",
+            "description": "<p>If it doesn’t keep you hydrated, energized, and sharp on the job, you get every dollar back. No hassle. No bullshit.</p>"
+          }
+        },
+        "button_Km8fYz": {
+          "type": "button",
+          "settings": {
+            "button_text": "TRY CREWFUEL RISK-FREE",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "plus_point_aJhmVH": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Manufactured in USA"
+          }
+        },
+        "plus_point_6G3WzY": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Third Party Tested"
+          }
+        },
+        "plus_point_fUwzYh": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "cGMP Manufacturing Facilty"
+          }
+        }
+      },
+      "block_order": [
+        "guarantee_reNV9V",
+        "button_Km8fYz",
+        "plus_point_aJhmVH",
+        "plus_point_6G3WzY",
+        "plus_point_fUwzYh"
+      ],
+      "name": "Product Guarantee",
+      "settings": {
+        "heading": "<p>Fuel That Holds Up — or You Get Your Money Back.</p>",
+        "heading_alignment": "center",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_eN7C4h": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_bGh4rU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Born at sea: Why CrewFuel Exists?",
+            "heading_size": "h1",
+            "color": "#ffffff",
+            "font_family": "Bebas Neue"
+          }
+        },
+        "text_nJNNQr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>CrewFuel came from the toughest place I’ve ever worked: the decks of an Alaskan commercial fishing boat.</p><p>Eighteen+ hour days made exhaustion a safety risk, not an inconvenience. Water failed. Energy drinks failed harder—sugar highs, chemical crashes, and no real support.</p><p>I needed something that replaced what the job drained: hydration, energy, and focus. So I built it.</p><p>CrewFuel is for real workers—fishermen, tradesmen, linemen, firefighters, truckers, welders, operators—anyone earning their living the hard way and needing fuel that won’t quit before they do.</p>",
+            "text_style": "body",
+            "color": "",
+            "text_transform": "",
+            "font_family": "Roboto"
+          }
+        },
+        "button_7qbmCE": {
+          "type": "button",
+          "settings": {
+            "button_label": "LEARN MORE ABOUT CREWFUEL",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "color": "#343a40",
+            "bg_color": "#febc2f",
+            "font_family": "Roboto"
+          }
+        },
+        "plus_point_Bgtxba": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_53_28_PM_1_1.png",
+            "heading": "Rapid Hydration + Sustained Energy"
+          }
+        },
+        "plus_point_HWrbCQ": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_03_59_11_PM_1.png",
+            "heading": "Proudly made in USA"
+          }
+        },
+        "plus_point_pdTd6e": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_05_05_15_PM_1.png",
+            "heading": "60-Day Money-Back Guarantee"
+          }
+        },
+        "plus_point_Cty4Ha": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_36_55_PM_1.png",
+            "heading": "Zero Sugar"
+          }
+        }
+      },
+      "block_order": [
+        "heading_bGh4rU",
+        "text_nJNNQr",
+        "button_7qbmCE",
+        "plus_point_Bgtxba",
+        "plus_point_HWrbCQ",
+        "plus_point_pdTd6e",
+        "plus_point_Cty4Ha"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_8349_1.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_z9GnM6": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_tcKhpJ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What exactly is CrewFuel and how does it work?",
+            "icon": "none",
+            "row_content": "<p>CrewFuel is a caffeine + electrolyte hydration mix built for tough, physically demanding jobs. It replaces what long shifts drain — hydration, energy, and focus — using high-sodium electrolytes, clean caffeine, L-Theanine, and essential vitamins. No sugar.</p><p>No dyes. No BS.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_RJ8ktK": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Who is CrewFuel for?",
+            "icon": "none",
+            "row_content": "<p>CrewFuel is built for real workers — construction crews, trades, linemen, dock workers, mechanics, first responders, fishermen, and anyone who spends long hours on their feet. If your job leaves you sweaty, drained, or mentally foggy, CrewFuel was made for you.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_XKzmCJ": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will I feel the effects?",
+            "icon": "none",
+            "row_content": "<p>Most people feel CrewFuel kick in within 10–20 minutes.</p><p>Hydration hits first, then a smooth energy lift, followed by clearer focus. No jitters, no spike-and-crash — just steady output.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_7EKbD8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is CrewFuel better than regular energy drinks or simple electrolytes?",
+            "icon": "none",
+            "row_content": "<p>Energy drinks give you caffeine and sugar, but no hydration. Electrolyte powders give you hydration, but no energy or focus. CrewFuel gives you all three — hydration + energy + focus — in one clean formula designed for long shifts, not gym sessions.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LdyR4U": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How much caffeine is in CrewFuel, and will it make me jittery or crash?",
+            "icon": "none",
+            "row_content": "<p>Each stick has 150mg of clean caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LPkGDT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does CrewFuel have sugar, dyes, or artificial ingredients?",
+            "icon": "none",
+            "row_content": "<p>Nope.</p><p>CrewFuel is zero sugar, zero artificial colors, zero dyes, and zero garbage. Just ingredients that help you perform — nothing that slows you down.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CYUqMm": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I take CrewFuel, and how often should I use it?",
+            "icon": "none",
+            "row_content": "<p>Mix one stick with 20-32oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Rwbajm": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is CrewFuel safe for daily use, and does it fit my work schedule?",
+            "icon": "none",
+            "row_content": "<p>Yes — CrewFuel is made for daily, consistent use.  It’s third-party tested, made in the USA, and manufactured in a cGMP facility.  Whether you work early mornings, night shifts, or 12-hour days, CrewFuel gives you steady fuel, not a crash.</p>",
+            "page": ""
+          }
+        },
+        "button_rttTcU": {
+          "type": "button",
+          "settings": {
+            "button_text": "Try CrewFuel Risk-Free",
+            "button_link": "",
+            "bg_color": "#febc2f",
+            "text_color": "#343a40"
+          }
+        },
+        "plus_point_L8gpRn": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Crew-tested"
+          }
+        },
+        "plus_point_bMGdJk": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Third-party verified"
+          }
+        },
+        "plus_point_yBgwgA": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/tick-circle.svg_fill.svg",
+            "heading": "Made in the USA"
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_tcKhpJ",
+        "collapsible_row_RJ8ktK",
+        "collapsible_row_XKzmCJ",
+        "collapsible_row_7EKbD8",
+        "collapsible_row_LdyR4U",
+        "collapsible_row_LPkGDT",
+        "collapsible_row_CYUqMm",
+        "collapsible_row_Rwbajm",
+        "button_rttTcU",
+        "plus_point_L8gpRn",
+        "plus_point_bMGdJk",
+        "plus_point_yBgwgA"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 60
+      }
+    },
+    "get_in_touch_EfaWk3": {
+      "type": "get-in-touch",
+      "name": "Get in Touch",
+      "settings": {
+        "image": "shopify://shop_images/Group_4.png",
+        "heading": "Get In touch",
+        "description": "<p>Have any queries or need assistance? Our team is always ready to provide the help you need. Feel free to drop us a message and we'll get back to you as soon as possible.</p>",
+        "email_icon": "shopify://shop_images/Capa_1.svg",
+        "email": "support@crewfuel.com",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -487,6 +1048,13 @@
     "running_banner_jamRgA",
     "image_with_text_KYEBiP",
     "multicolumn_videos_xme4rb",
-    "product_ingredients_hkGDRg"
+    "product_ingredients_hkGDRg",
+    "testimonials_slider_jBBHGX",
+    "product_table_9jwcTR",
+    "testimonials_slider_cards_ihnUAJ",
+    "product_guarantee_YLkXFa",
+    "image_with_text_eN7C4h",
+    "collapsible_content_z9GnM6",
+    "get_in_touch_EfaWk3"
   ]
 }

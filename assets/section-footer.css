@@ -127,7 +127,7 @@
 
 .footer-block--newsletter {
   display: flex;
-  align-items: flex-end;
+  align-items: flex-start;
   margin-top: 3rem;
   gap: 1rem;
 }
@@ -145,7 +145,7 @@
 @media screen and (min-width: 750px) {
   .footer-block--newsletter {
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: space-between;
   }
 }
 
@@ -177,7 +177,7 @@
 
 .footer-block__newsletter {
   text-align: center;
-  flex-grow: 1;
+  /* flex-grow: 1; */
 }
 
 .newsletter-form__field-wrapper {
@@ -188,7 +188,7 @@
   /* Pushes other components to the right of the flexbox */
   .footer-block__newsletter:not(:only-child) {
     text-align: left;
-    margin-right: auto;
+    /* margin-right: auto; */
   }
 
   .footer-block__newsletter:not(:only-child) .footer__newsletter {
