@@ -1037,6 +1037,7 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
+        "section_id": "faqs-section",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",
@@ -1059,6 +1060,7 @@
       "type": "get-in-touch",
       "name": "Get in Touch",
       "settings": {
+        "section_id": "contact",
         "background_color": "#353b42",
         "background_gradient": false,
         "background_gradient_color_1": "#495561",

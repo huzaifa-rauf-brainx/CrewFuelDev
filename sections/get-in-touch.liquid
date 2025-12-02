@@ -105,7 +105,7 @@
   }
 {%- endstyle -%}
 
-<div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
+<div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient"{% if section.settings.section_id != blank %} id="{{ section.settings.section_id }}"{% endif %}>
   <div class="get-in-touch-{{ section.id }}__container page-width">
     <div class="get-in-touch-{{ section.id }}__grid">
       {%- if section.settings.image != blank -%}
@@ -160,6 +160,11 @@
   "tag": "section",
   "class": "section",
   "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID"
+    },
     {
         "type": "color",
         "id": "background_color",

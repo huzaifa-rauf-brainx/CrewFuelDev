@@ -14,6 +14,7 @@
       "blocks": {
         "vendor": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "{{ product.vendor }}",
             "text_style": "uppercase"
@@ -23,12 +24,12 @@
           "type": "title",
           "settings": {}
         },
-        "description": {
-          "type": "description",
-          "settings": {}
-        },
         "price": {
           "type": "price",
+          "settings": {}
+        },
+        "description": {
+          "type": "description",
           "settings": {}
         },
         "variant_picker": {
@@ -45,8 +46,8 @@
         "buy_buttons": {
           "type": "buy_buttons",
           "settings": {
-            "show_dynamic_checkout": true,
-            "show_gift_card_recipient": true
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
           }
         },
         "share": {
@@ -91,7 +92,8 @@
             "heading": "Description",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_wJxF8f": {
@@ -100,7 +102,8 @@
             "heading": "Key Benefits",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_EhJm7V": {
@@ -109,7 +112,8 @@
             "heading": "Ingredients & What They Do",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_bPhe76": {
@@ -118,7 +122,8 @@
             "heading": "How To Use",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_Fk7RPX": {
@@ -127,7 +132,8 @@
             "heading": "Subscription Benefits",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_y9yeq7": {
@@ -136,7 +142,8 @@
             "heading": "Money Back Guarantee",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_FUdrN3": {
@@ -145,7 +152,8 @@
             "heading": "Quality & Safety",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         },
         "collapsible_tab_iBdYnF": {
@@ -154,15 +162,16 @@
             "heading": "Shipping",
             "icon": "none",
             "content": "",
-            "page": ""
+            "page": "",
+            "accordion_title_font": "Roboto"
           }
         }
       },
       "block_order": [
         "vendor",
         "title",
-        "description",
         "price",
+        "description",
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
@@ -185,7 +194,7 @@
         "constrain_to_viewport": true,
         "media_fit": "cover",
         "gallery_layout": "stacked",
-        "mobile_thumbnails": "hide",
+        "mobile_thumbnails": "show",
         "media_position": "left",
         "image_zoom": "none",
         "hide_variants": true,
@@ -861,6 +870,68 @@
         "padding_bottom": 36
       }
     },
+    "product_making_WUwq6j": {
+      "type": "product-making",
+      "blocks": {
+        "step_VRWBBX": {
+          "type": "step",
+          "settings": {
+            "heading": "Clean, Honest Ingredients",
+            "description": "<p>We use only high-quality ingredients — no sugar, no dyes, no fillers, no cheap shortcuts. Just clean fuel built for people who work hard.</p>",
+            "bg_color": "#495561"
+          }
+        },
+        "step_Ur3q6M": {
+          "type": "step",
+          "settings": {
+            "heading": "Made in the USA",
+            "description": "<p>Every batch of CrewFuel is blended and packaged in a U.S.-based facility that meets strict quality and safety standards.</p>",
+            "bg_color": "#495561"
+          }
+        },
+        "step_8YiVGy": {
+          "type": "step",
+          "settings": {
+            "heading": "cGMP + FDA-Registered Facility",
+            "description": "<p>Our manufacturing facility follows current Good Manufacturing Practices and is FDA-registered — meaning every step is monitored for consistency, purity, and safety.</p>",
+            "bg_color": "#495561"
+          }
+        },
+        "step_Pa6Ye3": {
+          "type": "step",
+          "settings": {
+            "heading": "Third-Party Tested",
+            "description": "<p>Each batch is tested by independent labs to confirm quality, potency, and the absence of contaminants. You get exactly what’s on the label — nothing more, nothing less.</p>",
+            "bg_color": "#495561"
+          }
+        },
+        "step_UE3KPf": {
+          "type": "step",
+          "settings": {
+            "heading": "No Proprietary Blends — Full Transparency",
+            "description": "<p>No mystery mixes. No hidden dosages. We clearly show the amount of every ingredient so you always know what you’re putting in your body.</p>",
+            "bg_color": "#495561"
+          }
+        }
+      },
+      "block_order": [
+        "step_VRWBBX",
+        "step_Ur3q6M",
+        "step_8YiVGy",
+        "step_Pa6Ye3",
+        "step_UE3KPf"
+      ],
+      "name": "Product Making",
+      "settings": {
+        "heading": "How Its Made",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "image": "shopify://shop_images/Rectangle_27.jpg",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "product_guarantee_8Pc7ji": {
       "type": "product-guarantee",
       "blocks": {
@@ -1046,6 +1117,7 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
+        "section_id": "",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",
@@ -1075,6 +1147,7 @@
     "product_table_bwBGEQ",
     "product_ingredients_EabDTU",
     "testimonials_slider_XbmHnE",
+    "product_making_WUwq6j",
     "product_guarantee_8Pc7ji",
     "collapsible_content_r7pUcB"
   ]

@@ -70,6 +70,26 @@
       max-width: 100%;
       display: block;
     }
+
+    .product .accordion {
+      background: transparent;
+      margin-bottom: 0;
+      padding: 0;
+      border-bottom: 1px solid #E6E6E7 !important;
+      border-radius: 0;
+    }
+    .product .accordion__title {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    @media screen and (max-width: 749px) {
+      .main-product-{{ section.id }}__image-row-item img {
+        width: 60px;
+        height: 60px;
+      }
+    }
   {%- endstyle -%}
 
   <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
@@ -248,7 +268,7 @@
                     <summary>
                       <div class="summary__title">
                         {% render 'icon-accordion', icon: block.settings.icon %}
-                        <h2 class="h4 accordion__title inline-richtext">
+                        <h2 class="h4 accordion__title inline-richtext" style="font-family: '{{ block.settings.accordion_title_font | default: "Bebas Neue" }}', sans-serif;">
                           {{ block.settings.heading | default: block.settings.page.title | escape }}
                         </h2>
                       </div>
@@ -1249,6 +1269,26 @@
           "type": "page",
           "id": "page",
           "label": "t:sections.main-product.blocks.collapsible_tab.settings.page.label"
+        },
+        {
+          "type": "select",
+          "id": "accordion_title_font",
+          "label": "Accordion title font",
+          "options": [
+            {
+              "value": "Bebas Neue",
+              "label": "Bebas Neue"
+            },
+            {
+              "value": "Inter",
+              "label": "Inter"
+            },
+            {
+              "value": "Roboto",
+              "label": "Roboto"
+            }
+          ],
+          "default": "Bebas Neue"
         }
       ]
     },
