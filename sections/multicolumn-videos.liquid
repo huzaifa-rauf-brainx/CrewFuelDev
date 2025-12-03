@@ -162,17 +162,22 @@
   .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination {
     position: relative;
     bottom: auto;
-    margin-top: 2rem;
+    margin-top: 3rem;
     text-align: center;
   }
 
   .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination-bullet {
-    background: #FEBC2F;
-    opacity: 0.3;
+    width: 12px;
+    height: 12px;
+    background: transparent;
+    border: 1px solid #FEBC2F;
+    opacity: 1;
+    margin: 0 10px !important;
   }
 
   .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination-bullet-active {
     background: #FEBC2F;
+    border: 1px solid #FEBC2F;
     opacity: 1;
   }
 

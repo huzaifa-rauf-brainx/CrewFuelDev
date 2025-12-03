@@ -95,7 +95,8 @@
       ],
       "settings": {
         "image": "shopify://shop_images/0cf714d4-cc0e-4c33-ba3c-e1e03ec72298_2.png",
-        "mobile_image": "shopify://shop_images/0cf714d4-cc0e-4c33-ba3c-e1e03ec72298_2_0d5a9407-3f0f-459d-9c08-6876b130c816.png",
+        "mobile_image": "shopify://shop_images/Rectangle_3069_1.png",
+        "banner_bottom_image": "shopify://shop_images/Frame_2147224754.png",
         "image_overlay_opacity": 30,
         "image_height": "adapt",
         "image_behavior": "none",
@@ -105,7 +106,7 @@
         "text_max_width": 550,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "stack_images_on_mobile": false,
-        "mobile_content_alignment": "left",
+        "mobile_content_alignment": "center",
         "show_text_below": false
       }
     },

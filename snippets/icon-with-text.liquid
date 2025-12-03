@@ -36,6 +36,20 @@
     assign text_only_all_items = false
   endif
 -%}
+
+{%- style -%}
+  .icon-with-text img {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 5px;
+  }
+  .icon-with-text__item span {
+    color: #0E254A;
+    font-size: 12px;
+    font-weight: 500;
+  }
+{%- endstyle -%}
+
 <ul
   class="icon-with-text icon-with-text--{{ block.settings.layout }} list-unstyled{% if text_only_all_items %} icon-with-text--text-only{% endif %}"
   {{ block.shopify_attributes }}

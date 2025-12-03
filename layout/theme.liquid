@@ -299,6 +299,7 @@
     </script>
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    {{ 'subscription-widget.css' | asset_url | stylesheet_tag }}
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
@@ -376,6 +377,197 @@
     {%- if settings.cart_type == 'drawer' -%}
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
+
+    <script>
+      (function() {
+        function injectSubscriptionWidgetCSS() {
+          const widget = document.querySelector('recharge-subscription-widget');
+          if (!widget) return false;
+
+          const cssUrl = '{{ "subscription-widget.css" | asset_url }}';
+          
+          if (widget.shadowRoot) {
+            const existingStyle = widget.shadowRoot.querySelector('style[data-subscription-widget-css]');
+            if (existingStyle) return true;
+
+            const tickSvgUrl = '{{ "tick-point.svg" | asset_url }}';
+            
+            fetch(cssUrl)
+              .then(response => response.text())
+              .then(cssText => {
+                const style = document.createElement('style');
+                style.setAttribute('data-subscription-widget-css', 'true');
+                style.textContent = cssText.replace('TICK_SVG_URL_PLACEHOLDER', tickSvgUrl);
+                widget.shadowRoot.appendChild(style);
+              })
+              .catch(() => {
+                const link = document.createElement('link');
+                link.setAttribute('data-subscription-widget-css', 'true');
+                link.rel = 'stylesheet';
+                link.href = cssUrl;
+                widget.shadowRoot.appendChild(link);
+              });
+            return true;
+          } else {
+            const existingLink = document.querySelector(`link[href="${cssUrl}"]`);
+            if (!existingLink) {
+              const link = document.createElement('link');
+              link.rel = 'stylesheet';
+              link.href = cssUrl;
+              document.head.appendChild(link);
+            }
+            return true;
+          }
+        }
+
+        function initSubscriptionWidgetCSS() {
+          injectSubscriptionWidgetCSS();
+
+          const observer = new MutationObserver(function(mutations) {
+            if (document.querySelector('recharge-subscription-widget')) {
+              injectSubscriptionWidgetCSS();
+            }
+          });
+
+          observer.observe(document.body, {
+            childList: true,
+            subtree: true
+          });
+
+          setTimeout(injectSubscriptionWidgetCSS, 1000);
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', initSubscriptionWidgetCSS);
+        } else {
+          initSubscriptionWidgetCSS();
+        }
+      })();
+    </script>
+
+    <script>
+      (function() {
+        let observer = null;
+
+        function handleOnetimeSelectionChange(isSelected) {
+          const savingMessageContainer = document.querySelector('.product__saving-message-container');
+          const savingPrice = document.querySelector('.product__saving-price');
+          const savingComparePrice = document.querySelector('.product__saving-compare-price');
+
+          if (isSelected) {
+            if (savingMessageContainer) savingMessageContainer.style.display = 'none';
+            if (savingPrice) savingPrice.style.display = 'none';
+            if (savingComparePrice) {
+              savingComparePrice.style.textDecoration = 'none';
+              savingComparePrice.style.color = '#343A40';
+              savingComparePrice.style.opacity = '1';
+            }
+          } else {
+            if (savingMessageContainer) savingMessageContainer.style.display = '';
+            if (savingPrice) savingPrice.style.display = '';
+            if (savingComparePrice) {
+              savingComparePrice.style.textDecoration = 'line-through';
+              savingComparePrice.style.color = '';
+              savingComparePrice.style.opacity = '';
+            }
+          }
+        }
+
+        function checkOnetimeState() {
+          let onetimeElement = document.querySelector('.rc-selection__onetime');
+          
+          if (!onetimeElement) {
+            const widget = document.querySelector('recharge-subscription-widget');
+            if (widget && widget.shadowRoot) {
+              onetimeElement = widget.shadowRoot.querySelector('.rc-selection__onetime');
+            }
+            if (!onetimeElement && widget) {
+              onetimeElement = widget.querySelector('.rc-selection__onetime');
+            }
+          }
+
+          if (onetimeElement) {
+            handleOnetimeSelectionChange(onetimeElement.hasAttribute('rc-selected'));
+            return true;
+          }
+          return false;
+        }
+
+        function initObserver() {
+          const widget = document.querySelector('recharge-subscription-widget');
+          if (!widget) return false;
+
+          const targetRoot = widget.shadowRoot || widget;
+
+          if (observer) {
+            observer.disconnect();
+          }
+
+          observer = new MutationObserver(function() {
+            checkOnetimeState();
+          });
+
+          observer.observe(targetRoot, {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: ['rc-selected']
+          });
+
+          return checkOnetimeState();
+        }
+
+        function init() {
+          if (initObserver()) {
+            return;
+          }
+
+          const widgetObserver = new MutationObserver(function() {
+            const widget = document.querySelector('recharge-subscription-widget');
+            if (widget) {
+              setTimeout(function() {
+                if (initObserver()) {
+                  widgetObserver.disconnect();
+                }
+              }, 100);
+            }
+          });
+
+          widgetObserver.observe(document.body, {
+            childList: true,
+            subtree: true
+          });
+
+          setTimeout(function() {
+            widgetObserver.disconnect();
+            initObserver();
+          }, 3000);
+
+          const intervalId = setInterval(function() {
+            if (checkOnetimeState()) {
+              clearInterval(intervalId);
+            }
+          }, 500);
+
+          setTimeout(function() {
+            clearInterval(intervalId);
+          }, 10000);
+        }
+
+        document.addEventListener('click', function(e) {
+          const widget = document.querySelector('recharge-subscription-widget');
+          if (widget && (widget.contains(e.target) || widget.shadowRoot?.contains(e.target))) {
+            setTimeout(checkOnetimeState, 50);
+          }
+        });
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init);
+        } else {
+          init();
+        }
+      })();
+    </script>
 
     <script>
       (function() {

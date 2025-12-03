@@ -90,6 +90,82 @@
         height: 60px;
       }
     }
+
+    .product__saving-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .product__saving-compare-price {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      color: #343A40;
+      opacity: 0.4;
+      letter-spacing: 0;
+      font-weight: 400;
+      text-decoration: line-through;
+    }
+
+    .product__saving-price {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 32px;
+      color: #343A40;
+      letter-spacing: 0;
+      font-weight: 400;
+    }
+
+    .product__savings,
+    .product__saving-message-percentage {
+      font-family: 'Roboto', sans-serif;
+      font-size: 30px;
+      color: #E38D1F;
+      letter-spacing: 0;
+    }
+
+    .product__savings {
+      font-weight: 400;
+    }
+
+    .product__saving-message-percentage {
+      font-weight: 900;
+    }
+
+    .product__description {
+      margin-top: 0 !important;
+    }
+
+    .product__description span {
+      font-family: 'Roboto', sans-serif;
+      font-size: 16px;
+      color: #343A40;
+      letter-spacing: 0;
+      font-weight: 600;
+      text-transform: capitalize;
+    }
+
+    .product__description p {
+      line-height: 24px;
+    }
+
+    .product__title h1,
+    .product__title h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      color: #343A40;
+      font-size: 56px;
+      font-weight: 400;
+      letter-spacing: 0;
+      line-height: 64px;
+      margin: 0;
+    }
+
+    @media screen and (max-width: 767px) {
+      .product__savings,
+      .product__saving-message-percentage {
+        font-size: 24px;
+      }
+    }
   {%- endstyle -%}
 
   <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
@@ -163,7 +239,8 @@
                   {%- render 'price',
                     product: product,
                     use_variant: true,
-                    show_badges: true,
+                    show_badges: false,
+                    show_off_percentage: true,
                     price_class: 'price--large'
                   -%}
                 </div>
@@ -192,6 +269,36 @@
                     <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
                     {{ form | payment_terms }}
                   {%- endform -%}
+                </div>
+              {%- when 'product_saving' -%}
+                <div id="product-saving-{{ section.id }}" class="product__saving" {{ block.shopify_attributes }}>
+                  {%- assign variant = product.selected_or_first_available_variant -%}
+                  {%- assign original_price = variant.price -%}
+                  {%- assign discount_percentage = 33.35 -%}
+                  {%- assign discount_factor = 100.0 | minus: discount_percentage -%}
+                  {%- assign discounted_price = original_price | times: discount_factor | divided_by: 100.0 | round -%}
+                  {%- if original_price > 0 -%}
+                    <div class="product__saving-content">
+                      <div>
+                        <span class="product__saving-compare-price">
+                          {{ original_price | money }}
+                        </span>
+                        <span class="product__saving-price">{{ discounted_price | money }}</span>
+                      </div>
+                      <div class="product__saving-message-container">
+                        <span class="product__savings">You're</span>
+                        <span class="product__saving-message-percentage">SAVING {{ discount_percentage }}% !</span> 
+                      </div>
+                    </div>
+                  {%- else -%}
+                    <div class="product__saving-content hidden">
+                      <span class="product__saving-price"></span>
+                      <span class="product__saving-compare-price">
+                        <s></s>
+                      </span>
+                      <span class="product__saving-message"></span>
+                    </div>
+                  {%- endif -%}
                 </div>
               {%- when 'inventory' -%}
                 <p
@@ -843,6 +950,7 @@
     <script type="application/ld+json">
       {{ product | structured_data }}
     </script>
+
   </div>
 </product-info>
 
@@ -895,6 +1003,11 @@
     {
       "type": "price",
       "name": "t:sections.main-product.blocks.price.name",
+      "limit": 1
+    },
+    {
+      "type": "product_saving",
+      "name": "Product Saving",
       "limit": 1
     },
     {

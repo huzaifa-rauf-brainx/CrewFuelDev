@@ -49,7 +49,7 @@
   }
 
   .banner__stars {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     gap: 3px;
   }
@@ -65,6 +65,29 @@
     line-height: 24px;
     letter-spacing: 0.05px;
     margin-left: 5px;
+  }
+  .banner__media__mobile::after,
+  .banner::after {
+    width: 0 !important;
+  }
+
+  .banner__media-mobile {
+    position: relative;
+  }
+
+  .banner__bottom-image {
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    width: 100%;
+    z-index: 3;
+    display: none;
+  }
+
+  .banner__bottom-image img {
+    width: 100%;
+    height: auto;
+    display: block;
   }
 
   @media screen and (max-width: 749px) {
@@ -84,13 +107,14 @@
       position: relative;
       order: 2;
       width: 100%;
-      padding: 2rem 1.5rem;
+      padding: 0 1.5rem;
       background-color: #343A40;
     }
 
     #Banner-{{ section.id }} .banner__box {
       width: 100%;
       max-width: 100%;
+      padding-top: 0;
     }
 
     #Banner-{{ section.id }} .banner__media-desktop {
@@ -100,11 +124,15 @@
     #Banner-{{ section.id }} .banner__media-mobile {
       display: block;
     }
+
+    #Banner-{{ section.id }} .banner__bottom-image {
+      display: block;
+    }
   }
 
   @media screen and (max-width: 576px) {
     #Banner-{{ section.id }} .banner__media {
-      min-height: 400px;
+      min-height: 450px;
     }
   }
 
@@ -211,7 +239,7 @@
     </div>
   {%- endif -%}
   {%- if mobile_image != blank -%}
-    <div class="banner__media banner__media-mobile media{% if mobile_image == blank %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
+    <div class="banner__media banner__media__mobile banner__media-mobile media{% if mobile_image == blank %} placeholder{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
       {%- liquid
         assign mobile_image_height = mobile_image.width | divided_by: mobile_image.aspect_ratio
       -%}
@@ -225,6 +253,18 @@
           widths: '375, 550, 750, 1100, 1500, 2000',
           fetchpriority: fetch_priority
       }}
+      {%- if section.settings.banner_bottom_image != blank -%}
+        <div class="banner__bottom-image zoom">
+          {{
+            section.settings.banner_bottom_image
+            | image_url: width: 2000
+            | image_tag:
+              loading: 'lazy',
+              sizes: '100vw',
+              widths: '375, 550, 750, 1100, 1500, 2000'
+          }}
+        </div>
+      {%- endif -%}
     </div>
   {%- elsif desktop_image != blank -%}
     <div class="banner__media banner__media-mobile media{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--fade-in{% endif %}">
@@ -241,6 +281,18 @@
           widths: '375, 550, 750, 1100, 1500, 2000',
           fetchpriority: fetch_priority
       }}
+      {%- if section.settings.banner_bottom_image != blank -%}
+        <div class="banner__bottom-image">
+          {{
+            section.settings.banner_bottom_image
+            | image_url: width: 2000
+            | image_tag:
+              loading: 'lazy',
+              sizes: '100vw',
+              widths: '375, 550, 750, 1100, 1500, 2000'
+          }}
+        </div>
+      {%- endif -%}
     </div>
   {%- endif -%}
   {%- if section.settings.image_2 != blank -%}
@@ -381,6 +433,11 @@
       "id": "mobile_image",
       "label": "Mobile image",
       "info": "If not set, desktop image will be used on mobile"
+    },
+    {
+      "type": "image_picker",
+      "id": "banner_bottom_image",
+      "label": "Banner Bottom Image"
     },
     {
       "type": "image_picker",

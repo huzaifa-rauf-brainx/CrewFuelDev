@@ -32,8 +32,13 @@
           "type": "description",
           "settings": {}
         },
+        "recharge_subscriptions_subscription_widget_v2_tJ7m9W": {
+          "type": "shopify://apps/recharge-subscriptions/blocks/subscription-widget-v2/371eed76-0b44-4869-9813-730372ea378e",
+          "settings": {}
+        },
         "variant_picker": {
           "type": "variant_picker",
+          "disabled": true,
           "settings": {
             "picker_type": "button",
             "swatch_shape": "circle"
@@ -41,6 +46,11 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "product_saving_PAbNqK": {
+          "type": "product_saving",
           "settings": {}
         },
         "buy_buttons": {
@@ -91,7 +101,7 @@
           "settings": {
             "heading": "Description",
             "icon": "none",
-            "content": "",
+            "content": "<p><strong>CrewFuel is a clean hydration + energy blend designed for long shifts, hot environments, and tough, physical work.<br/></strong>It delivers fast-acting electrolytes, 150mg of clean caffeine, and essential minerals to help you stay hydrated, alert, and steady through demanding days.</p><p>Formulated for tradesmen, operators, linemen, fishermen, firefighters, welders, mechanics, and anyone who relies on their body to earn a living, CrewFuel replaces what hard work drains — without the sugar, dyes, or crash from typical hydration mixes or energy drinks.</p><p><strong>And yes — it tastes damn good. Our clean mixed-berry flavor is crisp, refreshing, and easy to sip on all day. No syrupy aftertaste. No artificial sweetness. No chemical “sports drink” taste.<br/></strong>Just a smooth, refreshing flavor that makes staying hydrated effortless.</p><p>CrewFuel mixes instantly without clumps, stays light on your stomach, and gives you steady energy without the jitters or crash of canned energy drinks.</p><p>Made in the USA in a GMP-certified facility and tested by independent labs for quality and purity.<br/>We list every ingredient and its exact amount — no proprietary blends, no guessing, no BS.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -101,7 +111,7 @@
           "settings": {
             "heading": "Key Benefits",
             "icon": "none",
-            "content": "",
+            "content": "<p>✔ <strong>Hydrates fast with high-output electrolytes<br/></strong> Built to replace real sweat loss from physical work.</p><p>✔ <strong>150mg clean caffeine for steady, crash-free energy<br/></strong> Strong enough for early mornings and long days.</p><p>✔ <strong>Zero sugar, zero dyes, no BS<br/></strong> Clean formula. Nothing you don’t need.</p><p>✔ <strong>Delicious, refreshing flavor<br/></strong> Crisp lemon-lime that’s easy to sip all day.</p><p>✔ <strong>Built for demanding shifts and tough conditions<br/></strong> Hydration + focus + energy for real physical work.</p><p>✔ <strong>Mixes clean in seconds</strong> Tear, pour, shake once — get back to the job.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -111,7 +121,7 @@
           "settings": {
             "heading": "Ingredients & What They Do",
             "icon": "none",
-            "content": "",
+            "content": "<h3><strong>Clean Caffeine</strong></h3><p>Provides smooth, steady energy without the jittery punch or crash you get from canned energy drinks.</p><h3><strong>L-Theanine</strong></h3><p>Balances the caffeine so you stay focused and calm — not wired or shaky.</p><h3><strong>Magnesium</strong></h3><p>Helps prevent cramps and muscle fatigue, especially during long, physically demanding days.</p><h3><strong>Sodium (High Output)</strong></h3><p>Replaces the heavy sweat loss that happens during hot, hard work. Helps maintain hydration and keeps your body firing.</p><h3><strong>Potassium</strong></h3><p>Supports muscle function and helps reduce mid-shift fatigue.</p><h3><strong>Vitamin C + B6</strong></h3><p>Aids recovery and immune support during back-to-back long weeks.</p><h3><strong>Vitamin B12</strong></h3><p>Helps support mental clarity and all-day stamina.</p><h3><strong>Natural Mixed Berry Flavoring</strong></h3><p>Clean, refreshing flavor that’s easy to sip throughout the day — no syrupy sweetness, no artificial aftertaste.</p><h3><strong>Zero Sugar / Zero Dyes</strong></h3><p>No junk. No neon dyes. Nothing that slows you down.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -121,7 +131,7 @@
           "settings": {
             "heading": "How To Use",
             "icon": "none",
-            "content": "",
+            "content": "<ol><li><strong>Rip</strong> open one stick.</li><li><strong>Pour</strong> into 16–20 oz of water.</li><li><strong>Shake</strong> once — no clumps.</li><li><strong>Go</strong> — you’re fueled for the shift.</li></ol><p></p><p><strong>Pro Tip:</strong></p><p>Use 1–2 sticks per day depending on sweat level and shift length.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -131,7 +141,7 @@
           "settings": {
             "heading": "Subscription Benefits",
             "icon": "none",
-            "content": "",
+            "content": "<p>✔ <strong>Save $14 on every bag<br/></strong>✔ <strong>Free shipping on 2+ bags<br/></strong>✔ <strong>Skip, pause, or cancel anytime — no BS<br/></strong>✔ <strong>Best for long, demanding weeks</strong></p><p>Most people working long physical shifts choose the subscription so they stay stocked without thinking about it.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -141,7 +151,7 @@
           "settings": {
             "heading": "Money Back Guarantee",
             "icon": "none",
-            "content": "",
+            "content": "<p><strong>Try CrewFuel for 60 days, risk-free.<br/></strong>If it doesn’t help you stay hydrated, energized, and focused through long shifts, you get your money back — no hassle, no questions, no BS.</p><p>We stand behind it because we built it for real workers.</p>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -151,7 +161,7 @@
           "settings": {
             "heading": "Quality & Safety",
             "icon": "none",
-            "content": "",
+            "content": "<ul><li><strong>Made in the USA</strong></li><li><strong>3rd-party lab tested for purity + potency</strong></li><li><strong>Produced in a GMP-certified facility</strong></li><li><strong>Zero sugar, zero dyes, zero junk</strong></li><li><strong>Fully transparent formula — no proprietary blends</strong></li></ul>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -161,7 +171,7 @@
           "settings": {
             "heading": "Shipping",
             "icon": "none",
-            "content": "",
+            "content": "<ul><li><strong>Ships within 1 business day</strong> from our U.S. warehouse</li><li><strong>Tracking included</strong> for every order</li><li>Delivery usually takes <strong>3–5 business days (U.S.)</strong></li><li><strong>Free shipping</strong> on subscription orders of 2+ bags</li></ul>",
             "page": "",
             "accordion_title_font": "Roboto"
           }
@@ -172,8 +182,10 @@
         "title",
         "price",
         "description",
+        "recharge_subscriptions_subscription_widget_v2_tJ7m9W",
         "variant_picker",
         "quantity_selector",
+        "product_saving_PAbNqK",
         "buy_buttons",
         "share",
         "icon_with_text_r88DbJ",

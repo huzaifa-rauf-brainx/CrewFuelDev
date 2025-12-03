@@ -1,0 +1,64 @@
+recharge-subscription-widget {
+    max-width: 100% !important;
+}
+.rc-purchase-option__badge {
+    top: 30% !important;
+    right: 0 !important;
+    transform: rotate(270deg) translateY(140%) !important;
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    padding: 7px 12px !important;
+    letter-spacing: 0 !important;
+}
+.rc-purchase-option__subscription:not([rc-selected]) .rc-purchase-option__badge {
+    display: none !important;
+}
+.rc-selection__onetime[rc-selected] {
+    border: 2px solid #FEBC2F !important;
+}
+.rc-purchase-option {
+    border: 2px solid #FEBC2F !important;
+}
+rc-benefits::part(rc-benefits__list) {
+    --rc-widget-bullet-icon-image: url('TICK_SVG_URL_PLACEHOLDER') !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: #343A40 !important;
+    letter-spacing: 0 !important;
+}
+.rc-purchase-option__selector {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 400 !important;
+    color: #343A40 !important;
+    letter-spacing: 0 !important;
+}
+.rc-purchase-option__checked-indicator {
+    font-size: 20px !important;
+}
+.compact .rc-purchase-option__prices {
+    flex-direction: row !important;
+    gap: 3px !important;
+}
+recharge-subscription-widget::part(rc-purchase-option__discounted-price) {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 400 !important;
+    color: #343A40 !important;
+    letter-spacing: 0 !important;
+}
+recharge-subscription-widget::part(rc-purchase-option__original-price) {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 400 !important;
+    color: #343A40 !important;
+    letter-spacing: 0 !important;
+    opacity: 0.4 !important;
+}
+recharge-subscription-widget::part(rc-purchase-option__price) {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 26px !important;
+    font-weight: 400 !important;
+    color: #343A40 !important;
+    letter-spacing: 0 !important;
+}
