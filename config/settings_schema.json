@@ -1451,5 +1451,32 @@
         "default": "scheme-1"
       }
     ]
+  },
+  {
+    "name": "Subscription Gift Settings",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Configure automatic free gift for subscription purchases. When a customer selects a subscription product, a free gift product will be automatically added to their cart."
+      },
+      {
+        "type": "product",
+        "id": "subscription_product",
+        "label": "Subscription Product",
+        "info": "Select the product that triggers the free gift when purchased with a subscription"
+      },
+      {
+        "type": "product",
+        "id": "gift_product",
+        "label": "Free Gift Product",
+        "info": "Select the product to be added as a free gift (should be priced at $0)"
+      },
+      {
+        "type": "checkbox",
+        "id": "enable_subscription_gift",
+        "label": "Enable subscription gift functionality",
+        "default": true
+      }
+    ]
   }
 ]

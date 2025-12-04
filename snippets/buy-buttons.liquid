@@ -49,11 +49,21 @@
       data-hide-errors="{{ gift_card_recipient_feature_active }}"
       data-section-id="{{ section.id }}"
     >
-      <div class="product-form__error-message-wrapper" role="alert" hidden>
+      {%- liquid
+        assign is_gift_product_check = false
+        if settings.gift_product.id and product.id == settings.gift_product.id
+          assign is_gift_product_check = true
+        endif
+      -%}
+      <div class="product-form__error-message-wrapper" role="alert" {% unless is_gift_product_check %}hidden{% endunless %}>
         <span class="svg-wrapper">
           {{- 'icon-error.svg' | inline_asset_content -}}
         </span>
-        <span class="product-form__error-message"></span>
+        <span class="product-form__error-message">
+          {%- if is_gift_product_check -%}
+            This item is only available as a gift with subscription purchases.
+          {%- endif -%}
+        </span>
       </div>
 
       {%- form 'product',
@@ -89,6 +99,10 @@
             if product.selected_or_first_available_variant.quantity_rule.min > product.selected_or_first_available_variant.inventory_quantity and check_against_inventory
               assign quantity_rule_soldout = true
             endif
+            assign is_gift_product = false
+            if settings.gift_product.id and product.id == settings.gift_product.id
+              assign is_gift_product = true
+            endif
           -%}
           <button
             id="ProductSubmitButton-{{ section_id }}"
@@ -98,12 +112,15 @@
             {% if product.selected_or_first_available_variant.available == false
               or quantity_rule_soldout
               or product.selected_or_first_available_variant == null
+              or is_gift_product
             %}
               disabled
             {% endif %}
           >
             <span>
-              {%- if product.selected_or_first_available_variant == null -%}
+              {%- if is_gift_product -%}
+                Not Available for Purchase
+              {%- elsif product.selected_or_first_available_variant == null -%}
                 {{ 'products.product.unavailable' | t }}
               {%- elsif product.selected_or_first_available_variant.available == false or quantity_rule_soldout -%}
                 {{ 'products.product.sold_out' | t }}

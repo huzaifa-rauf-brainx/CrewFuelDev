@@ -1129,7 +1129,7 @@
       ],
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
-        "section_id": "",
+        "section_id": "faqs-section",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",

@@ -161,6 +161,11 @@
     }
 
     @media screen and (max-width: 767px) {
+      .product__title h1,
+      .product__title h2 {
+        font-size: 40px;
+        line-height: 48px;
+      }
       .product__savings,
       .product__saving-message-percentage {
         font-size: 24px;
@@ -170,6 +175,13 @@
 
   <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
   <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'subscription-gift-handler.js' | asset_url }}" defer="defer"></script>
+  <script>
+    window.productData = {
+      id: {{ product.id | json }},
+      handle: {{ product.handle | json }}
+    };
+  </script>
   {%- if product.quantity_price_breaks_configured? -%}
     <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'price-per-item.js' | asset_url }}" defer="defer"></script>
@@ -271,6 +283,8 @@
                   {%- endform -%}
                 </div>
               {%- when 'product_saving' -%}
+                {% comment %} only show if product handle is equal to subscription product handle {% endcomment %}
+                {% if product.handle == settings.subscription_product.handle %}
                 <div id="product-saving-{{ section.id }}" class="product__saving" {{ block.shopify_attributes }}>
                   {%- assign variant = product.selected_or_first_available_variant -%}
                   {%- assign original_price = variant.price -%}
@@ -300,6 +314,16 @@
                     </div>
                   {%- endif -%}
                 </div>
+                {% else %}
+                  <div class="product__saving-content">
+                    <div>
+                      <span class="product__saving-compare-price">
+                        {{ product.compare_at_price | money }}
+                      </span>
+                      <span class="product__saving-price">{{ product.price | money }}</span>
+                    </div>
+                  </div>
+                {% endif %}
               {%- when 'inventory' -%}
                 <p
                   class="product__inventory{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}{% if product.selected_or_first_available_variant.inventory_management != 'shopify' %} visibility-hidden{% endif %}"

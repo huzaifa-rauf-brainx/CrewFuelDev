@@ -124,11 +124,13 @@
     "predictive_search_show_vendor": false,
     "predictive_search_show_price": false,
     "currency_code_enabled": false,
-    "cart_type": "notification",
+    "cart_type": "drawer",
     "show_vendor": false,
     "show_cart_note": false,
     "cart_drawer_collection": "",
     "cart_color_scheme": "scheme-1",
+    "subscription_product": "crewfuel-built-for-people-who-don-t-work-behind-desks",
+    "gift_product": "bonus-shaker-bottle",
     "sections": {
       "main-password-header": {
         "type": "main-password-header",

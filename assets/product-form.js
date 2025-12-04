@@ -23,6 +23,22 @@ if (!customElements.get('product-form')) {
 
         this.handleErrorMessage();
 
+        const formData = new FormData(this.form);
+        const variantId = formData.get('id');
+        
+        const giftProductId = window.subscriptionGiftSettings?.giftProductId || '7723756683315';
+        
+        if (window.productData && window.productData.id && window.productData.id.toString() === giftProductId) {
+          const isFromSubscription = localStorage.getItem('allowFreeGiftAdd') === 'true';
+          
+          if (!isFromSubscription) {
+            this.handleErrorMessage('This item is only available as a gift with subscription purchases.');
+            return;
+          }
+          
+          localStorage.removeItem('allowFreeGiftAdd');
+        }
+
         this.submitButton.setAttribute('aria-disabled', true);
         this.submitButton.classList.add('loading');
         this.querySelector('.loading__spinner').classList.remove('hidden');
@@ -30,8 +46,6 @@ if (!customElements.get('product-form')) {
         const config = fetchConfig('javascript');
         config.headers['X-Requested-With'] = 'XMLHttpRequest';
         delete config.headers['Content-Type'];
-
-        const formData = new FormData(this.form);
         if (this.cart) {
           formData.append(
             'sections',
@@ -44,7 +58,7 @@ if (!customElements.get('product-form')) {
 
         fetch(`${routes.cart_add_url}`, config)
           .then((response) => response.json())
-          .then((response) => {
+          .then(async (response) => {
             if (response.status) {
               publish(PUB_SUB_EVENTS.cartError, {
                 source: 'product-form',
@@ -62,6 +76,26 @@ if (!customElements.get('product-form')) {
               this.error = true;
               return;
             } else if (!this.cart) {
+              console.log('No cart drawer detected, checking for subscription...');
+              console.log('Product ID:', window.productData?.id);
+              
+              const subscriptionProductId = window.subscriptionGiftSettings?.subscriptionProductId || '7722874798131';
+              const isEnabled = window.subscriptionGiftSettings?.enabled !== false;
+              
+              if (isEnabled && window.productData && window.productData.id.toString() === subscriptionProductId) {
+                const isSubscriptionSelected = this.checkSubscriptionSelected();
+                console.log('Is subscription selected:', isSubscriptionSelected);
+                
+                if (isSubscriptionSelected) {
+                  const quantityInput = document.querySelector('input[name="quantity"]');
+                  const quantity = quantityInput ? parseInt(quantityInput.value) || 1 : 1;
+                  
+                  console.log('Adding gift product before redirect...');
+                  await this.addGiftProduct(quantity);
+                  console.log('Gift product added, now redirecting...');
+                }
+              }
+              
               window.location = window.routes.cart_url;
               return;
             }
@@ -131,6 +165,66 @@ if (!customElements.get('product-form')) {
         } else {
           this.submitButton.removeAttribute('disabled');
           this.submitButtonText.textContent = window.variantStrings.addToCart;
+        }
+      }
+
+      checkSubscriptionSelected() {
+        const widget = document.querySelector('recharge-subscription-widget');
+        if (!widget) return false;
+
+        let onetimeSelected = widget.querySelector('.rc-selection__onetime[rc-selected]');
+        let subscriptionSelected = widget.querySelector('.rc-purchase-option__subscription[rc-selected]');
+
+        if (widget.shadowRoot) {
+          onetimeSelected = onetimeSelected || widget.shadowRoot.querySelector('.rc-selection__onetime[rc-selected]');
+          subscriptionSelected = subscriptionSelected || widget.shadowRoot.querySelector('.rc-purchase-option__subscription[rc-selected]');
+        }
+
+        if (onetimeSelected) {
+          console.log('One-time purchase is selected');
+          return false;
+        }
+
+        if (subscriptionSelected) {
+          console.log('Subscription is selected');
+          return true;
+        }
+
+        return false;
+      }
+
+      async addGiftProduct(quantity) {
+        try {
+          const giftHandle = window.subscriptionGiftSettings?.giftProductHandle || 'bonus-shaker-bottle';
+          console.log('Fetching gift product...');
+          const productResponse = await fetch(`/products/${giftHandle}.js`);
+          const product = await productResponse.json();
+          
+          if (product.variants && product.variants.length > 0) {
+            const variantId = product.variants[0].id;
+            
+            localStorage.setItem('allowFreeGiftAdd', 'true');
+            
+            console.log('Adding gift to cart, variant:', variantId);
+            const addResponse = await fetch('/cart/add.js', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+              },
+              body: JSON.stringify({
+                id: variantId,
+                quantity: quantity
+              })
+            });
+            
+            const result = await addResponse.json();
+            console.log('Gift added to cart:', result);
+            return result;
+          }
+        } catch (error) {
+          console.error('Error adding gift product:', error);
+          throw error;
         }
       }
 

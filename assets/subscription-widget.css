@@ -32,6 +32,7 @@ rc-benefits::part(rc-benefits__list) {
     font-weight: 400 !important;
     color: #343A40 !important;
     letter-spacing: 0 !important;
+    line-height: 30px !important;
 }
 .rc-purchase-option__checked-indicator {
     font-size: 20px !important;
@@ -61,4 +62,7 @@ recharge-subscription-widget::part(rc-purchase-option__price) {
     font-weight: 400 !important;
     color: #343A40 !important;
     letter-spacing: 0 !important;
+}
+rc-selling-plans {
+    display: none !important;
 }

@@ -368,6 +368,13 @@
         recipientFormCollapsed: `{{ 'recipient.form.collapsed' | t }}`,
         countrySelectorSearchCount: `{{ 'localization.country_results_count' | t: count: '[count]' }}`,
       };
+
+      window.subscriptionGiftSettings = {
+        enabled: {{ settings.enable_subscription_gift | default: true }},
+        subscriptionProductId: '{{ settings.subscription_product.id | default: "7722874798131" }}',
+        giftProductId: '{{ settings.gift_product.id | default: "7723756683315" }}',
+        giftProductHandle: '{{ settings.gift_product.handle | default: "bonus-shaker-bottle" }}'
+      };
     </script>
 
     {%- if settings.predictive_search_enabled -%}
@@ -377,6 +384,8 @@
     {%- if settings.cart_type == 'drawer' -%}
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
+
+    <script src="{{ 'cart-gift-sync.js' | asset_url }}" defer="defer"></script>
 
     <script>
       (function() {
