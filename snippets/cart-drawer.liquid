@@ -279,6 +279,18 @@
                           headers="CartDrawer-ColumnQuantity"
                         >
                           <quantity-popover>
+                            {%- liquid
+                              assign is_gift_product = false
+                              if settings.gift_product.id and item.product_id == settings.gift_product.id
+                                assign is_gift_product = true
+                              endif
+                            -%}
+                            
+                            {%- if is_gift_product -%}
+                            <div class="cart-item__quantity-wrapper">
+                              <span class="quantity__text" style="font-size: 14px; color: #6c757d;">You will receive {{ item.quantity }} bonus shaker bottles.</span>
+                            </div>
+                            {%- else -%}
                             <div class="cart-item__quantity-wrapper quantity-popover-wrapper">
                               <div class="quantity-popover-container{% if has_qty_rules or has_vol_pricing %} quantity-popover-container--hover{% endif %}">
                                 <quantity-input class="quantity cart-quantity">
@@ -363,6 +375,8 @@
                                 </button>
                               </cart-remove-button>
                             </div>
+                            {%- endif -%}
+                            {%- unless is_gift_product -%}
                             {%- if has_qty_rules or has_vol_pricing -%}
                               <button
                                 type="button"
@@ -448,6 +462,7 @@
                                 {%- endif -%}
                               </div>
                             {%- endif -%}
+                            {%- endunless -%}
                             <div
                               id="CartDrawer-LineItemError-{{ item.index | plus: 1 }}"
                               class="cart-item__error"

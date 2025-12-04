@@ -71,50 +71,80 @@ if (!customElements.get('subscription-gift-handler')) {
       }
 
       attachRechargeListeners() {
-        const observer = new MutationObserver(() => {
+        const observer = new MutationObserver((mutations) => {
           this.checkSubscriptionState();
-          setTimeout(() => this.ensureGiftBannerExists(), 100);
+          setTimeout(() => this.ensureGiftBannerExists(), 200);
         });
 
         observer.observe(this.subscriptionWidget, {
           attributes: true,
           childList: true,
           subtree: true,
-          attributeFilter: ['rc-selected', 'open']
+          attributeFilter: ['rc-selected']
         });
 
         this.checkSubscriptionState();
-        this.addGiftBanner();
+        
+        setTimeout(() => {
+          this.addGiftBanner();
+        }, 300);
 
-        this.subscriptionWidget.addEventListener('click', () => {
-          setTimeout(() => {
-            this.checkSubscriptionState();
-            this.ensureGiftBannerExists();
-          }, 100);
-        });
+        setInterval(() => {
+          if (!this.isAddingBanner && !this.findExistingBanner()) {
+            const targetContainer = this.findTargetContainer();
+            if (targetContainer) {
+              this.addGiftBanner();
+            }
+          }
+        }, 1000);
+      }
+
+      findTargetContainer() {
+        const subContainer = this.subscriptionWidget.querySelector('.rc-purchase-option__sub-container');
+        
+        if (subContainer) return subContainer;
+        
+        if (this.subscriptionWidget.shadowRoot) {
+          const shadowContainer = this.subscriptionWidget.shadowRoot.querySelector('.rc-purchase-option__sub-container');
+          if (shadowContainer) return shadowContainer;
+        }
+        
+        return null;
       }
 
       ensureGiftBannerExists() {
         if (this.isAddingBanner) return;
-        
-        const existingBanner = document.getElementById('subscription-gift-banner');
-        if (existingBanner) return;
+        if (this.findExistingBanner()) return;
 
-        const subContainer = this.subscriptionWidget.querySelector('.rc-purchase-option__sub-container');
-        let targetContainer = subContainer;
-        
-        if (!targetContainer && this.subscriptionWidget.shadowRoot) {
-          targetContainer = this.subscriptionWidget.shadowRoot.querySelector('.rc-purchase-option__sub-container');
-        }
-
+        const targetContainer = this.findTargetContainer();
         if (targetContainer) {
           this.addGiftBanner();
         }
       }
 
+      findExistingBanner() {
+        if (document.getElementById('subscription-gift-banner')) {
+          return true;
+        }
+
+        if (this.subscriptionWidget.shadowRoot) {
+          const shadowBanner = this.subscriptionWidget.shadowRoot.getElementById('subscription-gift-banner');
+          if (shadowBanner) return true;
+        }
+
+        const widgetBanner = this.subscriptionWidget.querySelector('#subscription-gift-banner');
+        if (widgetBanner) return true;
+
+        return false;
+      }
+
       async addGiftBanner() {
-        if (this.isAddingBanner) return;
-        if (document.getElementById('subscription-gift-banner')) return;
+        if (this.isAddingBanner) {
+          return;
+        }
+        if (this.findExistingBanner()) {
+          return;
+        }
 
         this.isAddingBanner = true;
 
@@ -123,14 +153,14 @@ if (!customElements.get('subscription-gift-handler')) {
           const productResponse = await fetch(`/products/${giftHandle}.js`);
           const giftProduct = await productResponse.json();
 
-          const subContainer = this.subscriptionWidget.querySelector('.rc-purchase-option__sub-container');
-          
-          let targetContainer = subContainer;
-          if (!targetContainer && this.subscriptionWidget.shadowRoot) {
-            targetContainer = this.subscriptionWidget.shadowRoot.querySelector('.rc-purchase-option__sub-container');
-          }
+          const targetContainer = this.findTargetContainer();
 
-          if (!targetContainer || document.getElementById('subscription-gift-banner')) {
+          if (!targetContainer) {
+            this.isAddingBanner = false;
+            return;
+          }
+          
+          if (this.findExistingBanner()) {
             this.isAddingBanner = false;
             return;
           }

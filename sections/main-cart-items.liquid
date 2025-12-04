@@ -235,6 +235,18 @@
                                 {{- 'icon-info.svg' | inline_asset_content -}}
                               </button>
                             {%- endif -%}
+                            {%- liquid
+                              assign is_gift_product = false
+                              if settings.gift_product.id and item.product_id == settings.gift_product.id
+                                assign is_gift_product = true
+                              endif
+                            -%}
+                            
+                            {%- if is_gift_product -%}
+                              <div class="cart-item__quantity">
+                                <span class="quantity__text" style="font-size: 14px; color: #6c757d;">You will receive {{ item.quantity }} bonus shaker bottles.</span>
+                              </div>
+                            {%- else -%}
                             <quantity-input class="quantity cart-quantity">
                               {% assign can_update_quantity = item.instructions.can_update_quantity | default: true %}
                               <button
@@ -290,7 +302,9 @@
                                 </span>
                               </button>
                             </quantity-input>
+                            {%- endif -%}
                           </div>
+                          {%- unless is_gift_product -%}
                           <cart-remove-button
                             id="Remove-{{ item.index | plus: 1 }}"
                             data-index="{{ item.index | plus: 1 }}"
@@ -309,6 +323,7 @@
                               </span>
                             </a>
                           </cart-remove-button>
+                          {%- endunless -%}
                         </div>
                         {%- if has_qty_rules or has_vol_pricing -%}
                           <button
