@@ -80,7 +80,7 @@
     flex: 0 0 auto;
     width: 50%;
     min-width: 0;
-    margin-left: -20%;
+    margin-left: -5%;
     margin-top: -8%;
     overflow: hidden;
     display: flex;
@@ -102,7 +102,7 @@
     flex: 1;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: 1.5rem;
     min-width: 0;
   }
 
@@ -113,8 +113,8 @@
   }
 
   .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-name {
-    margin: 5px 0;
-    font-size: 12px;
+    margin: 5px 0 0 0;
+    font-size: 13px;
   }
 
   .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-description {
@@ -124,6 +124,26 @@
 
   .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient-description * {
     margin: 0;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient.mobile-pos-1 {
+    margin-left: -35%;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient.mobile-pos-2 {
+    margin-left: -25%;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient.mobile-pos-3 {
+    margin-left: -15%;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient.mobile-pos-4 {
+    margin-left: -5%;
+  }
+
+  .product-ingredients-{{ section.id }}__mobile-ingredients .product-ingredients-{{ section.id }}__ingredient.mobile-pos-5 {
+    margin-left: 0;
   }
 
   .product-ingredients-{{ section.id }}__mobile-swiper {
@@ -213,6 +233,26 @@
     font-size: 14px;
     line-height: 1.6;
     color: rgba(var(--color-foreground), 0.7);
+  }
+
+  .product-ingredients-{{ section.id }}__ingredient.hide-on-mobile {
+    display: none !important;
+  }
+
+  .product-ingredients-{{ section.id }}__ingredient.hide-on-desktop {
+    display: none !important;
+  }
+
+  @media screen and (min-width: 800px) {
+    .product-ingredients-{{ section.id }}__ingredient.hide-on-mobile {
+      display: flex !important;
+    }
+  }
+
+  @media screen and (max-width: 799px) {
+    .product-ingredients-{{ section.id }}__ingredient.hide-on-desktop {
+      display: flex !important;
+    }
   }
 
   @media screen and (min-width: 800px) {
@@ -373,9 +413,23 @@
           </div>
         {%- endif -%}
         <div class="product-ingredients-{{ section.id }}__mobile-ingredients">
+          {%- assign mobile_visible_index = 0 -%}
           {%- for block in section.blocks -%}
             {%- if block.type == 'ingredient' -%}
-              <div class="product-ingredients-{{ section.id }}__ingredient" data-block-type="ingredient" {{ block.shopify_attributes }}>
+              {%- assign visibility_class = '' -%}
+              {%- assign is_mobile_visible = true -%}
+              {%- unless block.settings.show_on_mobile -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-mobile' -%}
+                {%- assign is_mobile_visible = false -%}
+              {%- endunless -%}
+              {%- unless block.settings.show_on_desktop -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-desktop' -%}
+              {%- endunless -%}
+              {%- if is_mobile_visible -%}
+                {%- assign mobile_visible_index = mobile_visible_index | plus: 1 -%}
+                {%- assign visibility_class = visibility_class | append: ' mobile-pos-' | append: mobile_visible_index -%}
+              {%- endif -%}
+              <div class="product-ingredients-{{ section.id }}__ingredient{{ visibility_class }}" data-block-type="ingredient" {{ block.shopify_attributes }}>
                 {%- if block.settings.ingredient_image != blank -%}
                   <div class="product-ingredients-{{ section.id }}__ingredient-image">
                     {{
@@ -410,7 +464,14 @@
             {%- assign block_index = forloop.index0 -%}
             {%- assign is_left = block_index | modulo: 2 -%}
             {%- if is_left == 0 -%}
-              <div class="product-ingredients-{{ section.id }}__ingredient reverse" data-block-type="ingredient" {{ block.shopify_attributes }}>
+              {%- assign visibility_class = '' -%}
+              {%- unless block.settings.show_on_mobile -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-mobile' -%}
+              {%- endunless -%}
+              {%- unless block.settings.show_on_desktop -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-desktop' -%}
+              {%- endunless -%}
+              <div class="product-ingredients-{{ section.id }}__ingredient reverse{{ visibility_class }}" data-block-type="ingredient" {{ block.shopify_attributes }}>
               {%- if block.settings.ingredient_image != blank -%}
                 <div class="product-ingredients-{{ section.id }}__ingredient-image">
                   {{
@@ -454,7 +515,14 @@
             {%- assign block_index = forloop.index0 -%}
             {%- assign is_left = block_index | modulo: 2 -%}
             {%- if is_left == 1 -%}
-              <div class="product-ingredients-{{ section.id }}__ingredient" data-block-type="ingredient" {{ block.shopify_attributes }}>
+              {%- assign visibility_class = '' -%}
+              {%- unless block.settings.show_on_mobile -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-mobile' -%}
+              {%- endunless -%}
+              {%- unless block.settings.show_on_desktop -%}
+                {%- assign visibility_class = visibility_class | append: ' hide-on-desktop' -%}
+              {%- endunless -%}
+              <div class="product-ingredients-{{ section.id }}__ingredient{{ visibility_class }}" data-block-type="ingredient" {{ block.shopify_attributes }}>
               {%- if block.settings.ingredient_image != blank -%}
                 <div class="product-ingredients-{{ section.id }}__ingredient-image">
                   {{
@@ -602,6 +670,22 @@
           "type": "richtext",
           "id": "ingredient_description",
           "label": "Ingredient description"
+        },
+        {
+          "type": "header",
+          "content": "Visibility Settings"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_on_desktop",
+          "label": "Show on desktop",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_on_mobile",
+          "label": "Show on mobile",
+          "default": true
         }
       ]
     },

@@ -347,7 +347,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_7189717.svg",
             "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_description": "<p>Steady energy for long shifts</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_TEBxYd": {
@@ -355,7 +357,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports recovery after long days</p>"
+            "ingredient_description": "<p>Supports recovery after long days</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_KVRbFy": {
@@ -363,7 +367,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame_1.svg",
             "ingredient_name": "L-THEANINE",
-            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>"
+            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_HWPGiM": {
@@ -371,7 +377,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
             "ingredient_name": "Magnesium",
-            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>"
+            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_qqwEJ7": {
@@ -379,7 +387,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
             "ingredient_name": "High Sodium",
-            "ingredient_description": "<p>Replaces heavy sweat loss</p>"
+            "ingredient_description": "<p>Replaces heavy sweat loss</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_YgaKQe": {
@@ -387,7 +397,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
             "ingredient_name": "VITAMIN B12",
-            "ingredient_description": "<p>Supports focus + daily stamina</p>"
+            "ingredient_description": "<p>Supports focus + daily stamina</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_dC4tm3": {
@@ -395,7 +407,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
             "ingredient_name": "POTASSIUM",
-            "ingredient_description": "<p>Supports muscle function + hydration</p>"
+            "ingredient_description": "<p>Supports muscle function + hydration</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_q63eNr": {
@@ -403,7 +417,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "VITAMIN B6",
-            "ingredient_description": "<p>Boosts natural energy production</p>"
+            "ingredient_description": "<p>Boosts natural energy production</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "stamp_TEiQCr": {
@@ -678,6 +694,7 @@
       ],
       "name": "Product Table",
       "settings": {
+        "background_image": "shopify://shop_images/Frame_2147224596_1.png",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",
@@ -813,6 +830,7 @@
       ],
       "name": "Product Guarantee",
       "settings": {
+        "background_image": "shopify://shop_images/Frame_2147224613.png",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#343a40",
@@ -1039,6 +1057,7 @@
       "name": "t:sections.collapsible_content.presets.name",
       "settings": {
         "section_id": "faqs-section",
+        "background_image": "shopify://shop_images/Frame_2147224622.png",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",

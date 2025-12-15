@@ -2,7 +2,13 @@
   .section-{{ section.id }}-padding {
     padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
     padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
-    {% if section.settings.background_gradient %}
+    {% if section.settings.background_image != blank %}
+      background-image: url({{ section.settings.background_image | image_url: width: 3840 }});
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-attachment: unset;
+    {% elsif section.settings.background_gradient %}
       background: linear-gradient(180deg, {{ section.settings.background_gradient_color_1 }} 0%, {{ section.settings.background_gradient_color_2 }} 100%);
     {% else %}
       background: {{ section.settings.background_color }};
@@ -286,6 +292,11 @@
   "tag": "section",
   "class": "section",
   "settings": [
+    {
+        "type": "image_picker",
+        "id": "background_image",
+        "label": "Background image"
+    },
     {
         "type": "color",
         "id": "background_color",

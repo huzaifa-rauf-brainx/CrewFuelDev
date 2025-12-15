@@ -24,6 +24,7 @@
   .multicolumn-videos-{{ section.id }}__heading {
     font-family: 'Bebas Neue', sans-serif;
     text-align: center;
+    margin-top: 2.5rem;
     margin-bottom: 2.5rem;
     text-transform: uppercase;
     font-size: 56px;
@@ -141,9 +142,8 @@
 
   .multicolumn-videos-{{ section.id }}__heading-card {
     background: white;
-    padding: 1.5rem;
+    padding: 1.5rem 1rem;
     text-align: center;
-    margin-top: -1px;
   }
 
   .multicolumn-videos-{{ section.id }}__heading-card h3 {
@@ -157,6 +157,10 @@
   .multicolumn-videos-{{ section.id }}__swiper {
     padding-bottom: 0;
     margin-bottom: 3rem;
+  }
+
+  .multicolumn-videos-{{ section.id }}__swiper .swiper-wrapper {
+    align-items: stretch;
   }
 
   .multicolumn-videos-{{ section.id }}__swiper .swiper-pagination {
@@ -186,9 +190,65 @@
       font-size: 36px;
     }
   }
+
+  .multicolumn-videos-star-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .multicolumn-videos-{{ section.id }}__stars-block {
+    text-align: center;
+    display: inline-flex;
+    background-color: #FFFFFF1A;
+    border-radius: 10px;
+    padding: 12px 24px;
+    gap: 15px;
+  }
+
+  .multicolumn-videos-{{ section.id }}__stars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .multicolumn-videos-{{ section.id }}__stars svg {
+    width: 24px;
+    height: 24px;
+    color: #E38D1F;
+    fill: #E38D1F;
+  }
+
+  .multicolumn-videos-{{ section.id }}__stars-text {
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+  }
 {%- endstyle -%}
 
 <div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'stars' -%}
+        <div class="multicolumn-videos-star-container">
+        <div class="multicolumn-videos-{{ section.id }}__stars-block" {{ block.shopify_attributes }}>
+          {%- if block.settings.stars_count > 0 -%}
+            <div class="multicolumn-videos-{{ section.id }}__stars">
+              {%- for i in (1..block.settings.stars_count) -%}
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+          {%- if block.settings.stars_text != blank -%}
+            <div class="multicolumn-videos-{{ section.id }}__stars-text">{{ block.settings.stars_text | escape }}</div>
+          {%- endif -%}
+        </div>
+</div>
+      {%- endif -%}
+    {%- endfor -%}
     {%- if section.settings.heading != blank -%}
       <h2 class="multicolumn-videos-{{ section.id }}__heading">{{ section.settings.heading | escape }}</h2>
     {%- endif -%}
@@ -196,12 +256,13 @@
       <div class="multicolumn-videos-{{ section.id }}__description rte">{{ section.settings.description }}</div>
     {%- endif -%}
 
-    {%- assign blocks_count = section.blocks.size -%}
+    {%- assign video_blocks = section.blocks | where: "type", "video" -%}
+    {%- assign video_blocks_count = video_blocks.size -%}
     {%- assign columns_setting = section.settings.columns | default: 3 -%}
-    {%- if blocks_count > columns_setting -%}
-      <div class="multicolumn-videos-{{ section.id }}__swiper swiper" data-columns="{{ columns_setting }}">
+    {%- if video_blocks_count > columns_setting -%}
+      <div class="multicolumn-videos-{{ section.id }}__swiper swiper" data-columns="{{ columns_setting }}" data-total-slides="{{ video_blocks_count }}">
         <div class="swiper-wrapper">
-          {%- for block in section.blocks -%}
+          {%- for block in video_blocks -%}
             <div class="swiper-slide" {{ block.shopify_attributes }}>
               <div class="multicolumn-videos-{{ section.id }}__item">
                 <div class="multicolumn-videos-{{ section.id }}__video-wrapper" data-video-id="video-{{ section.id }}-{{ forloop.index }}">
@@ -246,7 +307,7 @@
       </div>
     {%- else -%}
       <div class="multicolumn-videos-{{ section.id }}__grid">
-        {%- for block in section.blocks -%}
+        {%- for block in video_blocks -%}
           <div class="multicolumn-videos-{{ section.id }}__item" {{ block.shopify_attributes }}>
             <div class="multicolumn-videos-{{ section.id }}__video-wrapper" data-video-id="video-{{ section.id }}-{{ forloop.index }}">
               {%- if block.settings.video != blank -%}
@@ -269,13 +330,13 @@
                   {%- for source in block.settings.video.sources -%}
                     <source src="{{ source.url }}" type="{{ source.mime_type }}">
                   {%- endfor -%}
-                    </video>
-                  {%- endif -%}
-                  {%- if block.settings.handle != blank -%}
-                    <div class="multicolumn-videos-{{ section.id }}__video-handle">
-                      {{ block.settings.handle | escape }}
-                    </div>
-                  {%- endif -%}
+                </video>
+              {%- endif -%}
+              {%- if block.settings.handle != blank -%}
+                <div class="multicolumn-videos-{{ section.id }}__video-handle">
+                  {{ block.settings.handle | escape }}
+                </div>
+              {%- endif -%}
             </div>
             {%- if block.settings.heading != blank -%}
               <div class="multicolumn-videos-{{ section.id }}__heading-card">
@@ -293,38 +354,35 @@
     const swiperEl = document.querySelector('.multicolumn-videos-{{ section.id }}__swiper');
     if (swiperEl) {
       const columns = parseInt(swiperEl.dataset.columns) || 3;
-      const totalSlides = swiperEl.querySelectorAll('.swiper-slide').length;
-      const initialSlide = Math.floor(totalSlides / 2);
+      const totalSlides = parseInt(swiperEl.dataset.totalSlides) || swiperEl.querySelectorAll('.swiper-slide').length;
+      const desktopSlidesPerView = columns + 0.6;
+      const canLoop = totalSlides > Math.ceil(desktopSlidesPerView) * 2;
+      const loopedSlidesCount = Math.ceil(desktopSlidesPerView) + 1;
+      const initialSlide = canLoop ? 0 : Math.floor(totalSlides / 2);
       new Swiper(swiperEl, {
-        slidesPerView: 1.2,
-        spaceBetween: 20,
-        // centeredSlides: true,
-        // initialSlide: initialSlide,
-        loop: true,
-        loopAdditionalSlides: 2,
-        loopedSlides: 2,
+        slidesPerView: 1.3,
+        spaceBetween: 16,
+        centeredSlides: true,
+        loop: canLoop,
+        rewind: !canLoop,
+        loopedSlides: loopedSlidesCount,
+        initialSlide: initialSlide,
+        speed: 500,
+        watchSlidesProgress: true,
         pagination: {
           el: swiperEl.querySelector('.swiper-pagination'),
           clickable: true
         },
         breakpoints: {
           750: {
-            slidesPerView: columns >= 2 ? 2.2 : 1.2,
+            slidesPerView: Math.min(2.4, totalSlides - 0.5),
             spaceBetween: 20,
-            loop: true,
-            loopAdditionalSlides: 2,
-            loopedSlides: 2,
-            // centeredSlides: true,
-            // initialSlide: initialSlide
+            centeredSlides: true
           },
           990: {
-            slidesPerView: columns + 0.5,
+            slidesPerView: Math.min(desktopSlidesPerView, totalSlides - 0.5),
             spaceBetween: 32,
-            loop: true,
-            loopAdditionalSlides: 2,
-            loopedSlides: 2,
-            // centeredSlides: true,
-            // initialSlide: initialSlide
+            centeredSlides: true
           }
         }
       });
@@ -422,6 +480,28 @@
     }
   ],
   "blocks": [
+    {
+      "type": "stars",
+      "name": "Stars",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "range",
+          "id": "stars_count",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "label": "Stars to show",
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "stars_text",
+          "label": "Stars text",
+          "default": "5 Star Reviews"
+        }
+      ]
+    },
     {
       "type": "video",
       "name": "Video",
