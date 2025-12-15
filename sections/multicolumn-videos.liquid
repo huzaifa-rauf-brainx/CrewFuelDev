@@ -298,8 +298,11 @@
       new Swiper(swiperEl, {
         slidesPerView: 1.2,
         spaceBetween: 20,
-        centeredSlides: true,
-        initialSlide: initialSlide,
+        // centeredSlides: true,
+        // initialSlide: initialSlide,
+        loop: true,
+        loopAdditionalSlides: 2,
+        loopedSlides: 2,
         pagination: {
           el: swiperEl.querySelector('.swiper-pagination'),
           clickable: true
@@ -308,14 +311,20 @@
           750: {
             slidesPerView: columns >= 2 ? 2.2 : 1.2,
             spaceBetween: 20,
-            centeredSlides: true,
-            initialSlide: initialSlide
+            loop: true,
+            loopAdditionalSlides: 2,
+            loopedSlides: 2,
+            // centeredSlides: true,
+            // initialSlide: initialSlide
           },
           990: {
             slidesPerView: columns + 0.5,
             spaceBetween: 32,
-            centeredSlides: true,
-            initialSlide: initialSlide
+            loop: true,
+            loopAdditionalSlides: 2,
+            loopedSlides: 2,
+            // centeredSlides: true,
+            // initialSlide: initialSlide
           }
         }
       });

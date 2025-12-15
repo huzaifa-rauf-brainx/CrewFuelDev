@@ -103,17 +103,21 @@
             if settings.gift_product.id and product.id == settings.gift_product.id
               assign is_gift_product = true
             endif
+            
+            assign button_disabled = false
+            if product.selected_or_first_available_variant == null or is_gift_product
+              assign button_disabled = true
+            endif
+            if product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify' and product.selected_or_first_available_variant.inventory_policy != 'continue'
+              assign button_disabled = true
+            endif
           -%}
           <button
             id="ProductSubmitButton-{{ section_id }}"
             type="submit"
             name="add"
             class="product-form__submit-button product-form__submit button button--full-width {% if show_dynamic_checkout %}button--secondary{% else %}button--primary{% endif %}"
-            {% if product.selected_or_first_available_variant.available == false
-              or quantity_rule_soldout
-              or product.selected_or_first_available_variant == null
-              or is_gift_product
-            %}
+            {% if button_disabled %}
               disabled
             {% endif %}
           >
@@ -122,8 +126,12 @@
                 Not Available for Purchase
               {%- elsif product.selected_or_first_available_variant == null -%}
                 {{ 'products.product.unavailable' | t }}
-              {%- elsif product.selected_or_first_available_variant.available == false or quantity_rule_soldout -%}
-                {{ 'products.product.sold_out' | t }}
+              {%- elsif product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify' -%}
+                {%- if product.selected_or_first_available_variant.inventory_policy == 'continue' -%}
+                  Pre-Order
+                {%- else -%}
+                  {{ 'products.product.sold_out' | t }}
+                {%- endif -%}
               {%- else -%}
                 {{ 'products.product.add_to_cart' | t }}
               {%- endif -%}

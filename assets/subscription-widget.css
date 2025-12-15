@@ -66,3 +66,35 @@ recharge-subscription-widget::part(rc-purchase-option__price) {
 rc-selling-plans {
     display: none !important;
 }
+/* Hide native radio */
+.purchase-option-input input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    border: 2px solid #666;   /* outer ring color (customizable) */
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+  }
+  
+  /* Inner dot when checked */
+  .purchase-option-input input[type="radio"]::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: #ff5722;      /* inner color (customizable) */
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: 0.15s ease;
+  }
+  
+  /* checked state → show dot */
+  .purchase-option-input input[type="radio"]:checked::after {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  
