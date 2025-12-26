@@ -375,6 +375,10 @@
         giftProductId: '{{ settings.gift_product.id | default: "7723756683315" }}',
         giftProductHandle: '{{ settings.gift_product.handle | default: "bonus-shaker-bottle" }}'
       };
+
+      window.themeSettings = {
+        productDiscountedPrice: '{{ settings.product_discounted_price }}'
+      };
     </script>
 
     {%- if settings.predictive_search_enabled -%}
@@ -386,6 +390,7 @@
     {%- endif -%}
 
     <script src="{{ 'cart-gift-sync.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'recharge-price-override.js' | asset_url }}" defer="defer"></script>
 
     <script>
       (function() {

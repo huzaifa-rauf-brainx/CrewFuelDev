@@ -19,6 +19,33 @@ recharge-subscription-widget {
 .rc-purchase-option {
     border: 2px solid #FEBC2F !important;
 }
+.rc-purchase-option[rc-not-selected] {
+    border: 2px solid #D3D3D3 !important;
+}
+.rc-selection__onetime[rc-not-selected] {
+    border: 2px solid #D3D3D3 !important;
+}
+.rc-purchase-option__subscription[rc-not-selected] {
+    border: 2px solid #D3D3D3 !important;
+}
+.rc-purchase-option[rc-not-selected] .rc-purchase-option__selector,
+.rc-selection__onetime[rc-not-selected] .rc-purchase-option__selector,
+.rc-purchase-option__subscription[rc-not-selected] .rc-purchase-option__selector {
+    color: #999999 !important;
+}
+.rc-purchase-option[rc-not-selected] .rc-purchase-option__prices,
+.rc-selection__onetime[rc-not-selected] .rc-purchase-option__prices,
+.rc-purchase-option__subscription[rc-not-selected] .rc-purchase-option__prices {
+    color: #999999 !important;
+}
+.rc-purchase-option[rc-not-selected] .rc-price,
+.rc-selection__onetime[rc-not-selected] .rc-price,
+.rc-purchase-option__subscription[rc-not-selected] .rc-price {
+    color: #999999 !important;
+}
+recharge-subscription-widget::part(rc-purchase-option__price):not([rc-selected]) {
+    color: #999999 !important;
+}
 rc-benefits::part(rc-benefits__list) {
     --rc-widget-bullet-icon-image: url('TICK_SVG_URL_PLACEHOLDER') !important;
     font-size: 14px !important;
@@ -66,35 +93,32 @@ recharge-subscription-widget::part(rc-purchase-option__price) {
 rc-selling-plans {
     display: none !important;
 }
-/* Hide native radio */
 .purchase-option-input input[type="radio"] {
     appearance: none;
     -webkit-appearance: none;
     width: 16px;
     height: 16px;
     margin: 0;
-    border: 2px solid #666;   /* outer ring color (customizable) */
+    border: 2px solid #666;
     border-radius: 50%;
     cursor: pointer;
     position: relative;
-  }
-  
-  /* Inner dot when checked */
-  .purchase-option-input input[type="radio"]::after {
+}
+.purchase-option-input input[type="radio"]::after {
     content: "";
     width: 10px;
     height: 10px;
-    background: #ff5722;      /* inner color (customizable) */
+    background: #ff5722;
     border-radius: 50%;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%) scale(0);
     transition: 0.15s ease;
-  }
-  
-  /* checked state → show dot */
-  .purchase-option-input input[type="radio"]:checked::after {
+}
+.purchase-option-input input[type="radio"]:checked::after {
     transform: translate(-50%, -50%) scale(1);
-  }
-  
+}
+.rc-purchase-option__label {
+    padding-bottom: 8px !important;
+}

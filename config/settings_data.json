@@ -131,6 +131,9 @@
     "cart_color_scheme": "scheme-1",
     "subscription_product": "crewfuel-built-for-people-who-don-t-work-behind-desks",
     "gift_product": "bonus-shaker-bottle",
+    "subscription_discount_percentage": "33.35",
+    "product_discounted_price": "19.99",
+    "subscription_product_button_text": "Pre-Order",
     "sections": {
       "main-password-header": {
         "type": "main-password-header",

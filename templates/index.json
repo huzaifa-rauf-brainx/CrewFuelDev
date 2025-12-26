@@ -275,6 +275,13 @@
     "multicolumn_videos_xme4rb": {
       "type": "multicolumn-videos",
       "blocks": {
+        "stars_iXkYzx": {
+          "type": "stars",
+          "settings": {
+            "stars_count": 5,
+            "stars_text": "Five Star Reviews"
+          }
+        },
         "video_YRExEG": {
           "type": "video",
           "settings": {
@@ -322,6 +329,7 @@
         }
       },
       "block_order": [
+        "stars_iXkYzx",
         "video_YRExEG",
         "video_UXK6hE",
         "video_icLadY",
@@ -369,7 +377,7 @@
             "ingredient_name": "L-THEANINE",
             "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_HWPGiM": {
@@ -379,7 +387,7 @@
             "ingredient_name": "Magnesium",
             "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_qqwEJ7": {
@@ -389,7 +397,7 @@
             "ingredient_name": "High Sodium",
             "ingredient_description": "<p>Replaces heavy sweat loss</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_YgaKQe": {
@@ -399,7 +407,7 @@
             "ingredient_name": "VITAMIN B12",
             "ingredient_description": "<p>Supports focus + daily stamina</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_dC4tm3": {
@@ -409,7 +417,7 @@
             "ingredient_name": "POTASSIUM",
             "ingredient_description": "<p>Supports muscle function + hydration</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_q63eNr": {
@@ -419,6 +427,36 @@
             "ingredient_name": "VITAMIN B6",
             "ingredient_description": "<p>Boosts natural energy production</p>",
             "show_on_desktop": true,
+            "show_on_mobile": false
+          }
+        },
+        "ingredient_7mfyrx": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "HIGH-OUTPUT ELECTROLYTES",
+            "ingredient_description": "<p><strong>Sodium, Potassium, Magnesium</strong></p><p>Replace heavy sweat loss fast and keep muscles firing</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
+          }
+        },
+        "ingredient_dQdBx8": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/fi_1951377.svg",
+            "ingredient_name": "ESSENTIAL VITAMINS",
+            "ingredient_description": "<p><strong>B6, B12, Vitamin C</strong></p><p>Daily stamina, recovery, and immune support for tough days</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
+          }
+        },
+        "ingredient_LMdGRb": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Capa_1_2.svg",
+            "ingredient_name": "NATURALLY FLAVORED",
+            "ingredient_description": "<p>Great taste. No artificial flavors or dyes. Built for daily use</p>",
+            "show_on_desktop": false,
             "show_on_mobile": true
           }
         },
@@ -483,6 +521,9 @@
         "ingredient_YgaKQe",
         "ingredient_dC4tm3",
         "ingredient_q63eNr",
+        "ingredient_7mfyrx",
+        "ingredient_dQdBx8",
+        "ingredient_LMdGRb",
         "stamp_TEiQCr",
         "stamp_UMpYPT",
         "stamp_dGHXQR",
@@ -498,7 +539,7 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
+        "padding_top": 48,
         "padding_bottom": 36
       }
     },
@@ -574,7 +615,7 @@
         "background_gradient": false,
         "background_gradient_color_1": "#343a40",
         "background_gradient_color_2": "#343a40",
-        "heading": "Hear From Our Valued Clients: Their Experiences and Insights",
+        "heading": "What Other Hard-Working Badasses Are Saying",
         "heading_alignment": "center",
         "columns": 1,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
@@ -1085,7 +1126,7 @@
         "background_gradient": false,
         "background_gradient_color_1": "#495561",
         "background_gradient_color_2": "#343a40",
-        "image": "shopify://shop_images/Group_4.png",
+        "image": "shopify://shop_images/ChatGPT_Image_Nov_12_2025_08_52_09_AM_1.webp",
         "heading": "Get In touch",
         "description": "<p>Have any queries or need assistance? Our team is always ready to provide the help you need. Feel free to drop us a message and we'll get back to you as soon as possible.</p>",
         "email_icon": "shopify://shop_images/Capa_1.svg",

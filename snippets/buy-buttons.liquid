@@ -108,7 +108,7 @@
             if product.selected_or_first_available_variant == null or is_gift_product
               assign button_disabled = true
             endif
-            if product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify' and product.selected_or_first_available_variant.inventory_policy != 'continue'
+            if product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify'
               assign button_disabled = true
             endif
           -%}
@@ -127,13 +127,13 @@
               {%- elsif product.selected_or_first_available_variant == null -%}
                 {{ 'products.product.unavailable' | t }}
               {%- elsif product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify' -%}
-                {%- if product.selected_or_first_available_variant.inventory_policy == 'continue' -%}
-                  Pre-Order
-                {%- else -%}
-                  {{ 'products.product.sold_out' | t }}
-                {%- endif -%}
+                {{ 'products.product.sold_out' | t }}
               {%- else -%}
-                {{ 'products.product.add_to_cart' | t }}
+                {%- if settings.subscription_product_button_text != blank -%}
+                  {{ settings.subscription_product_button_text }}
+                {%- else -%}
+                  {{ 'products.product.add_to_cart' | t }}
+                {%- endif -%}
               {%- endif -%}
             </span>
             {%- render 'loading-spinner' -%}

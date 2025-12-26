@@ -145,6 +145,10 @@
       text-transform: capitalize;
     }
 
+    .product__description ul li span {
+      font-weight: 500;
+    }
+
     .product__description p {
       line-height: 24px;
     }
@@ -288,7 +292,7 @@
                 <div id="product-saving-{{ section.id }}" class="product__saving" {{ block.shopify_attributes }}>
                   {%- assign variant = product.selected_or_first_available_variant -%}
                   {%- assign original_price = variant.price -%}
-                  {%- assign discount_percentage = 33.35 -%}
+                  {%- assign discount_percentage = settings.subscription_discount_percentage -%}
                   {%- assign discount_factor = 100.0 | minus: discount_percentage -%}
                   {%- assign discounted_price = original_price | times: discount_factor | divided_by: 100.0 | round -%}
                   {%- if original_price > 0 -%}

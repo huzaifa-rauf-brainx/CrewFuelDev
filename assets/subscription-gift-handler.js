@@ -74,6 +74,7 @@ if (!customElements.get('subscription-gift-handler')) {
         const observer = new MutationObserver((mutations) => {
           this.checkSubscriptionState();
           setTimeout(() => this.ensureGiftBannerExists(), 200);
+          setTimeout(() => this.ensureServingInfoExists(), 200);
         });
 
         observer.observe(this.subscriptionWidget, {
@@ -87,6 +88,7 @@ if (!customElements.get('subscription-gift-handler')) {
         
         setTimeout(() => {
           this.addGiftBanner();
+          this.addServingInfo();
         }, 300);
 
         setInterval(() => {
@@ -95,6 +97,9 @@ if (!customElements.get('subscription-gift-handler')) {
             if (targetContainer) {
               this.addGiftBanner();
             }
+          }
+          if (!this.findExistingServingInfo()) {
+            this.addServingInfo();
           }
         }, 1000);
       }
@@ -136,6 +141,72 @@ if (!customElements.get('subscription-gift-handler')) {
         if (widgetBanner) return true;
 
         return false;
+      }
+
+      findExistingServingInfo() {
+        if (document.querySelector('.rc-serving-info')) {
+          return true;
+        }
+
+        if (this.subscriptionWidget.shadowRoot) {
+          const shadowInfo = this.subscriptionWidget.shadowRoot.querySelector('.rc-serving-info');
+          if (shadowInfo) return true;
+        }
+
+        const widgetInfo = this.subscriptionWidget.querySelector('.rc-serving-info');
+        if (widgetInfo) return true;
+
+        return false;
+      }
+
+      ensureServingInfoExists() {
+        if (this.findExistingServingInfo()) return;
+        this.addServingInfo();
+      }
+
+      findLabelElement() {
+        let labelElement = this.subscriptionWidget.querySelector('.rc-purchase-option__subscription .rc-purchase-option__label');
+        
+        if (labelElement) return labelElement;
+        
+        if (this.subscriptionWidget.shadowRoot) {
+          const shadowLabel = this.subscriptionWidget.shadowRoot.querySelector('.rc-purchase-option__subscription .rc-purchase-option__label');
+          if (shadowLabel) return shadowLabel;
+        }
+        
+        return null;
+      }
+
+      addServingInfo() {
+        if (this.findExistingServingInfo()) return;
+
+        const labelElement = this.findLabelElement();
+        
+        if (!labelElement) return;
+
+        const servingInfoHTML = `
+          <div class="rc-serving-info rc-purchase-option__label" style="
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 0 !important;
+            padding-bottom: 2px !important;
+          ">
+            <span style="
+              font-family: 'Bebas Neue', sans-serif;
+              font-size: 20px;
+              color: #343A40;
+            ">14 Serving</span>
+            <span style="
+              font-family: 'Bebas Neue', sans-serif;
+              font-size: 20px;
+              color: #343A40;
+            ">$1.43 / Per Stick</span>
+          </div>
+        `;
+
+        labelElement.insertAdjacentHTML('afterend', servingInfoHTML);
       }
 
       async addGiftBanner() {
@@ -191,7 +262,7 @@ if (!customElements.get('subscription-gift-handler')) {
                   display: flex;
                   flex-direction: column;
                   justify-content: center;
-                  gap: 20px;
+                  gap: 15px;
                 ">
                   <div style="
                     font-family: 'Bebas Neue', sans-serif;
@@ -208,7 +279,7 @@ if (!customElements.get('subscription-gift-handler')) {
                       opacity: 0.4;
                       letter-spacing: 0;
                       font-size: 20px;
-                    ">$25</span>
+                    ">$22</span>
                     <span style="
                       font-family: 'Bebas Neue', sans-serif;
                       color: #343A40;
@@ -216,6 +287,15 @@ if (!customElements.get('subscription-gift-handler')) {
                       font-size: 32px;
                       letter-spacing: 0;
                     ">FREE</span>
+                  </div>
+                  <div>
+                    <span style="
+                      font-family: 'Roboto', sans-serif;
+                      font-size: 14px;
+                      color: #343A40;
+                      letter-spacing: 0;
+                      font-weight: 600;
+                    ">Free CrewFuel Shaker bottle included for new subscribers</span>
                   </div>
                 </div>
                 ${imageUrl ? `

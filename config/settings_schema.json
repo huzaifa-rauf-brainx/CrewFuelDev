@@ -1476,6 +1476,30 @@
         "id": "enable_subscription_gift",
         "label": "Enable subscription gift functionality",
         "default": true
+      },
+      {
+        "type": "text",
+        "id": "subscription_discount_percentage",
+        "label": "Subscription Discount Percentage",
+        "default": "33.35"
+      },
+      {
+        "type": "text",
+        "id": "product_discounted_price",
+        "label": "Discounted Price of Product",
+        "info": "Set the discounted price for product display"
+      },
+      {
+        "type": "text",
+        "id": "discount_code",
+        "label": "Discount Code",
+        "info": "Enter the discount code to be applied"
+      },
+      {
+        "type": "text",
+        "id": "subscription_product_button_text",
+        "label": "Text to show on Subscription Product page",
+        "info": "Custom text for Add to Cart button on subscription product page. Leave empty to use default text."
       }
     ]
   }

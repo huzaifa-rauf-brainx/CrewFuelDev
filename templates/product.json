@@ -26,6 +26,7 @@
         },
         "price": {
           "type": "price",
+          "disabled": true,
           "settings": {}
         },
         "description": {
@@ -108,6 +109,7 @@
         },
         "collapsible_tab_wJxF8f": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Key Benefits",
             "icon": "none",
@@ -118,6 +120,7 @@
         },
         "collapsible_tab_EhJm7V": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Ingredients & What They Do",
             "icon": "none",
@@ -128,6 +131,7 @@
         },
         "collapsible_tab_bPhe76": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "How To Use",
             "icon": "none",
@@ -158,6 +162,7 @@
         },
         "collapsible_tab_FUdrN3": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Quality & Safety",
             "icon": "none",
@@ -168,6 +173,7 @@
         },
         "collapsible_tab_iBdYnF": {
           "type": "collapsible_tab",
+          "disabled": true,
           "settings": {
             "heading": "Shipping",
             "icon": "none",
@@ -205,7 +211,7 @@
         "media_size": "small",
         "constrain_to_viewport": true,
         "media_fit": "cover",
-        "gallery_layout": "stacked",
+        "gallery_layout": "thumbnail_slider",
         "mobile_thumbnails": "show",
         "media_position": "left",
         "image_zoom": "none",
@@ -335,6 +341,13 @@
     "multicolumn_videos_B7fXVh": {
       "type": "multicolumn-videos",
       "blocks": {
+        "stars_MQwD8U": {
+          "type": "stars",
+          "settings": {
+            "stars_count": 5,
+            "stars_text": "Five Star Reviews"
+          }
+        },
         "video_nPHJMt": {
           "type": "video",
           "settings": {
@@ -382,6 +395,7 @@
         }
       },
       "block_order": [
+        "stars_MQwD8U",
         "video_nPHJMt",
         "video_7JEFzE",
         "video_YbL3Wm",
@@ -638,6 +652,7 @@
       ],
       "name": "Product Table",
       "settings": {
+        "background_image": "shopify://shop_images/Frame_2147224622.png",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#495561",
@@ -663,7 +678,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_7189717_bc587cc6-0374-4fbd-82fd-82dba23fb491.svg",
             "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>"
+            "ingredient_description": "<p>Steady energy for long shifts</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_3znPYn": {
@@ -671,7 +688,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports recovery after long days</p>"
+            "ingredient_description": "<p>Supports recovery after long days</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
           }
         },
         "ingredient_WYRtKz": {
@@ -679,7 +698,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame_1.svg",
             "ingredient_name": "L-THEANINE",
-            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>"
+            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": true
           }
         },
         "ingredient_Kq6CVF": {
@@ -687,7 +708,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
             "ingredient_name": "Magnesium",
-            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>"
+            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
           }
         },
         "ingredient_EeiD9H": {
@@ -695,7 +718,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
             "ingredient_name": "High Sodium",
-            "ingredient_description": "<p>Replaces heavy sweat loss</p>"
+            "ingredient_description": "<p>Replaces heavy sweat loss</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
           }
         },
         "ingredient_zVWTzw": {
@@ -703,7 +728,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
             "ingredient_name": "VITAMIN B12",
-            "ingredient_description": "<p>Supports focus + daily stamina</p>"
+            "ingredient_description": "<p>Supports focus + daily stamina</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
           }
         },
         "ingredient_khUNUL": {
@@ -711,7 +738,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
             "ingredient_name": "POTASSIUM",
-            "ingredient_description": "<p>Supports muscle function + hydration</p>"
+            "ingredient_description": "<p>Supports muscle function + hydration</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
           }
         },
         "ingredient_zJD7Vn": {
@@ -719,7 +748,39 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "VITAMIN B6",
-            "ingredient_description": "<p>Boosts natural energy production</p>"
+            "ingredient_description": "<p>Boosts natural energy production</p>",
+            "show_on_desktop": true,
+            "show_on_mobile": false
+          }
+        },
+        "ingredient_rqLpxH": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "HIGH-OUTPUT ELECTROLYTES",
+            "ingredient_description": "<p><strong>Sodium, Potassium, Magnesium</strong></p><p>Replace heavy sweat loss fast and keep muscles firing</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
+          }
+        },
+        "ingredient_zPAGdD": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "ESSENTIAL VITAMINS",
+            "ingredient_description": "<p><strong>B6, B12, Vitamin C </strong>Daily stamina, recovery, and immune support for tough days</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
+          }
+        },
+        "ingredient_r8jiRp": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_name": "Naturally Flavored",
+            "ingredient_description": "<p>Great taste. No artificial flavors or dyes. Built for daily use</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
           }
         },
         "stamp_eBBEwr": {
@@ -783,6 +844,9 @@
         "ingredient_zVWTzw",
         "ingredient_khUNUL",
         "ingredient_zJD7Vn",
+        "ingredient_rqLpxH",
+        "ingredient_zPAGdD",
+        "ingredient_r8jiRp",
         "stamp_eBBEwr",
         "stamp_GgEPrw",
         "stamp_gzwJpX",
@@ -798,7 +862,7 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
+        "padding_top": 52,
         "padding_bottom": 36
       }
     },
@@ -874,7 +938,7 @@
         "background_gradient": false,
         "background_gradient_color_1": "#343a40",
         "background_gradient_color_2": "#343a40",
-        "heading": "Hear From Our Valued Clients: Their Experiences and Insights",
+        "heading": "What Other Hard-Working Badasses Are Saying",
         "heading_alignment": "center",
         "columns": 1,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
@@ -996,6 +1060,7 @@
       ],
       "name": "Product Guarantee",
       "settings": {
+        "background_image": "shopify://shop_images/Frame_2147224613.png",
         "background_color": "#485460",
         "background_gradient": true,
         "background_gradient_color_1": "#343a40",
