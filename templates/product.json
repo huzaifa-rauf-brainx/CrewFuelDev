@@ -1024,7 +1024,7 @@
           "type": "button",
           "settings": {
             "button_text": "TRY CREWFUEL RISK-FREE",
-            "button_link": "",
+            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40"
           }
@@ -1151,7 +1151,7 @@
           "type": "button",
           "settings": {
             "button_text": "Try CrewFuel Risk-Free",
-            "button_link": "",
+            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40"
           }
