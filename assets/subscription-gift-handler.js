@@ -75,6 +75,7 @@ if (!customElements.get('subscription-gift-handler')) {
           this.checkSubscriptionState();
           setTimeout(() => this.ensureGiftBannerExists(), 200);
           setTimeout(() => this.ensureServingInfoExists(), 200);
+          setTimeout(() => this.highlightPercentage(), 200);
         });
 
         observer.observe(this.subscriptionWidget, {
@@ -89,6 +90,7 @@ if (!customElements.get('subscription-gift-handler')) {
         setTimeout(() => {
           this.addGiftBanner();
           this.addServingInfo();
+          this.highlightPercentage();
         }, 300);
 
         setInterval(() => {
@@ -101,6 +103,7 @@ if (!customElements.get('subscription-gift-handler')) {
           if (!this.findExistingServingInfo()) {
             this.addServingInfo();
           }
+          this.highlightPercentage();
         }, 1000);
       }
 
@@ -207,6 +210,42 @@ if (!customElements.get('subscription-gift-handler')) {
         `;
 
         labelElement.insertAdjacentHTML('afterend', servingInfoHTML);
+      }
+
+      highlightPercentage() {
+        if (!this.subscriptionWidget) return;
+
+        const selectors = [];
+        
+        selectors.push(...this.subscriptionWidget.querySelectorAll('.rc-purchase-option__selector'));
+        
+        if (this.subscriptionWidget.shadowRoot) {
+          selectors.push(...this.subscriptionWidget.shadowRoot.querySelectorAll('.rc-purchase-option__selector'));
+        }
+
+        const percentageRegex = /(\d+\.?\d*%)/g;
+        
+        selectors.forEach(selector => {
+          if (selector.hasAttribute('data-percentage-highlighted')) return;
+          
+          const walker = document.createTreeWalker(selector, NodeFilter.SHOW_TEXT);
+          
+          const textNodes = [];
+          let node;
+          while (node = walker.nextNode()) {
+            textNodes.push(node);
+          }
+          
+          textNodes.forEach(textNode => {
+            if (percentageRegex.test(textNode.textContent)) {
+              const wrapper = document.createElement('span');
+              wrapper.innerHTML = textNode.textContent.replace(percentageRegex, '<span class="percentage-highlight">$1</span>');
+              textNode.replaceWith(wrapper);
+            }
+          });
+          
+          selector.setAttribute('data-percentage-highlighted', 'true');
+        });
       }
 
       async addGiftBanner() {

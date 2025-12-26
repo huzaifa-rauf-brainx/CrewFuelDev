@@ -61,6 +61,14 @@ rc-benefits::part(rc-benefits__list) {
     letter-spacing: 0 !important;
     line-height: 30px !important;
 }
+.rc-purchase-option__selector .percentage-highlight {
+    color: #E38D1F !important;
+}
+.rc-purchase-option[rc-not-selected] .rc-purchase-option__selector .percentage-highlight,
+.rc-selection__onetime[rc-not-selected] .rc-purchase-option__selector .percentage-highlight,
+.rc-purchase-option__subscription[rc-not-selected] .rc-purchase-option__selector .percentage-highlight {
+    color: #999999 !important;
+}
 .rc-purchase-option__checked-indicator {
     font-size: 20px !important;
 }
