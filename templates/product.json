@@ -12,6 +12,14 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "product_testimonial_MVhtTE": {
+          "type": "product_testimonial",
+          "settings": {
+            "heading": "Easy to drink all day",
+            "description": "I work construction all day and this is the easiest way I’ve found to get caffeine in without feeling wired. Tastes clean and doesn’t mess with my stomach. I use it every day at work",
+            "buyer_name": "Christian M. (Verified Buyer)"
+          }
+        },
         "vendor": {
           "type": "text",
           "disabled": true,
@@ -184,6 +192,7 @@
         }
       },
       "block_order": [
+        "product_testimonial_MVhtTE",
         "vendor",
         "title",
         "price",
@@ -228,46 +237,47 @@
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/Frame_5c59ac27-eb3e-4d0b-bcbb-b8d870ec952c.svg",
-            "heading": "Zero Sugar"
+            "heading": "Caffeine + L-Theanine for Smooth Energy"
           }
         },
         "quality_CDTFPY": {
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/Capa_1_1_951680ee-3c85-469b-bec4-2404668f3d2f.svg",
-            "heading": "No Artificial Dyes"
+            "heading": "Real Electrolytes for Hydration"
           }
         },
         "quality_nAxCAN": {
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/Capa_1_2.svg",
-            "heading": "Naturally Flavored"
+            "heading": "Energy That Lasts All Shift"
           }
         },
         "quality_bNrcbJ": {
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/Capa_1_3.svg",
-            "heading": "Clean Caffeine (150mg)"
+            "heading": "Zero Sugar, No Crash, No Jitters"
           }
         },
         "quality_jmzC4c": {
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/svg2097.svg",
-            "heading": "Fast Hydration Formula"
+            "heading": "Made in the USA"
           }
         },
         "quality_bgF76g": {
           "type": "quality",
           "settings": {
             "image": "shopify://shop_images/Capa_1_4.svg",
-            "heading": "Mixes Instantly — No Clumps"
+            "heading": "Third-Party Lab Tested"
           }
         },
         "quality_LnDGQt": {
           "type": "quality",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Layer_1.svg",
             "heading": "Made in the USA"
@@ -275,6 +285,7 @@
         },
         "quality_R4mPcR": {
           "type": "quality",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Group_318963a5-8eb6-451a-b212-dc169f3026dc.svg",
             "heading": "GMP Certified Facility"
@@ -282,6 +293,7 @@
         },
         "quality_fybUhf": {
           "type": "quality",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/svg663.svg",
             "heading": "Third-Party Lab Tested"
@@ -289,6 +301,7 @@
         },
         "quality_hyFtmK": {
           "type": "quality",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Capa_1_5.svg",
             "heading": "No Proprietary Blends"
@@ -309,13 +322,13 @@
       ],
       "name": "Product Qualities",
       "settings": {
-        "heading": "",
-        "heading_size": "h1",
+        "heading": "BUILT FOR LONG SHIFTS. NOT QUICK HITS",
+        "heading_size": "h2",
         "heading_alignment": "center",
-        "columns_desktop": 5,
+        "columns_desktop": 3,
         "columns_mobile": 2,
         "color_scheme": "",
-        "padding_top": 60,
+        "padding_top": 12,
         "padding_bottom": 52
       }
     },
@@ -1212,6 +1225,25 @@
         "padding_top": 36,
         "padding_bottom": 60
       }
+    },
+    "get_in_touch_AVbHqy": {
+      "type": "get-in-touch",
+      "name": "Get in Touch",
+      "settings": {
+        "section_id": "contact",
+        "background_color": "#353b42",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343A40",
+        "image": "shopify://shop_images/ChatGPT_Image_Nov_12_2025_08_52_09_AM_1.webp",
+        "heading": "Get In touch",
+        "description": "<p>Have any queries or need assistance? Our team is always ready to provide the help you need. Feel free to drop us a message and we'll get back to you as soon as possible.</p>",
+        "email_icon": "shopify://shop_images/Capa_1.svg",
+        "email": "support@crewfuel.com",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
@@ -1226,6 +1258,7 @@
     "testimonials_slider_XbmHnE",
     "product_making_WUwq6j",
     "product_guarantee_8Pc7ji",
-    "collapsible_content_r7pUcB"
+    "collapsible_content_r7pUcB",
+    "get_in_touch_AVbHqy"
   ]
 }

@@ -175,6 +175,47 @@
 
     
 
+    .product-testimonial {
+      border: 2px solid #000000;
+      border-radius: 30px;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .product-testimonial__header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .product-testimonial__heading {
+      margin-bottom: 0;
+      font-weight: 700;
+      font-size: 24px;
+      margin-top: 0;
+    }
+
+    .product-testimonial__stars {
+      display: flex;
+      gap: 2px;
+    }
+
+    .product-testimonial__stars .star {
+      color: #FFCC3E;
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .product-testimonial__description {
+      margin-bottom: 10px;
+    }
+
+    .product-testimonial__buyer-name {
+      font-weight: 600;
+      margin-bottom: 0;
+    }
+
     @media screen and (max-width: 767px) {
       .product__title h1,
       .product__title h2 {
@@ -233,6 +274,32 @@
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper">
         {% render 'product-media-gallery', variant_images: variant_images %}
+        <div>
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'product_testimonial' -%}
+              <div class="product-testimonial" {{ block.shopify_attributes }}>
+                {%- if block.settings.heading != blank -%}
+                  <div class="product-testimonial__header">
+                    <h3 class="product-testimonial__heading">{{ block.settings.heading }}</h3>
+                    <div class="product-testimonial__stars">
+                      <span class="star">★</span>
+                      <span class="star">★</span>
+                      <span class="star">★</span>
+                      <span class="star">★</span>
+                      <span class="star">★</span>
+                    </div>
+                  </div>
+                {%- endif -%}
+                {%- if block.settings.description != blank -%}
+                  <p class="product-testimonial__description">{{ block.settings.description }}</p>
+                {%- endif -%}
+                {%- if block.settings.buyer_name != blank -%}
+                  <p class="product-testimonial__buyer-name">{{ block.settings.buyer_name }}</p>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
         <section
@@ -2421,6 +2488,30 @@
           "type": "image_picker",
           "id": "image_5",
           "label": "Image 5"
+        }
+      ]
+    },
+    {
+      "type": "product_testimonial",
+      "name": "Product Testimonial",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Customer Testimonial"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "This product exceeded my expectations!"
+        },
+        {
+          "type": "text",
+          "id": "buyer_name",
+          "label": "Buyer Name",
+          "default": "John Doe"
         }
       ]
     }
