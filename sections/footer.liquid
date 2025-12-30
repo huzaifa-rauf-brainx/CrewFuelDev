@@ -8,6 +8,13 @@
 {%- style -%}
   .footer {
     margin-top: {{ section.settings.margin_top | times: 0.75 | round: 0 }}px;
+    {% if section.settings.background_image != blank %}
+      background-image: url('{{ section.settings.background_image | image_url: width: 1920 }}');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: unset;
+    {% endif %}
   }
 
   .section-{{ section.id }}-padding {
@@ -49,6 +56,25 @@
     gap: 0.5rem;
     justify-content: center;
     flex-wrap: wrap;
+  }
+  .footer__product-information {
+    padding: 2rem 9rem;
+    margin-top: 2rem;
+  }
+  .footer-block__product-info {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0;
+    max-width: 100%;
+  }
+
+  .footer-block__newsletter .footer-block__heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 0;
   }
 
   @media screen and (min-width: 750px) {
@@ -109,6 +135,7 @@
             {% endif %}
           >
             {%- for block in section.blocks -%}
+              {%- unless block.type == 'product_information' -%}
               <div
                 class="footer-block grid__item{% if block.type == 'link_list' %} footer-block--menu{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
                 {{ block.shopify_attributes }}
@@ -197,6 +224,7 @@
                     </div>
                 {%- endcase -%}
               </div>
+              {%- endunless -%}
             {%- endfor -%}
           </div>
         {%- endif -%}
@@ -379,6 +407,21 @@
       </div>
     </div>
   </div>
+
+  {%- for block in section.blocks -%}
+    {%- if block.type == 'product_information' -%}
+      <div class="footer__product-information page-width" {{ block.shopify_attributes }}>
+        {%- if block.settings.heading != blank -%}
+          <h2 class="footer-block__heading inline-richtext">{{- block.settings.heading -}}</h2>
+        {%- endif -%}
+        {%- if block.settings.text_input != blank -%}
+          <div class="footer-block__product-info">
+            {{ block.settings.text_input | escape }}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
 </footer>
 
 {% schema %}
@@ -481,6 +524,22 @@
           "default": "center"
         }
       ]
+    },
+    {
+      "type": "product_information",
+      "name": "Product Information",
+      "settings": [
+        {
+          "type": "inline_richtext",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "text",
+          "id": "text_input",
+          "label": "Text Input"
+        }
+      ]
     }
   ],
   "settings": [
@@ -489,6 +548,11 @@
       "id": "color_scheme",
       "label": "t:sections.all.colors.label",
       "default": "scheme-1"
+    },
+    {
+        "type": "image_picker",
+        "id": "background_image",
+        "label": "Background image"
     },
     {
       "type": "header",

@@ -12,6 +12,19 @@
   }
 
   .product-qualities-{{ section.id }}__heading {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-align: {{ section.settings.heading_alignment }};
+    margin-bottom: 1rem;
+  }
+
+  .product-qualities-{{ section.id }}__subheading {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0;
     text-align: {{ section.settings.heading_alignment }};
     margin-bottom: 3rem;
   }
@@ -36,15 +49,15 @@
   }
 
   .product-qualities-{{ section.id }}__item-image {
-    width: 50px;
-    height: 50px;
+    width: 75px;
+    height: 75px;
     margin: 0 auto 1rem;
     display: block;
   }
 
   .product-qualities-{{ section.id }}__item-image img {
-    width: 50px;
-    height: 50px;
+    width: 75px;
+    height: 75px;
     object-fit: contain;
   }
 
@@ -63,9 +76,14 @@
 <div class="section-{{ section.id }}-padding color-{{ section.settings.color_scheme }} gradient">
   <div class="page-width">
     {%- if section.settings.heading != blank -%}
-      <h2 class="product-qualities-{{ section.id }}__heading {{ section.settings.heading_size }}">
+      <h2 class="product-qualities-{{ section.id }}__heading">
         {{ section.settings.heading | escape }}
       </h2>
+    {%- endif -%}
+    {%- if section.settings.subheading != blank -%}
+      <div class="product-qualities-{{ section.id }}__subheading">
+        {{ section.settings.subheading }}
+      </div>
     {%- endif -%}
 
     <div class="product-qualities-{{ section.id }}__grid">
@@ -104,24 +122,9 @@
       "default": "Product Qualities"
     },
     {
-      "type": "select",
-      "id": "heading_size",
-      "options": [
-        {
-          "value": "h2",
-          "label": "Small"
-        },
-        {
-          "value": "h1",
-          "label": "Medium"
-        },
-        {
-          "value": "h0",
-          "label": "Large"
-        }
-      ],
-      "default": "h1",
-      "label": "Heading size"
+      "type": "richtext",
+      "id": "subheading",
+      "label": "Sub-heading"
     },
     {
       "type": "select",

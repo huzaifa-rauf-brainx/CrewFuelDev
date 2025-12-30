@@ -194,18 +194,18 @@ if (!customElements.get('subscription-gift-handler')) {
             align-items: center;
             justify-content: space-between;
             padding-top: 0 !important;
-            padding-bottom: 2px !important;
+            padding-bottom: 8px !important;
           ">
             <span style="
               font-family: 'Bebas Neue', sans-serif;
               font-size: 20px;
               color: #343A40;
-            ">14 Serving</span>
+            ">30 Servings</span>
             <span style="
               font-family: 'Bebas Neue', sans-serif;
               font-size: 20px;
               color: #343A40;
-            ">$1.43 / Per Stick</span>
+            ">$1.33 / Per Stick</span>
           </div>
         `;
 

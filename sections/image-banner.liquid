@@ -35,7 +35,13 @@
     font-size: 16px;
   }
 
+  .slider-banner__buttons,
+  .slider-banner__buttons .button {
+    width: 100%;
+  }
+
   .banner__buttons .button {
+    font-size: 20px;
     font-weight: 700;
     padding: 20px 50px;
   }
@@ -324,7 +330,7 @@
     </div>
   {%- endif -%}
   <div class="banner__content banner__content--{{ section.settings.desktop_content_position }} page-width{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
-    <div class="banner__box content-container content-container--full-width-mobile color-{{ section.settings.color_scheme }} gradient"{% if section.settings.text_max_width > 0 %} style="max-width: {{ section.settings.text_max_width }}px;"{% endif %}>
+    <div class="banner__box content-container content-container--full-width-mobile color-{{ section.settings.color_scheme }} gradient"{% if section.settings.text_max_width > 0 %} style="max-width: {{ section.settings.text_max_width | minus: 1 }}px;"{% endif %}>
       {%- for block in section.blocks -%}
         {%- case block.type -%}
           {%- when 'heading' -%}
@@ -350,7 +356,7 @@
             {%- endif -%}
           {%- when 'buttons' -%}
             <div
-              class="banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
+              class="slider-banner__buttons banner__buttons{% if block.settings.button_label_1 != blank and block.settings.button_label_2 != blank %} banner__buttons--multiple{% endif %}"
               {% if block.settings.font_family != blank %}style="font-family: '{{ block.settings.font_family }}', sans-serif;"{% endif %}
               {{ block.shopify_attributes }}
             >
@@ -365,9 +371,7 @@
                   {% if block.settings.button_color != blank or block.settings.button_bg_color != blank or block.settings.button_border_radius != blank %}style="{% if block.settings.button_color != blank %}color: {{ block.settings.button_color }};{% endif %}{% if block.settings.button_bg_color != blank %}background-color: {{ block.settings.button_bg_color }};{% endif %}{% if block.settings.button_border_radius != blank %}border-radius: {{ block.settings.button_border_radius }}px;{% endif %}"{% endif %}
                 >
                   {{- block.settings.button_label_1 | escape -}}
-                  <span class="svg-wrapper">
-                    {{- 'arrow-svg.svg' | inline_asset_content -}}
-                  </span>
+                  
                 </a>
               {%- endif -%}
               {%- if block.settings.button_label_2 != blank -%}

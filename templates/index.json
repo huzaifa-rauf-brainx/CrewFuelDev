@@ -14,6 +14,7 @@
       "blocks": {
         "stars_az9wfA": {
           "type": "stars",
+          "disabled": true,
           "settings": {
             "stars_number": 5,
             "stars_text": "4.7 Stars"
@@ -30,7 +31,7 @@
         "text_iKRQQ8": {
           "type": "text",
           "settings": {
-            "text": "Clean caffeine + high-output electrolytes built for long shifts, tough conditions, and real physical work. Zero sugar. Zero crash.",
+            "text": "Steady energy and real hydration for long, demanding shifts. Zero sugar. Zero crash. Zero BS.",
             "text_style": "body",
             "font_family": "Inter"
           }
@@ -103,7 +104,7 @@
         "desktop_content_position": "bottom-left",
         "desktop_content_alignment": "left",
         "show_text_box": false,
-        "text_max_width": 550,
+        "text_max_width": 500,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "stack_images_on_mobile": false,
         "mobile_content_alignment": "center",
@@ -143,7 +144,7 @@
       "name": "Running banner",
       "settings": {
         "color_scheme": "scheme-a1558f58-eed0-4d0f-84de-2a3cb377c7e9",
-        "scroll_speed": 10,
+        "scroll_speed": 15,
         "padding_top": 16,
         "padding_bottom": 8
       }
@@ -154,7 +155,7 @@
         "heading_GVNMrA": {
           "type": "heading",
           "settings": {
-            "heading": "Fuel for the Badasses Who Keep the World Running",
+            "heading": "<p>Not For Soft Hands. </p><p>Built For Calloused Ones.</p>",
             "heading_size": "h1",
             "color": "#ffffff",
             "font_family": "Bebas Neue"
@@ -163,7 +164,7 @@
         "text_g86BKr": {
           "type": "text",
           "settings": {
-            "text": "<p>Clean caffeine + high-output electrolytes built for long, physical work.</p>",
+            "text": "<p>A steady energy + hydration mix built for long shifts, hard conditions, and real jobsite work</p>",
             "text_style": "body",
             "color": "#ffffff",
             "text_transform": "capitalize",
@@ -174,7 +175,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Rehydrates fast with high-sodium electrolytes",
+            "point_text": "80mg caffeine + L-theanine — Smooth energy, no jitters or crash",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -183,7 +184,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "150mg clean caffeine — steady, no crash",
+            "point_text": "Real electrolytes that replace what you sweat on the job",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -192,7 +193,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Built for long, physically demanding shifts",
+            "point_text": "Energy and hydration that last all shift — Not just 2 hours",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -210,7 +211,7 @@
           "type": "point",
           "settings": {
             "tick_icon": "shopify://shop_images/fi_5291032.svg",
-            "point_text": "Mixes clean in seconds — no clumps, grit, or downtime",
+            "point_text": "Third-party lab tested — Made in the USA",
             "color": "#ffffff",
             "font_family": "Roboto"
           }
@@ -252,6 +253,7 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "section_id": "",
         "background_color": "#485460",
         "background_gradient": false,
         "background_gradient_color_1": "#495561",
@@ -341,9 +343,92 @@
         "heading": "Real proof from real workers",
         "description": "",
         "color_scheme": "scheme-1",
-        "background_image": "shopify://shop_images/Rectangle_2.png",
+        "background_image": "shopify://shop_images/Frame_2147224622.png",
         "columns": 4,
         "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "testimonials_slider_jBBHGX": {
+      "type": "testimonials-slider",
+      "blocks": {
+        "testimonial_3MAAQ8": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I’ve been trying to cut back on energy drinks. This has been a good replacement — still gives me a boost but without the crash or the heavy feeling.</em></p>",
+            "name": "Dan M. - Electrician",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_Bk7pEz": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Badass brand doing things right. Glad to support ’em — plus it tastes better than anything else I’ve tried.</em></p>",
+            "name": "Derek W. - Tradesman",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_w4GmWK": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Easy swap from the energy drinks I used to down. Doesn’t make me crash and doesn’t taste like chemicals.</em></p>",
+            "name": "Caleb M. — Commercial Carpenter",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_Rnwxmy": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>Not sugary and not too sweet. Just something easy to sip while I’m working that actually helps.</em></p>",
+            "name": "Rob D. - Welder",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        },
+        "testimonial_8wgRFC": {
+          "type": "testimonial",
+          "settings": {
+            "alignment": "center",
+            "stars_number": 5,
+            "review": "<p><em>I keep a couple packs in my truck. Easy to mix, tastes good, and just convenient to have on hand. Happy to support these guys</em></p>",
+            "name": "Steve P. — Warehouse Worker",
+            "verified_buyer": true,
+            "verified_image": "shopify://shop_images/Group.svg"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_3MAAQ8",
+        "testimonial_Bk7pEz",
+        "testimonial_w4GmWK",
+        "testimonial_Rnwxmy",
+        "testimonial_8wgRFC"
+      ],
+      "name": "Testimonials Slider",
+      "settings": {
+        "background_color": "#485460",
+        "background_gradient": false,
+        "background_gradient_color_1": "#343a40",
+        "background_gradient_color_2": "#343a40",
+        "background_image": "shopify://shop_images/Frame_2147224613.png",
+        "background_size": "cover",
+        "background_position": "center",
+        "heading": "",
+        "heading_alignment": "center",
+        "columns": 1,
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 60,
         "padding_bottom": 36
       }
     },
@@ -354,8 +439,8 @@
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady energy for long shifts</p>",
+            "ingredient_name": "STEADY CAFFEINE",
+            "ingredient_description": "<p>Provides smooth, steady energy without jitters or crash</p>",
             "show_on_desktop": true,
             "show_on_mobile": true
           }
@@ -365,7 +450,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports recovery after long days</p>",
+            "ingredient_description": "<p>Supports overall wellness during physically demanding work</p>",
             "show_on_desktop": true,
             "show_on_mobile": true
           }
@@ -375,7 +460,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame_1.svg",
             "ingredient_name": "L-THEANINE",
-            "ingredient_description": "<p>Balances caffeine for calm, steady focus</p>",
+            "ingredient_description": "<p>Balances caffeine for calm, controlled energy</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -385,7 +470,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
             "ingredient_name": "Magnesium",
-            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
+            "ingredient_description": "<p>Supports muscle function and electrolyte balance</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -394,8 +479,8 @@
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
-            "ingredient_name": "High Sodium",
-            "ingredient_description": "<p>Replaces heavy sweat loss</p>",
+            "ingredient_name": "Sodium",
+            "ingredient_description": "<p>Helps replace electrolytes lost through sweat</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -405,7 +490,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
             "ingredient_name": "VITAMIN B12",
-            "ingredient_description": "<p>Supports focus + daily stamina</p>",
+            "ingredient_description": "<p>Supports energy metabolism throughout long shifts</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -415,7 +500,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
             "ingredient_name": "POTASSIUM",
-            "ingredient_description": "<p>Supports muscle function + hydration</p>",
+            "ingredient_description": "<p>Supports muscle function during long, demanding shifts</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -425,7 +510,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "VITAMIN B6",
-            "ingredient_description": "<p>Boosts natural energy production</p>",
+            "ingredient_description": "<p>Supports the body’s ability to convert food into energy</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -534,92 +619,12 @@
       ],
       "name": "Product Ingredients",
       "settings": {
-        "heading": "A Hard-Working Blend of Electrolytes, Clean Caffeine, and Essential Vitamins",
+        "heading": "Ingredients That Work As Hard As You",
         "heading_alignment": "center",
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "padding_top": 48,
-        "padding_bottom": 36
-      }
-    },
-    "testimonials_slider_jBBHGX": {
-      "type": "testimonials-slider",
-      "blocks": {
-        "testimonial_3MAAQ8": {
-          "type": "testimonial",
-          "settings": {
-            "alignment": "center",
-            "stars_number": 5,
-            "review": "<p><em>I’ve been trying to cut back on energy drinks. This has been a good replacement — still gives me a boost but without the crash or the heavy feeling.</em></p>",
-            "name": "Dan M. - Electrician",
-            "verified_buyer": true,
-            "verified_image": "shopify://shop_images/Group.svg"
-          }
-        },
-        "testimonial_Bk7pEz": {
-          "type": "testimonial",
-          "settings": {
-            "alignment": "center",
-            "stars_number": 5,
-            "review": "<p><em>Badass brand doing things right. Glad to support ’em — plus it tastes better than anything else I’ve tried.</em></p>",
-            "name": "Derek W. - Tradesman",
-            "verified_buyer": true,
-            "verified_image": "shopify://shop_images/Group.svg"
-          }
-        },
-        "testimonial_w4GmWK": {
-          "type": "testimonial",
-          "settings": {
-            "alignment": "center",
-            "stars_number": 5,
-            "review": "<p><em>Easy swap from the energy drinks I used to down. Doesn’t make me crash and doesn’t taste like chemicals.</em></p>",
-            "name": "Caleb M. — Commercial Carpenter",
-            "verified_buyer": true,
-            "verified_image": "shopify://shop_images/Group.svg"
-          }
-        },
-        "testimonial_Rnwxmy": {
-          "type": "testimonial",
-          "settings": {
-            "alignment": "center",
-            "stars_number": 5,
-            "review": "<p><em>Not sugary and not too sweet. Just something easy to sip while I’m working that actually helps.</em></p>",
-            "name": "Rob D. - Welder",
-            "verified_buyer": true,
-            "verified_image": "shopify://shop_images/Group.svg"
-          }
-        },
-        "testimonial_8wgRFC": {
-          "type": "testimonial",
-          "settings": {
-            "alignment": "center",
-            "stars_number": 5,
-            "review": "<p><em>I keep a couple packs in my truck. Easy to mix, tastes good, and just convenient to have on hand. Happy to support these guys</em></p>",
-            "name": "Steve P. — Warehouse Worker",
-            "verified_buyer": true,
-            "verified_image": "shopify://shop_images/Group.svg"
-          }
-        }
-      },
-      "block_order": [
-        "testimonial_3MAAQ8",
-        "testimonial_Bk7pEz",
-        "testimonial_w4GmWK",
-        "testimonial_Rnwxmy",
-        "testimonial_8wgRFC"
-      ],
-      "name": "Testimonials Slider",
-      "settings": {
-        "background_color": "#485460",
-        "background_gradient": false,
-        "background_gradient_color_1": "#343a40",
-        "background_gradient_color_2": "#343a40",
-        "heading": "What Other Hard-Working Badasses Are Saying",
-        "heading_alignment": "center",
-        "columns": 1,
-        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
         "padding_bottom": 36
       }
     },
@@ -629,7 +634,7 @@
         "row_ABXeaG": {
           "type": "row",
           "settings": {
-            "name": "Jobsite-Level Electrolytes (High Sodium)",
+            "name": "Caffeine + L-Theanine (No Jitters, No Crash)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -638,7 +643,7 @@
         "row_tDqqAt": {
           "type": "row",
           "settings": {
-            "name": "Clean, Balanced Caffeine (No Crash)",
+            "name": "Jobsite-Level Electrolytes",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -656,7 +661,7 @@
         "row_LFgdaM": {
           "type": "row",
           "settings": {
-            "name": "L-Theanine for Smooth, Steady Energy",
+            "name": "Vitamins for Focus & Recovery (B6, B12, C)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -665,7 +670,7 @@
         "row_8YKkW4": {
           "type": "row",
           "settings": {
-            "name": "Essential Vitamins (B6, B12, C)",
+            "name": "Designed for Demanding Work",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -674,7 +679,7 @@
         "row_aGmB74": {
           "type": "row",
           "settings": {
-            "name": "Designed for Demanding Work",
+            "name": "Third-Party Lab Tested",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -692,7 +697,7 @@
         "row_wni9q8": {
           "type": "row",
           "settings": {
-            "name": "60-Day Guarantee",
+            "name": "60-Day Money-back Guarantee",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -761,9 +766,9 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
-            "heading": "Replenish Hydration",
-            "subheading": "Fuel Your Performance.",
-            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+            "heading": "ENERGY",
+            "subheading": "ENERGY SPIKES DON’T LAST",
+            "description": "<p>CrewFuel delivers steady energy without the crash.</p>"
           }
         },
         "card_DTkj3F": {
@@ -771,9 +776,9 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/0496e65857a46dd761387ea4b2434365982b39f2.webp",
-            "heading": "Replenish Energy",
-            "subheading": "You Sweat. You Deplete.",
-            "description": "<p>Sweat drains sodium, potassium, and magnesium — CrewFuel replaces them to keep you hydrated through long hours.</p>"
+            "heading": "STEADY ENERGY. NO CRASH.",
+            "subheading": "Long shifts drain fluids and electrolytes faster than you realize.",
+            "description": "<p>CrewFuel helps replace what you sweat out.</p>"
           }
         },
         "card_WwFQm6": {
@@ -781,9 +786,9 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/e5e2475e53ef2420b95aae0c4ee1ec5947197a2a.webp",
-            "heading": "Replenish Focus",
-            "subheading": "Go the Extra Mile.",
-            "description": "<p>Formulated for sustained release, CrewFuel helps you maintain peak performance during extended activities.</p>"
+            "heading": "CONSISTENCY / ALERTNESS",
+            "subheading": "DEPLETION CAUSES MISTAKES",
+            "description": "<p>When energy and hydration fall, focus slips and errors happen — especially late in the day.CrewFuel helps you stay alert and consistent when the work doesn’t let up.</p>"
           }
         },
         "card_kXaYXE": {
@@ -809,9 +814,12 @@
         "background_gradient": false,
         "background_gradient_color_1": "#495561",
         "background_gradient_color_2": "#343a40",
+        "background_image": "shopify://shop_images/Frame_2147224622.png",
+        "background_size": "cover",
+        "background_position": "center",
         "heading": "<p>Depletion Is the Real Enemy, CrewFuel was built to fight it</p>",
         "heading_alignment": "center",
-        "description": "<p>What Depletion Looks Like:</p>",
+        "description": "<p>Long shifts, hard conditions, and physical work drain your body fast. CrewFuel helps you keep going.</p>",
         "description_alignment": "center",
         "columns": 3,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
@@ -828,7 +836,7 @@
             "image": "shopify://shop_images/f25c4b976d8ec2e150c0b42dba0c1dff2de12c01.webp",
             "heading": "“crew-tough” Guarantee",
             "subheading": "Try CrewFuel for 60 days.",
-            "description": "<p>If it doesn’t keep you hydrated, energized, and sharp on the job, you get every dollar back. No hassle. No bullshit.</p>"
+            "description": "<p>I created CrewFuel on commercial fishing boats in Alaska and built it for anyone doing real work. Long shifts, rough conditions, and no room for crashing.</p><p>If it doesn’t keep you energized, steady, and sharp, send it back. You’ll get your money back. My promise, to you.</p><p>— Gunnar, Founder</p>"
           }
         },
         "button_Km8fYz": {
@@ -889,7 +897,7 @@
         "heading_bGh4rU": {
           "type": "heading",
           "settings": {
-            "heading": "Born at sea: Why CrewFuel Exists?",
+            "heading": "<p>Born at sea: Why CrewFuel Exists?</p>",
             "heading_size": "h1",
             "color": "#ffffff",
             "font_family": "Bebas Neue"
@@ -956,11 +964,13 @@
       ],
       "name": "t:sections.image-with-text.presets.name",
       "settings": {
+        "section_id": "about",
         "background_color": "#495561",
         "background_gradient": false,
         "background_gradient_color_1": "#495561",
         "background_gradient_color_2": "#343a40",
-        "image": "shopify://shop_images/IMG_8349_1.webp",
+        "image": "shopify://shop_images/932e77382d5f94cd73c53902a4b52359abc6ff86_1_1.webp",
+        "background_image": "shopify://shop_images/BG_image_2.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -971,8 +981,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 100,
+        "padding_bottom": 100
       }
     },
     "collapsible_content_z9GnM6": {
@@ -1113,7 +1123,7 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 36,
+        "padding_top": 60,
         "padding_bottom": 60
       }
     },
@@ -1126,6 +1136,9 @@
         "background_gradient": false,
         "background_gradient_color_1": "#495561",
         "background_gradient_color_2": "#343a40",
+        "background_image": "shopify://shop_images/Frame_2147224613.png",
+        "background_size": "cover",
+        "background_position": "center",
         "image": "shopify://shop_images/ChatGPT_Image_Nov_12_2025_08_52_09_AM_1.webp",
         "heading": "Get In touch",
         "description": "<p>Have any queries or need assistance? Our team is always ready to provide the help you need. Feel free to drop us a message and we'll get back to you as soon as possible.</p>",
@@ -1142,8 +1155,8 @@
     "running_banner_jamRgA",
     "image_with_text_KYEBiP",
     "multicolumn_videos_xme4rb",
-    "product_ingredients_hkGDRg",
     "testimonials_slider_jBBHGX",
+    "product_ingredients_hkGDRg",
     "product_table_9jwcTR",
     "testimonials_slider_cards_ihnUAJ",
     "product_guarantee_YLkXFa",
