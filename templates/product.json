@@ -41,10 +41,6 @@
           "type": "description",
           "settings": {}
         },
-        "recharge_subscriptions_subscription_widget_v2_tJ7m9W": {
-          "type": "shopify://apps/recharge-subscriptions/blocks/subscription-widget-v2/371eed76-0b44-4869-9813-730372ea378e",
-          "settings": {}
-        },
         "variant_picker": {
           "type": "variant_picker",
           "disabled": true,
@@ -52,6 +48,10 @@
             "picker_type": "button",
             "swatch_shape": "circle"
           }
+        },
+        "recharge_subscriptions_subscription_widget_v2_tJ7m9W": {
+          "type": "shopify://apps/recharge-subscriptions/blocks/subscription-widget-v2/371eed76-0b44-4869-9813-730372ea378e",
+          "settings": {}
         },
         "quantity_selector": {
           "type": "quantity_selector",
@@ -197,8 +197,8 @@
         "title",
         "price",
         "description",
-        "recharge_subscriptions_subscription_widget_v2_tJ7m9W",
         "variant_picker",
+        "recharge_subscriptions_subscription_widget_v2_tJ7m9W",
         "quantity_selector",
         "product_saving_PAbNqK",
         "buy_buttons",

@@ -111,6 +111,11 @@
             if product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify'
               assign button_disabled = true
             endif
+            
+            assign is_subscription_product = false
+            if settings.subscription_product.id and product.id == settings.subscription_product.id
+              assign is_subscription_product = true
+            endif
           -%}
           <button
             id="ProductSubmitButton-{{ section_id }}"
@@ -129,7 +134,7 @@
               {%- elsif product.selected_or_first_available_variant.inventory_quantity <= 0 and product.selected_or_first_available_variant.inventory_management == 'shopify' -%}
                 {{ 'products.product.sold_out' | t }}
               {%- else -%}
-                {%- if settings.subscription_product_button_text != blank -%}
+                {%- if is_subscription_product and settings.subscription_product_button_text != blank -%}
                   {{ settings.subscription_product_button_text }}
                 {%- else -%}
                   {{ 'products.product.add_to_cart' | t }}
