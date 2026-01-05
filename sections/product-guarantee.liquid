@@ -140,6 +140,10 @@
     transition: opacity 0.2s;
   }
 
+  .product-guarantee-{{ section.id }}__button.product-guarantee-atc-trigger {
+    padding: 20px 70px;
+  }
+
   .product-guarantee-{{ section.id }}__button:hover {
     opacity: 0.9;
   }
@@ -251,9 +255,24 @@
         {%- if block.type == 'button' -%}
           <div class="product-guarantee-{{ section.id }}__button-wrapper" {{ block.shopify_attributes }}>
             {%- if block.settings.button_text != blank -%}
-              <a href="{{ block.settings.button_link | default: '#' }}" class="product-guarantee-{{ section.id }}__button" style="background-color: {{ block.settings.bg_color | default: '#000' }}; color: {{ block.settings.text_color | default: '#fff' }};">
-                {{ block.settings.button_text | escape }}
-              </a>
+              {%- if template.name == 'product' and product -%}
+                <button
+                  type="button"
+                  class="product-guarantee-{{ section.id }}__button product-guarantee-atc-trigger"
+                  style="background-color: {{ block.settings.bg_color | default: '#000' }}; color: {{ block.settings.text_color | default: '#fff' }}; border: none; cursor: pointer;"
+                  {% if product.selected_or_first_available_variant.available == false %}disabled{% endif %}
+                >
+                  {%- if product.selected_or_first_available_variant.available == false -%}
+                    {{ 'products.product.sold_out' | t }}
+                  {%- else -%}
+                    {{ block.settings.button_text | escape }}
+                  {%- endif -%}
+                </button>
+              {%- else -%}
+                <a href="{{ block.settings.button_link | default: '#' }}" class="product-guarantee-{{ section.id }}__button" style="background-color: {{ block.settings.bg_color | default: '#000' }}; color: {{ block.settings.text_color | default: '#fff' }};">
+                  {{ block.settings.button_text | escape }}
+                </a>
+              {%- endif -%}
             {%- endif -%}
           </div>
         {%- endif -%}
@@ -285,6 +304,54 @@
    
   </div>
 </div>
+
+{%- if template.name == 'product' -%}
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const triggerButtons = document.querySelectorAll('.product-guarantee-atc-trigger');
+      
+      triggerButtons.forEach(button => {
+        const originalText = button.innerHTML;
+        
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          const mainProductForm = document.querySelector('form[data-type="add-to-cart-form"]');
+          
+          if (mainProductForm) {
+            button.disabled = true;
+            button.style.opacity = '0.6';
+            button.innerHTML = '<span style="display: inline-block; width: 16px; height: 16px; border: 2px solid currentColor; border-top-color: transparent; border-radius: 50%; animation: spin 0.6s linear infinite; margin-right: 8px;"></span>Adding...';
+            
+            const formSubmitHandler = function() {
+              setTimeout(() => {
+                button.disabled = false;
+                button.style.opacity = '1';
+                button.innerHTML = originalText;
+              }, 1000);
+              mainProductForm.removeEventListener('submit', formSubmitHandler);
+            };
+            
+            mainProductForm.addEventListener('submit', formSubmitHandler);
+            
+            mainProductForm.requestSubmit();
+          }
+        });
+      });
+    });
+    
+    if (!document.getElementById('atc-spinner-animation')) {
+      const styleEl = document.createElement('style');
+      styleEl.id = 'atc-spinner-animation';
+      styleEl.textContent = `
+        @keyframes spin {
+          to { transform: rotate(360deg); }
+        }
+      `;
+      document.head.appendChild(styleEl);
+    }
+  </script>
+{%- endif -%}
 
 {% schema %}
 {

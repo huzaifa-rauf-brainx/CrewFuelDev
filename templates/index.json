@@ -155,8 +155,8 @@
         "heading_GVNMrA": {
           "type": "heading",
           "settings": {
-            "heading": "<p>Not For Soft Hands. </p><p>Built For Calloused Ones.</p>",
-            "heading_size": "h1",
+            "heading": "<p>Made for hard work. </p><p>Designed for long days.</p>",
+            "heading_size": "h0",
             "color": "#ffffff",
             "font_family": "Bebas Neue"
           }
@@ -232,7 +232,7 @@
           "settings": {
             "stars_number": 5,
             "review_text": "“Finally something made for real jobsite conditions.”",
-            "review_image": "shopify://shop_images/59e92718162908045ecfc04f510c545e0cb12517.png",
+            "review_image": "shopify://shop_images/abdfd5e3aa558b3a71bfde4794012a285a4adaf8_1.webp",
             "review_name": "Mike R.",
             "review_description": "Union Carpenter",
             "color": "#ffffff",
@@ -270,8 +270,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "scheme-1",
         "color_scheme": "scheme-1",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "multicolumn_videos_xme4rb": {
@@ -345,8 +345,8 @@
         "color_scheme": "scheme-1",
         "background_image": "shopify://shop_images/Frame_2147224622.png",
         "columns": 4,
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 0
       }
     },
     "testimonials_slider_jBBHGX": {
@@ -428,8 +428,8 @@
         "heading_alignment": "center",
         "columns": 1,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 60,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 4
       }
     },
     "product_ingredients_hkGDRg": {
@@ -439,8 +439,8 @@
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "STEADY CAFFEINE",
-            "ingredient_description": "<p>Provides smooth, steady energy without jitters or crash</p>",
+            "ingredient_name": "CLEAN CAFFEINE",
+            "ingredient_description": "<p>Steady, no-crash energy for long shifts</p>",
             "show_on_desktop": true,
             "show_on_mobile": true
           }
@@ -450,9 +450,9 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports overall wellness during physically demanding work</p>",
+            "ingredient_description": "<p>Supports recovery after long days</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
         "ingredient_KVRbFy": {
@@ -470,7 +470,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
             "ingredient_name": "Magnesium",
-            "ingredient_description": "<p>Supports muscle function and electrolyte balance</p>",
+            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -480,7 +480,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
             "ingredient_name": "Sodium",
-            "ingredient_description": "<p>Helps replace electrolytes lost through sweat</p>",
+            "ingredient_description": "<p>Replaces heavy sweat loss</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -490,7 +490,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
             "ingredient_name": "VITAMIN B12",
-            "ingredient_description": "<p>Supports energy metabolism throughout long shifts</p>",
+            "ingredient_description": "<p>Supports focus + daily stamina</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -500,7 +500,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
             "ingredient_name": "POTASSIUM",
-            "ingredient_description": "<p>Supports muscle function during long, demanding shifts</p>",
+            "ingredient_description": "<p>Supports muscle function + hydration</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -510,9 +510,19 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "VITAMIN B6",
-            "ingredient_description": "<p>Supports the body’s ability to convert food into energy</p>",
+            "ingredient_description": "<p>Boosts natural energy production</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
+          }
+        },
+        "ingredient_jV6XGr": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Frame_1.svg",
+            "ingredient_name": "L-theanine",
+            "ingredient_description": "<p>Smooths caffeine — calm focus, no jitters</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
           }
         },
         "ingredient_7mfyrx": {
@@ -606,6 +616,7 @@
         "ingredient_YgaKQe",
         "ingredient_dC4tm3",
         "ingredient_q63eNr",
+        "ingredient_jV6XGr",
         "ingredient_7mfyrx",
         "ingredient_dQdBx8",
         "ingredient_LMdGRb",
@@ -624,8 +635,8 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 48,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 28
       }
     },
     "product_table_9jwcTR": {
@@ -670,7 +681,7 @@
         "row_8YKkW4": {
           "type": "row",
           "settings": {
-            "name": "Designed for Demanding Work",
+            "name": "Designed for Demanding Worz",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -754,8 +765,8 @@
         "column_3_image": "shopify://shop_images/f7a20906ecfb6cc0aeb3028e31586fdde2a49668.png",
         "column_3_heading": "Typical Electrolyte Powder",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 4,
+        "padding_bottom": 28
       }
     },
     "testimonials_slider_cards_ihnUAJ": {
@@ -766,9 +777,9 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
-            "heading": "ENERGY",
-            "subheading": "ENERGY SPIKES DON’T LAST",
-            "description": "<p>CrewFuel delivers steady energy without the crash.</p>"
+            "heading": "Steady energy. No Crash",
+            "subheading": "",
+            "description": "<p>80mg caffeine + L-theanine work together for smooth,  sustained energy without jitters or crash.</p>"
           }
         },
         "card_DTkj3F": {
@@ -776,9 +787,9 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/0496e65857a46dd761387ea4b2434365982b39f2.webp",
-            "heading": "STEADY ENERGY. NO CRASH.",
-            "subheading": "Long shifts drain fluids and electrolytes faster than you realize.",
-            "description": "<p>CrewFuel helps replace what you sweat out.</p>"
+            "heading": "REAL HYDRATION. NOT JUST WATER.",
+            "subheading": "",
+            "description": "<p>A balanced blend of sodium, potassium, and magnesium  to support hydration during demanding work.</p>"
           }
         },
         "card_WwFQm6": {
@@ -786,27 +797,16 @@
           "settings": {
             "alignment": "center",
             "image": "shopify://shop_images/e5e2475e53ef2420b95aae0c4ee1ec5947197a2a.webp",
-            "heading": "CONSISTENCY / ALERTNESS",
-            "subheading": "DEPLETION CAUSES MISTAKES",
-            "description": "<p>When energy and hydration fall, focus slips and errors happen — especially late in the day.CrewFuel helps you stay alert and consistent when the work doesn’t let up.</p>"
-          }
-        },
-        "card_kXaYXE": {
-          "type": "card",
-          "settings": {
-            "alignment": "center",
-            "image": "shopify://shop_images/f8e6377ee206c1bac6c70b0680ff66dd54a2ac36.webp",
-            "heading": "Replenish Hydration",
-            "subheading": "Fuel Your Performance.",
-            "description": "<p>Packed with natural sugars and electrolytes, CrewFuel provides a quick energy lift to keep you moving.</p>"
+            "heading": "MENTAL SHARPNESS. ALL DAY.",
+            "subheading": "",
+            "description": "<p>L-theanine works with caffeine to support mental clarity  and focus during long, demanding work.</p>"
           }
         }
       },
       "block_order": [
         "card_Vbdeqq",
         "card_DTkj3F",
-        "card_WwFQm6",
-        "card_kXaYXE"
+        "card_WwFQm6"
       ],
       "name": "Testimonials Slider Cards",
       "settings": {
@@ -817,14 +817,14 @@
         "background_image": "shopify://shop_images/Frame_2147224622.png",
         "background_size": "cover",
         "background_position": "center",
-        "heading": "<p>Depletion Is the Real Enemy, CrewFuel was built to fight it</p>",
+        "heading": "<p>WHAT THE JOB TAKES. WHAT CREWFUEL GIVES BACK.</p>",
         "heading_alignment": "center",
-        "description": "<p>Long shifts, hard conditions, and physical work drain your body fast. CrewFuel helps you keep going.</p>",
+        "description": "<p>Energy + hydration + focus. Built for hard work.</p>",
         "description_alignment": "center",
         "columns": 3,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 4,
+        "padding_bottom": 28
       }
     },
     "product_guarantee_YLkXFa": {
@@ -887,8 +887,8 @@
         "heading": "<p>Fuel That Holds Up — or You Get Your Money Back.</p>",
         "heading_alignment": "center",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 4,
+        "padding_bottom": 28
       }
     },
     "image_with_text_eN7C4h": {
@@ -916,7 +916,7 @@
         "button_7qbmCE": {
           "type": "button",
           "settings": {
-            "button_label": "LEARN MORE ABOUT CREWFUEL",
+            "button_label": "TRY CREWFUEL",
             "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "button_style_secondary": false,
             "color": "#343a40",
@@ -981,8 +981,8 @@
         "mobile_content_alignment": "left",
         "section_color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 100,
-        "padding_bottom": 100
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "collapsible_content_z9GnM6": {
@@ -1029,7 +1029,7 @@
           "settings": {
             "heading": "How much caffeine is in CrewFuel, and will it make me jittery or crash?",
             "icon": "none",
-            "row_content": "<p>Each stick has 150mg of clean caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
+            "row_content": "<p>Each stick has 80mg of steady caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
             "page": ""
           }
         },
@@ -1047,7 +1047,7 @@
           "settings": {
             "heading": "How do I take CrewFuel, and how often should I use it?",
             "icon": "none",
-            "row_content": "<p>Mix one stick with 20-32oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
+            "row_content": "<p>Mix one stick with 16-20oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
             "page": ""
           }
         },
@@ -1123,8 +1123,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 60,
-        "padding_bottom": 60
+        "padding_top": 28,
+        "padding_bottom": 28
       }
     },
     "get_in_touch_EfaWk3": {
@@ -1145,8 +1145,8 @@
         "email_icon": "shopify://shop_images/Capa_1.svg",
         "email": "support@crewfuel.com",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 16
       }
     }
   },

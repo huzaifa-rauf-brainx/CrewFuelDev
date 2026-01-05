@@ -85,7 +85,7 @@
             "heading_1": "60 Day Money Back Guarantee",
             "icon_2": "return",
             "image_2": "shopify://shop_images/fi_3178933.svg",
-            "heading_2": "Ships Within 1 Business Day",
+            "heading_2": "Ships Within 1-2 Business Days",
             "icon_3": "truck",
             "image_3": "shopify://shop_images/fi_2889676.svg",
             "heading_3": "Fast, Secure Checkout"
@@ -100,7 +100,7 @@
             "border_radius": 13,
             "image_1": "shopify://shop_images/Object_8c8e8dc6-6bca-44cd-b309-8ad4e251d268.svg",
             "image_2": "shopify://shop_images/Group_1000005087.svg",
-            "image_3": "shopify://shop_images/Group_1000005086_cb39af40-0604-4d79-a682-e965ae62ca00.svg",
+            "image_3": "shopify://shop_images/Group_1000005086_1905469b-fc54-446d-b7ed-72505f473267.svg",
             "image_4": "shopify://shop_images/Group_31b9d490-9e23-404c-8c0f-0c4a05f8c328.svg",
             "image_5": "shopify://shop_images/Group_1_5c350453-35b0-458a-9ebb-393d32dcb8ee.svg"
           }
@@ -215,7 +215,7 @@
         "collapsible_tab_iBdYnF"
       ],
       "settings": {
-        "enable_sticky_info": false,
+        "enable_sticky_info": true,
         "color_scheme": "scheme-1",
         "media_size": "small",
         "constrain_to_viewport": true,
@@ -328,8 +328,8 @@
         "columns_desktop": 3,
         "columns_mobile": 2,
         "color_scheme": "",
-        "padding_top": 28,
-        "padding_bottom": 52
+        "padding_top": 4,
+        "padding_bottom": 44
       }
     },
     "related-products": {
@@ -441,8 +441,8 @@
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "background_image": "shopify://shop_images/Frame_2147224622.png",
         "columns": 4,
-        "padding_top": 84,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 4
       }
     },
     "testimonials_slider_je9EYi": {
@@ -524,24 +524,24 @@
         "heading_alignment": "center",
         "columns": 1,
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 60,
-        "padding_bottom": 36
+        "padding_top": 28,
+        "padding_bottom": 8
       }
     },
-    "product_ingredients_EabDTU": {
+    "product_ingredients_JdjFXD": {
       "type": "product-ingredients",
       "blocks": {
-        "ingredient_RMgnFc": {
+        "ingredient_hzM49P": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/fi_7189717_bc587cc6-0374-4fbd-82fd-82dba23fb491.svg",
+            "ingredient_image": "shopify://shop_images/fi_7189717.svg",
             "ingredient_name": "Steady CAFFEINE",
             "ingredient_description": "<p>Provides smooth, steady energy without jitters or crash</p>",
             "show_on_desktop": true,
             "show_on_mobile": true
           }
         },
-        "ingredient_3znPYn": {
+        "ingredient_mx3RVX": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
@@ -551,17 +551,17 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_WYRtKz": {
+        "ingredient_HjFncH": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame_1.svg",
             "ingredient_name": "L-THEANINE",
             "ingredient_description": "<p>Balances caffeine for calm, controlled energy</p>",
             "show_on_desktop": true,
-            "show_on_mobile": true
+            "show_on_mobile": false
           }
         },
-        "ingredient_Kq6CVF": {
+        "ingredient_VWdbzt": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
@@ -571,7 +571,7 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_EeiD9H": {
+        "ingredient_Ny9fAJ": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
@@ -581,7 +581,7 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_zVWTzw": {
+        "ingredient_8pgKpU": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
@@ -591,7 +591,7 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_khUNUL": {
+        "ingredient_wwCLwD": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
@@ -601,7 +601,7 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_zJD7Vn": {
+        "ingredient_gFNhjt": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
@@ -611,7 +611,17 @@
             "show_on_mobile": false
           }
         },
-        "ingredient_rqLpxH": {
+        "ingredient_Kcj7UG": {
+          "type": "ingredient",
+          "settings": {
+            "ingredient_image": "shopify://shop_images/Frame_1.svg",
+            "ingredient_name": "L-theanine",
+            "ingredient_description": "<p>Balances caffeine for calm, controlled energy</p>",
+            "show_on_desktop": false,
+            "show_on_mobile": true
+          }
+        },
+        "ingredient_6fjjEW": {
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
@@ -621,71 +631,71 @@
             "show_on_mobile": true
           }
         },
-        "ingredient_zPAGdD": {
+        "ingredient_7i3pqq": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
+            "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "ESSENTIAL VITAMINS",
-            "ingredient_description": "<p><strong>B6, B12, Vitamin C </strong>Daily stamina, recovery, and immune support for tough days</p>",
+            "ingredient_description": "<p><strong>B6, B12, Vitamin C</strong></p><p>Daily stamina, recovery, and immune support for tough days</p>",
             "show_on_desktop": false,
             "show_on_mobile": true
           }
         },
-        "ingredient_r8jiRp": {
+        "ingredient_rYVDad": {
           "type": "ingredient",
           "settings": {
-            "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
-            "ingredient_name": "Naturally Flavored",
+            "ingredient_image": "shopify://shop_images/Capa_1_2.svg",
+            "ingredient_name": "NATURALLY FLAVORED",
             "ingredient_description": "<p>Great taste. No artificial flavors or dyes. Built for daily use</p>",
             "show_on_desktop": false,
             "show_on_mobile": true
           }
         },
-        "stamp_eBBEwr": {
+        "stamp_ejbEKn": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
+            "stamp_image": "shopify://shop_images/Object.svg",
             "stamp_alt": ""
           }
         },
-        "stamp_GgEPrw": {
+        "stamp_XUDaie": {
           "type": "stamp",
           "settings": {
             "stamp_image": "shopify://shop_images/Group_2.svg",
             "stamp_alt": ""
           }
         },
-        "stamp_gzwJpX": {
+        "stamp_UhQw3z": {
           "type": "stamp",
           "settings": {
             "stamp_image": "shopify://shop_images/Group_1000005086.svg",
             "stamp_alt": ""
           }
         },
-        "button_TFxpeH": {
+        "button_ea9qDQ": {
           "type": "button",
           "settings": {
-            "button_text": "Get CrewFuel Today",
+            "button_text": "ADD TO CART",
             "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40"
           }
         },
-        "stamp_QYPRWp": {
+        "stamp_nEdxxR": {
           "type": "stamp",
           "settings": {
             "stamp_image": "shopify://shop_images/Group_3.svg",
             "stamp_alt": ""
           }
         },
-        "stamp_JY8enA": {
+        "stamp_NMAgJw": {
           "type": "stamp",
           "settings": {
             "stamp_image": "shopify://shop_images/Group_4.svg",
             "stamp_alt": ""
           }
         },
-        "stamp_zaRF8w": {
+        "stamp_AaadBT": {
           "type": "stamp",
           "settings": {
             "stamp_image": "shopify://shop_images/Group_5.svg",
@@ -694,24 +704,25 @@
         }
       },
       "block_order": [
-        "ingredient_RMgnFc",
-        "ingredient_3znPYn",
-        "ingredient_WYRtKz",
-        "ingredient_Kq6CVF",
-        "ingredient_EeiD9H",
-        "ingredient_zVWTzw",
-        "ingredient_khUNUL",
-        "ingredient_zJD7Vn",
-        "ingredient_rqLpxH",
-        "ingredient_zPAGdD",
-        "ingredient_r8jiRp",
-        "stamp_eBBEwr",
-        "stamp_GgEPrw",
-        "stamp_gzwJpX",
-        "button_TFxpeH",
-        "stamp_QYPRWp",
-        "stamp_JY8enA",
-        "stamp_zaRF8w"
+        "ingredient_hzM49P",
+        "ingredient_mx3RVX",
+        "ingredient_HjFncH",
+        "ingredient_VWdbzt",
+        "ingredient_Ny9fAJ",
+        "ingredient_8pgKpU",
+        "ingredient_wwCLwD",
+        "ingredient_gFNhjt",
+        "ingredient_Kcj7UG",
+        "ingredient_6fjjEW",
+        "ingredient_7i3pqq",
+        "ingredient_rYVDad",
+        "stamp_ejbEKn",
+        "stamp_XUDaie",
+        "stamp_UhQw3z",
+        "button_ea9qDQ",
+        "stamp_nEdxxR",
+        "stamp_NMAgJw",
+        "stamp_AaadBT"
       ],
       "name": "Product Ingredients",
       "settings": {
@@ -720,8 +731,8 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 52,
-        "padding_bottom": 60
+        "padding_top": 28,
+        "padding_bottom": 28
       }
     },
     "product_table_bwBGEQ": {
@@ -802,7 +813,7 @@
         "built_for_BqFfM4": {
           "type": "built_for",
           "settings": {
-            "heading": "",
+            "heading": "Built For:",
             "image_1": "shopify://shop_images/contrast-drop-fill.svg",
             "name_1": "Hydration",
             "image_2": "shopify://shop_images/flashlight-fill.svg",
@@ -814,7 +825,7 @@
         "button_EG6Uh8": {
           "type": "button",
           "settings": {
-            "button_text": "Shop Crewfuel",
+            "button_text": "ADD TO CART",
             "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40",
@@ -850,8 +861,8 @@
         "column_3_image": "shopify://shop_images/f7a20906ecfb6cc0aeb3028e31586fdde2a49668_dde5d112-86f4-4326-a0d4-039e85bf916d.png",
         "column_3_heading": "Typical Electrolyte Powder",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 4,
+        "padding_bottom": 28
       }
     },
     "product_making_WUwq6j": {
@@ -1042,7 +1053,7 @@
         "button_f89xPj": {
           "type": "button",
           "settings": {
-            "button_text": "TRY CREWFUEL RISK-FREE",
+            "button_text": "ADD TO CART",
             "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40"
@@ -1087,8 +1098,102 @@
         "heading": "<p>Fuel That Holds Up — or You Get Your Money Back.</p>",
         "heading_alignment": "center",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 36,
-        "padding_bottom": 36
+        "padding_top": 4,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_bMaREV": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_emtpDU": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Born at sea: Why CrewFuel Exists?</p>",
+            "heading_size": "h1",
+            "color": "#ffffff",
+            "font_family": "Bebas Neue"
+          }
+        },
+        "text_fXGFyE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>CrewFuel came from the toughest place I’ve ever worked: the decks of an Alaskan commercial fishing boat.</p><p>Eighteen+ hour days made exhaustion a safety risk, not an inconvenience. Water failed. Energy drinks failed harder—sugar highs, chemical crashes, and no real support.</p><p>I needed something that replaced what the job drained: hydration, energy, and focus. So I built it.</p><p>CrewFuel is for real workers—fishermen, tradesmen, linemen, firefighters, truckers, welders, operators—anyone earning their living the hard way and needing fuel that won’t quit before they do.</p>",
+            "text_style": "body",
+            "color": "",
+            "text_transform": "",
+            "font_family": "Roboto"
+          }
+        },
+        "button_jrcqCK": {
+          "type": "button",
+          "settings": {
+            "button_label": "ADD TO CART",
+            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
+            "button_style_secondary": false,
+            "color": "#343a40",
+            "bg_color": "#febc2f",
+            "font_family": "Roboto"
+          }
+        },
+        "plus_point_TWrVcw": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_53_28_PM_1_1.png",
+            "heading": "Rapid Hydration + Sustained Energy"
+          }
+        },
+        "plus_point_8TrFdA": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_03_59_11_PM_1.png",
+            "heading": "Proudly made in USA"
+          }
+        },
+        "plus_point_WXWNCk": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_05_05_15_PM_1.png",
+            "heading": "60-Day Money-Back Guarantee"
+          }
+        },
+        "plus_point_bAnwhK": {
+          "type": "plus_point",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Nov_13_2025_04_36_55_PM_1.png",
+            "heading": "Zero Sugar"
+          }
+        }
+      },
+      "block_order": [
+        "heading_emtpDU",
+        "text_fXGFyE",
+        "button_jrcqCK",
+        "plus_point_TWrVcw",
+        "plus_point_8TrFdA",
+        "plus_point_WXWNCk",
+        "plus_point_bAnwhK"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "section_id": "about",
+        "background_color": "#495561",
+        "background_gradient": false,
+        "background_gradient_color_1": "#495561",
+        "background_gradient_color_2": "#343a40",
+        "image": "shopify://shop_images/932e77382d5f94cd73c53902a4b52359abc6ff86_1_1.webp",
+        "background_image": "shopify://shop_images/BG_image_2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "collapsible_content_r7pUcB": {
@@ -1135,7 +1240,7 @@
           "settings": {
             "heading": "How much caffeine is in CrewFuel, and will it make me jittery or crash?",
             "icon": "none",
-            "row_content": "<p>Each stick has 150mg of clean caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
+            "row_content": "<p>Each stick has 80mg of steady caffeine balanced with L-Theanine to smooth out spikes and prevent jitters. There’s zero sugar, so you skip the crash that comes with energy drinks.</p>",
             "page": ""
           }
         },
@@ -1153,7 +1258,7 @@
           "settings": {
             "heading": "How do I take CrewFuel, and how often should I use it?",
             "icon": "none",
-            "row_content": "<p>Mix one stick with 20-32oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
+            "row_content": "<p>Mix one stick with 16-20oz of water. Take it:</p><ul><li>First thing in the morning</li><li>At the midpoint of a long shift</li><li>Before demanding tasks</li><li>Most workers use 1–2 sticks per day, depending on their shift and heat exposure</li></ul>",
             "page": ""
           }
         },
@@ -1169,7 +1274,7 @@
         "button_Q9WHbw": {
           "type": "button",
           "settings": {
-            "button_text": "Try CrewFuel Risk-Free",
+            "button_text": "ADD TO CART",
             "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
             "bg_color": "#febc2f",
             "text_color": "#343a40"
@@ -1229,8 +1334,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 36,
-        "padding_bottom": 60
+        "padding_top": 28,
+        "padding_bottom": 40
       }
     },
     "get_in_touch_AVbHqy": {
@@ -1252,7 +1357,7 @@
         "email": "support@crewfuel.com",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
         "padding_top": 36,
-        "padding_bottom": 36
+        "padding_bottom": 20
       }
     }
   },
@@ -1263,11 +1368,12 @@
     "image_banner_KitYMP",
     "multicolumn_videos_B7fXVh",
     "testimonials_slider_je9EYi",
-    "product_ingredients_EabDTU",
+    "product_ingredients_JdjFXD",
     "product_table_bwBGEQ",
     "product_making_WUwq6j",
     "product_multicolumn_description_6G8tiH",
     "product_guarantee_8Pc7ji",
+    "image_with_text_bMaREV",
     "collapsible_content_r7pUcB",
     "get_in_touch_AVbHqy"
   ]

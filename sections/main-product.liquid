@@ -40,7 +40,7 @@
 
     .main-product-{{ section.id }}__image-row {
       margin: 2rem 0;
-      padding: 1.5rem;
+      padding: 1.5rem 0;
       text-align: center;
     }
 
@@ -49,6 +49,7 @@
       font-size: 14px;
       font-weight: 600;
       margin: 0 0 1rem 0;
+      padding: 0 10px;
       display: inline-block;
     }
 
@@ -157,7 +158,7 @@
     .product__title h2 {
       font-family: 'Bebas Neue', sans-serif;
       color: #343A40;
-      font-size: 56px;
+      font-size: 48px;
       font-weight: 400;
       letter-spacing: 0;
       line-height: 64px;
@@ -183,11 +184,30 @@
       margin-top: 30px;
     }
 
+    .product-testimonial--desktop {
+      display: block;
+    }
+
+    .product-testimonial--mobile {
+      display: none;
+    }
+
+    @media screen and (max-width: 749px) {
+      .product-testimonial--desktop {
+        display: none;
+      }
+
+      .product-testimonial--mobile {
+        display: block;
+      }
+    }
+
     .product-testimonial__header {
       display: flex;
       align-items: center;
       gap: 10px;
       margin-bottom: 10px;
+      flex-wrap: wrap;
     }
 
     .product-testimonial__heading {
@@ -230,12 +250,29 @@
     @media screen and (max-width: 767px) {
       .product__title h1,
       .product__title h2 {
-        font-size: 40px;
-        line-height: 48px;
+        font-size: 30px;
+        line-height: 40px;
       }
       .product__savings,
       .product__saving-message-percentage {
         font-size: 24px;
+      }
+      .product-testimonial__heading {
+        font-size: 20px;
+      }
+      .product-testimonial__stars .star {
+        font-size: 16px;
+      }
+      .product-testimonial__description {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .product-testimonial__buyer-name {
+        font-size: 16px;
+        margin-top: 2rem;
+      }
+      .main-product-{{ section.id }}__image-row-images {
+        gap: 5px;
       }
     }
   {%- endstyle -%}
@@ -284,32 +321,34 @@
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper">
-        {% render 'product-media-gallery', variant_images: variant_images %}
-        <div>
-          {%- for block in section.blocks -%}
-            {%- if block.type == 'product_testimonial' -%}
-              <div class="product-testimonial" {{ block.shopify_attributes }}>
-                {%- if block.settings.heading != blank -%}
-                  <div class="product-testimonial__header">
-                    <h3 class="product-testimonial__heading">{{ block.settings.heading }}</h3>
-                    <div class="product-testimonial__stars">
-                      <span class="star">★</span>
-                      <span class="star">★</span>
-                      <span class="star">★</span>
-                      <span class="star">★</span>
-                      <span class="star">★</span>
+        <div class="{% if section.settings.enable_sticky_info %}product__column-sticky{% endif %}">
+          {% render 'product-media-gallery', variant_images: variant_images %}
+          <div class="product-testimonial--desktop">
+            {%- for block in section.blocks -%}
+              {%- if block.type == 'product_testimonial' -%}
+                <div class="product-testimonial" {{ block.shopify_attributes }}>
+                  {%- if block.settings.heading != blank -%}
+                    <div class="product-testimonial__header">
+                      <h3 class="product-testimonial__heading">{{ block.settings.heading }}</h3>
+                      <div class="product-testimonial__stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                      </div>
                     </div>
-                  </div>
-                {%- endif -%}
-                {%- if block.settings.description != blank -%}
-                  <p class="product-testimonial__description">{{ block.settings.description }}</p>
-                {%- endif -%}
-                {%- if block.settings.buyer_name != blank -%}
-                  <p class="product-testimonial__buyer-name">{{ block.settings.buyer_name }}</p>
-                {%- endif -%}
-              </div>
-            {%- endif -%}
-          {%- endfor -%}
+                  {%- endif -%}
+                  {%- if block.settings.description != blank -%}
+                    <p class="product-testimonial__description">{{ block.settings.description }}</p>
+                  {%- endif -%}
+                  {%- if block.settings.buyer_name != blank -%}
+                    <p class="product-testimonial__buyer-name">{{ block.settings.buyer_name }}</p>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
         </div>
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
@@ -952,6 +991,32 @@
               {%- when 'icon-with-text' -%}
                 {% render 'icon-with-text', block: block %}
               {%- when 'image_row' -%}
+                <div class="product-testimonial--mobile">
+                  {%- for testimonial_block in section.blocks -%}
+                    {%- if testimonial_block.type == 'product_testimonial' -%}
+                      <div class="product-testimonial" {{ testimonial_block.shopify_attributes }}>
+                        {%- if testimonial_block.settings.heading != blank -%}
+                          <div class="product-testimonial__header">
+                            <h3 class="product-testimonial__heading">{{ testimonial_block.settings.heading }}</h3>
+                            <div class="product-testimonial__stars">
+                              <span class="star">★</span>
+                              <span class="star">★</span>
+                              <span class="star">★</span>
+                              <span class="star">★</span>
+                              <span class="star">★</span>
+                            </div>
+                          </div>
+                        {%- endif -%}
+                        {%- if testimonial_block.settings.description != blank -%}
+                          <p class="product-testimonial__description">{{ testimonial_block.settings.description }}</p>
+                        {%- endif -%}
+                        {%- if testimonial_block.settings.buyer_name != blank -%}
+                          <p class="product-testimonial__buyer-name">{{ testimonial_block.settings.buyer_name }}</p>
+                        {%- endif -%}
+                      </div>
+                    {%- endif -%}
+                  {%- endfor -%}
+                </div>
                 <div class="main-product-{{ section.id }}__image-row" style="background-color: {{ block.settings.bg_color | default: 'transparent' }}; border-radius: {{ block.settings.border_radius | default: 0 }}px;" {{ block.shopify_attributes }}>
                   {%- if block.settings.heading != blank -%}
                     <h3 class="main-product-{{ section.id }}__image-row-heading" style="color: {{ block.settings.color | default: '#000' }};">

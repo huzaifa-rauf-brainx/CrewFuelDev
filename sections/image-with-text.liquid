@@ -162,10 +162,15 @@
     border-radius: 6px;
   }
 
+  .image-with-text__content .button.image-with-text-atc-trigger {
+    padding: 20px 70px;
+  }
+
   .image-with-text__content .button::after {
     display: none;
   }
   .image-with-text__text.rte {
+    margin-top: 5px;
     margin-bottom: 10px;
   }
 
@@ -293,18 +298,34 @@
                   </div>
                 {%- when 'button' -%}
                   {%- if block.settings.button_label != blank -%}
-                    <a
-                      {% if block.settings.button_link == blank %}
-                        role="link" aria-disabled="true"
-                      {% else %}
-                        href="{{ block.settings.button_link }}"
-                      {% endif %}
-                      class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
-                      {% if block.settings.color != blank or block.settings.bg_color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.bg_color != blank %}background-color: {{ block.settings.bg_color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
-                      {{ block.shopify_attributes }}
-                    >
-                      {{ block.settings.button_label | escape }}
-                    </a>
+                    {%- if template.name == 'product' and product -%}
+                      <button
+                        type="button"
+                        class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %} image-with-text-atc-trigger"
+                        {% if block.settings.color != blank or block.settings.bg_color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.bg_color != blank %}background-color: {{ block.settings.bg_color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
+                        {% if product.selected_or_first_available_variant.available == false %}disabled{% endif %}
+                        {{ block.shopify_attributes }}
+                      >
+                        {%- if product.selected_or_first_available_variant.available == false -%}
+                          {{ 'products.product.sold_out' | t }}
+                        {%- else -%}
+                          {{ block.settings.button_label | escape }}
+                        {%- endif -%}
+                      </button>
+                    {%- else -%}
+                      <a
+                        {% if block.settings.button_link == blank %}
+                          role="link" aria-disabled="true"
+                        {% else %}
+                          href="{{ block.settings.button_link }}"
+                        {% endif %}
+                        class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+                        {% if block.settings.color != blank or block.settings.bg_color != blank or block.settings.font_family != blank %}style="{% if block.settings.color != blank %}color: {{ block.settings.color }};{% endif %}{% if block.settings.bg_color != blank %}background-color: {{ block.settings.bg_color }};{% endif %}{% if block.settings.font_family != blank %}font-family: '{{ block.settings.font_family }}', sans-serif;{% endif %}"{% endif %}
+                        {{ block.shopify_attributes }}
+                      >
+                        {{ block.settings.button_label | escape }}
+                      </a>
+                    {%- endif -%}
                   {%- endif -%}
                 {%- when 'point' -%}
                   <div class="image-with-text__point" {{ block.shopify_attributes }}>
@@ -388,6 +409,54 @@
     </div>
   </div>
 </div>
+
+{%- if template.name == 'product' -%}
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const triggerButtons = document.querySelectorAll('.image-with-text-atc-trigger');
+      
+      triggerButtons.forEach(button => {
+        const originalText = button.innerHTML;
+        
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          
+          const mainProductForm = document.querySelector('form[data-type="add-to-cart-form"]');
+          
+          if (mainProductForm) {
+            button.disabled = true;
+            button.style.opacity = '0.6';
+            button.innerHTML = '<span style="display: inline-block; width: 16px; height: 16px; border: 2px solid currentColor; border-top-color: transparent; border-radius: 50%; animation: spin 0.6s linear infinite; margin-right: 8px;"></span>Adding...';
+            
+            const formSubmitHandler = function() {
+              setTimeout(() => {
+                button.disabled = false;
+                button.style.opacity = '1';
+                button.innerHTML = originalText;
+              }, 1000);
+              mainProductForm.removeEventListener('submit', formSubmitHandler);
+            };
+            
+            mainProductForm.addEventListener('submit', formSubmitHandler);
+            
+            mainProductForm.requestSubmit();
+          }
+        });
+      });
+    });
+    
+    if (!document.getElementById('atc-spinner-animation')) {
+      const styleEl = document.createElement('style');
+      styleEl.id = 'atc-spinner-animation';
+      styleEl.textContent = `
+        @keyframes spin {
+          to { transform: rotate(360deg); }
+        }
+      `;
+      document.head.appendChild(styleEl);
+    }
+  </script>
+{%- endif -%}
 
 {% schema %}
 {
