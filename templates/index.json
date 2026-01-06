@@ -346,7 +346,7 @@
         "background_image": "shopify://shop_images/Frame_2147224622.png",
         "columns": 4,
         "padding_top": 28,
-        "padding_bottom": 0
+        "padding_bottom": 4
       }
     },
     "testimonials_slider_jBBHGX": {
@@ -439,8 +439,8 @@
           "type": "ingredient",
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_7189717.svg",
-            "ingredient_name": "CLEAN CAFFEINE",
-            "ingredient_description": "<p>Steady, no-crash energy for long shifts</p>",
+            "ingredient_name": "Steady caffeine",
+            "ingredient_description": "<p>Provides smooth, steady energy without jitters or crash</p>",
             "show_on_desktop": true,
             "show_on_mobile": true
           }
@@ -450,7 +450,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports recovery after long days</p>",
+            "ingredient_description": "<p>Supports immune function and provides antioxidant support</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -470,7 +470,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_1.svg",
             "ingredient_name": "Magnesium",
-            "ingredient_description": "<p>Helps prevent cramps + fatigue</p>",
+            "ingredient_description": "<p>Supports muscle function and electrolyte balance</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -480,7 +480,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Group_88de7b13-e67a-4b65-a453-4fbf15d2bffd.svg",
             "ingredient_name": "Sodium",
-            "ingredient_description": "<p>Replaces heavy sweat loss</p>",
+            "ingredient_description": "<p>Helps replace electrolytes lost through sweat</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -490,7 +490,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Frame.svg",
             "ingredient_name": "VITAMIN B12",
-            "ingredient_description": "<p>Supports focus + daily stamina</p>",
+            "ingredient_description": "<p>Supports energy metabolism throughout long shifts</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -500,7 +500,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_9920379.svg",
             "ingredient_name": "POTASSIUM",
-            "ingredient_description": "<p>Supports muscle function + hydration</p>",
+            "ingredient_description": "<p>Supports muscle function during long, demanding shifts</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -510,7 +510,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/fi_1951377.svg",
             "ingredient_name": "VITAMIN B6",
-            "ingredient_description": "<p>Boosts natural energy production</p>",
+            "ingredient_description": "<p>Supports the body’s ability to convert food into energy</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -572,7 +572,7 @@
         "stamp_dGHXQR": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
+            "stamp_image": "shopify://shop_images/Group_1000005086_1.svg",
             "stamp_alt": ""
           }
         },
@@ -635,8 +635,8 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 28,
-        "padding_bottom": 28
+        "padding_top": 100,
+        "padding_bottom": 100
       }
     },
     "product_table_9jwcTR": {
@@ -645,7 +645,7 @@
         "row_ABXeaG": {
           "type": "row",
           "settings": {
-            "name": "Caffeine + L-Theanine (No Jitters, No Crash)",
+            "name": "Caffeine + L-Theanine (No Crash)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -663,7 +663,7 @@
         "row_yGBczb": {
           "type": "row",
           "settings": {
-            "name": "Zero Sugar, Zero Dyes, Zero Bullshit",
+            "name": "Zero Sugar, Zero Dyes, Zero BS",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -672,7 +672,7 @@
         "row_LFgdaM": {
           "type": "row",
           "settings": {
-            "name": "Vitamins for Focus & Recovery (B6, B12, C)",
+            "name": "Essential Vitamins (B6, B12, C)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -681,7 +681,7 @@
         "row_8YKkW4": {
           "type": "row",
           "settings": {
-            "name": "Designed for Demanding Worz",
+            "name": "Built for Demanding Work",
             "column_1": true,
             "column_2": false,
             "column_3": false

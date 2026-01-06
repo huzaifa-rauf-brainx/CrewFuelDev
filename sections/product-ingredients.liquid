@@ -45,7 +45,8 @@
     font-family: 'Bebas Neue', sans-serif;
     font-size: 56px;
     font-weight: 400;
-    margin-bottom: 4rem;
+    margin-top: 0;
+    margin-bottom: 3rem;
     max-width: 850px;
   }
 
@@ -64,7 +65,7 @@
   .product-ingredients-{{ section.id }}__content {
     display: flex;
     flex-direction: column;
-    gap: 2rem;
+    gap: 0;
   }
 
   .product-ingredients-{{ section.id }}__desktop-layout {
@@ -97,7 +98,7 @@
     height: 500px;
     min-width: 100%;
     object-fit: cover;
-    transform: rotate(-13deg);
+    transform: rotate(-10deg);
     object-position: center;
   }
 
@@ -282,6 +283,18 @@
       width: 8rem;
     }
 
+    .product-ingredients-{{ section.id }}__left-column .product-ingredients-{{ section.id }}__ingredient:nth-child(2) {
+      margin-left: 5%;
+    }
+
+    .product-ingredients-{{ section.id }}__left-column .product-ingredients-{{ section.id }}__ingredient:nth-child(3) {
+      margin-left: 10%;
+    }
+
+    .product-ingredients-{{ section.id }}__left-column .product-ingredients-{{ section.id }}__ingredient:nth-child(4) {
+      margin-left: 20%;
+    }
+
     .product-ingredients-{{ section.id }}__product-image-wrapper {
       grid-column: 2;
       grid-row: 1 / -1;
@@ -299,6 +312,22 @@
     .product-ingredients-{{ section.id }}__right-column .product-ingredients-{{ section.id }}__ingredient[data-block-type="ingredient"]::after {
       left: -10rem;
       width: 8rem;
+    }
+
+    .product-ingredients-{{ section.id }}__right-column .product-ingredients-{{ section.id }}__ingredient:nth-child(1) {
+      margin-left: -15%;
+    }
+
+    .product-ingredients-{{ section.id }}__right-column .product-ingredients-{{ section.id }}__ingredient:nth-child(2) {
+      margin-left: -10%;
+    }
+
+    .product-ingredients-{{ section.id }}__right-column .product-ingredients-{{ section.id }}__ingredient:nth-child(3) {
+      margin-left: -5%;
+    }
+
+    .product-ingredients-{{ section.id }}__right-column .product-ingredients-{{ section.id }}__ingredient:nth-child(4) {
+      /* margin-left: -35%; */
     }
 
     .product-ingredients-{{ section.id }}__ingredient {
@@ -392,6 +421,9 @@
     }
   }
   @media screen and (max-width: 749px) {
+    .product-ingredients-{{ section.id }}__container {
+      margin-top: 3rem;
+    }
     .product-ingredients-stamp-container {
       gap: 1.5rem;
       margin-bottom: 2rem;

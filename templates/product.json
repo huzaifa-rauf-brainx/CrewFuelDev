@@ -218,7 +218,7 @@
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
         "media_size": "small",
-        "constrain_to_viewport": true,
+        "constrain_to_viewport": false,
         "media_fit": "cover",
         "gallery_layout": "thumbnail_slider",
         "mobile_thumbnails": "show",
@@ -546,7 +546,7 @@
           "settings": {
             "ingredient_image": "shopify://shop_images/Capa_1_1.svg",
             "ingredient_name": "Vitamin C",
-            "ingredient_description": "<p>Supports overall wellness during physically demanding work</p>",
+            "ingredient_description": "<p>Supports immune function and provides antioxidant support</p>",
             "show_on_desktop": true,
             "show_on_mobile": false
           }
@@ -668,7 +668,7 @@
         "stamp_UhQw3z": {
           "type": "stamp",
           "settings": {
-            "stamp_image": "shopify://shop_images/Group_1000005086.svg",
+            "stamp_image": "shopify://shop_images/Group_1000005086_1.svg",
             "stamp_alt": ""
           }
         },
@@ -731,8 +731,8 @@
         "product_image": "shopify://shop_images/854760590cb5b68446c38a512341fbacd46a1f9f.webp",
         "background_image": "shopify://shop_images/BG_image_2.png",
         "color_scheme": "scheme-3fcd3bf0-3068-4429-a975-954bed159423",
-        "padding_top": 28,
-        "padding_bottom": 28
+        "padding_top": 100,
+        "padding_bottom": 100
       }
     },
     "product_table_bwBGEQ": {
@@ -741,7 +741,7 @@
         "row_nGMh8F": {
           "type": "row",
           "settings": {
-            "name": "Caffeine + L-Theanine (No Jitters, No Crash)",
+            "name": "Caffeine + L-Theanine (No Crash)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -759,7 +759,7 @@
         "row_QmfnHm": {
           "type": "row",
           "settings": {
-            "name": "Zero Sugar, Zero Dyes, Zero Bullshit",
+            "name": "Zero Sugar, Zero Dyes, Zero BS",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -768,7 +768,7 @@
         "row_wMYtem": {
           "type": "row",
           "settings": {
-            "name": "Vitamins for Focus & Recovery (B6, B12, C)",
+            "name": "Essential Vitamins (B6, B12, C)",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -777,7 +777,7 @@
         "row_EfYj8t": {
           "type": "row",
           "settings": {
-            "name": "Designed for Demanding Work",
+            "name": "Built for Demanding Work",
             "column_1": true,
             "column_2": false,
             "column_3": false
@@ -821,16 +821,6 @@
             "image_3": "shopify://shop_images/Frame_2147224594.svg",
             "name_3": "Focus"
           }
-        },
-        "button_EG6Uh8": {
-          "type": "button",
-          "settings": {
-            "button_text": "ADD TO CART",
-            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
-            "bg_color": "#febc2f",
-            "text_color": "#343a40",
-            "position": "center"
-          }
         }
       },
       "block_order": [
@@ -842,8 +832,7 @@
         "row_8cfpPN",
         "row_yVBLMF",
         "row_XwgKbw",
-        "built_for_BqFfM4",
-        "button_EG6Uh8"
+        "built_for_BqFfM4"
       ],
       "name": "Product Table",
       "settings": {
@@ -1050,15 +1039,6 @@
             "description": "<p>I created CrewFuel on commercial fishing boats in Alaska and built it for anyone doing real work. Long shifts, rough conditions, and no room for crashing.</p><p>If it doesn’t keep you energized, steady, and sharp, send it back. You’ll get your money back. My promise, to you.</p><p>— Gunnar, Founder</p>"
           }
         },
-        "button_f89xPj": {
-          "type": "button",
-          "settings": {
-            "button_text": "ADD TO CART",
-            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
-            "bg_color": "#febc2f",
-            "text_color": "#343a40"
-          }
-        },
         "plus_point_idAFXH": {
           "type": "plus_point",
           "settings": {
@@ -1083,7 +1063,6 @@
       },
       "block_order": [
         "guarantee_hAakwF",
-        "button_f89xPj",
         "plus_point_idAFXH",
         "plus_point_c3eyPY",
         "plus_point_yMQ4Ee"
@@ -1271,15 +1250,6 @@
             "page": ""
           }
         },
-        "button_Q9WHbw": {
-          "type": "button",
-          "settings": {
-            "button_text": "ADD TO CART",
-            "button_link": "shopify://products/crewfuel-built-for-people-who-don-t-work-behind-desks",
-            "bg_color": "#febc2f",
-            "text_color": "#343a40"
-          }
-        },
         "plus_point_qjcwwr": {
           "type": "plus_point",
           "settings": {
@@ -1311,7 +1281,6 @@
         "collapsible_row_i9iJaG",
         "collapsible_row_eMFgdX",
         "collapsible_row_RinACV",
-        "button_Q9WHbw",
         "plus_point_qjcwwr",
         "plus_point_hghCBT",
         "plus_point_TNtFBB"
