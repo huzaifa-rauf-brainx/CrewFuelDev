@@ -37,7 +37,6 @@ class CartGiftSync {
 
   async syncGiftWithSubscription() {
     if (this.isSyncing) {
-      console.log('Already syncing, skipping...');
       return;
     }
 
@@ -155,7 +154,6 @@ class CartGiftSync {
       if (checkoutButton && this.isSyncing) {
         e.preventDefault();
         e.stopPropagation();
-        console.log('Checkout blocked: Gift sync in progress');
         return false;
       }
     }, true);
@@ -194,7 +192,6 @@ class CartGiftSync {
 
   async updateGiftQuantity(lineItemKey, quantity) {
     try {
-      console.log('Updating gift quantity:', lineItemKey, 'to', quantity);
       const response = await fetch('/cart/change.js', {
         method: 'POST',
         headers: {
@@ -220,7 +217,6 @@ class CartGiftSync {
 
   async removeGiftFromCart(lineItemKey) {
     try {
-      console.log('Removing gift from cart:', lineItemKey);
       const response = await fetch('/cart/change.js', {
         method: 'POST',
         headers: {
