@@ -76,23 +76,18 @@ if (!customElements.get('product-form')) {
               this.error = true;
               return;
             } else if (!this.cart) {
-              console.log('No cart drawer detected, checking for subscription...');
-              console.log('Product ID:', window.productData?.id);
               
               const subscriptionProductId = window.subscriptionGiftSettings?.subscriptionProductId || '7722874798131';
               const isEnabled = window.subscriptionGiftSettings?.enabled !== false;
               
               if (isEnabled && window.productData && window.productData.id.toString() === subscriptionProductId) {
                 const isSubscriptionSelected = this.checkSubscriptionSelected();
-                console.log('Is subscription selected:', isSubscriptionSelected);
                 
                 if (isSubscriptionSelected) {
                   const quantityInput = document.querySelector('input[name="quantity"]');
                   const quantity = quantityInput ? parseInt(quantityInput.value) || 1 : 1;
                   
-                  console.log('Adding gift product before redirect...');
                   await this.addGiftProduct(quantity);
-                  console.log('Gift product added, now redirecting...');
                 }
               }
               
@@ -181,12 +176,10 @@ if (!customElements.get('product-form')) {
         }
 
         if (onetimeSelected) {
-          console.log('One-time purchase is selected');
           return false;
         }
 
         if (subscriptionSelected) {
-          console.log('Subscription is selected');
           return true;
         }
 
@@ -196,7 +189,6 @@ if (!customElements.get('product-form')) {
       async addGiftProduct(quantity) {
         try {
           const giftHandle = window.subscriptionGiftSettings?.giftProductHandle || 'bonus-shaker-bottle';
-          console.log('Fetching gift product...');
           const productResponse = await fetch(`/products/${giftHandle}.js`);
           const product = await productResponse.json();
           
@@ -205,7 +197,6 @@ if (!customElements.get('product-form')) {
             
             localStorage.setItem('allowFreeGiftAdd', 'true');
             
-            console.log('Adding gift to cart, variant:', variantId);
             const addResponse = await fetch('/cart/add.js', {
               method: 'POST',
               headers: {
@@ -219,7 +210,6 @@ if (!customElements.get('product-form')) {
             });
             
             const result = await addResponse.json();
-            console.log('Gift added to cart:', result);
             return result;
           }
         } catch (error) {
